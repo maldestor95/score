@@ -25,12 +25,12 @@
   "devDependencies": {
     "@types/markdown-it": "^12.2.3",
     "@types/uuid": "^9.0.8",
-    "@vitejs/plugin-vue": "^4.2.3",
+    "@vitejs/plugin-vue": "^6.1.2",
     "autoprefixer": "^10.4.14",
     "postcss": "^8.4.27",
     "tailwindcss": "^3.3.3",
-    "typescript": "^5.0.2",
-    "vite": "^4.4.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4",
     "vue-tsc": "^3.4.3"
   }
 }
