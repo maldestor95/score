@@ -28,7 +28,11 @@ select --> quit
 ``` 
 # path
 
-http://localhost:3000/fr/questions.json
+http://localhost:3000/fr/index.json
+
+Les questions françaises sont réparties dans un fichier JSON par thème dans
+`src/pages/ttm/questions/fr/`. `index.json` contient la liste des thèmes et les
+noms de leurs fichiers.
 
 # prompt chatGPT
 tu concois des questions réponses pour un jeu tu te mets combien.

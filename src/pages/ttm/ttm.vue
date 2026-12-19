@@ -40,30 +40,42 @@
 import { computed, onMounted, ref } from "vue";
 type questionsT = {
   theme: string;
-  questions: [
-    {
-      Q: string;
-      R: string;
-      source: string;
-      position: string;
-    }
-  ];
+  questions: {
+    Q: string;
+    R: string;
+    source: string;
+    position: number;
+  }[];
+  defis?: {
+    Q: string;
+    R: string;
+    source: string;
+    position: number;
+  }[];
 }[];
 const questions = ref<questionsT>();
 const showResponse = ref(false)
 onMounted(async () => {
-  questions.value = await (await fetch("http://192.168.1.133:3000/fr/questions.json")).json();
+  const baseUrl= "http://192.168.1.133:3000"
+  const index = await (await fetch(`${baseUrl}/fr/index.json`)).json() as { theme: string; file: string }[];
+  // const index = await (await fetch(`${baseUrl}/fr/index.json`)).json() as { theme: string; file: string }[];
+  questions.value = await Promise.all(index.map(async (entry) => {
+    const theme = await (await fetch(`${baseUrl}/fr/${entry.file}`)).json();
+    const themeQuestions = theme.questions ?? theme.defis ?? [];
+    return { theme: entry.theme, questions: themeQuestions };
+  }));
 });
 
 const themes = computed(() => {
   return questions.value?.map((q) => q.theme);
 });
-const selectTheme = ref("Le vocabulaire anglais");
+const selectTheme = ref("---");
 const selectedPosition = ref("-1");
 const targetQuestion = computed(() => {
+  if (selectedPosition.value=="-1") return {}
   return questions.value
     ?.filter((Qs) => Qs.theme == selectTheme.value)
-    .map((q) => q.questions.filter((t) => t.position == selectedPosition.value))[0][0];
+    .map((q) => q.questions.filter((t) => String(t.position) == selectedPosition.value))[0][0];
 });
 
 

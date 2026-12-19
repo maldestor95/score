@@ -1,0 +1,65 @@
+{
+    "theme": "Les animaux d'Afrique",
+    "questions": [
+        {
+            "Q": "Quel est le plus grand animal terrestre vivant en Afrique ?",
+            "R": "L'éléphant de savane d'Afrique.",
+            "source": "https://www.worldwildlife.org/species/african-elephant",
+            "position": 1
+        },
+        {
+            "Q": "Quel animal africain est surnommé le roi des animaux ?",
+            "R": "Le lion.",
+            "source": "https://www.nationalgeographic.com/animals/mammals/facts/african-lion",
+            "position": 2
+        },
+        {
+            "Q": "Quel mammifère africain possède un très long cou et des taches sur le corps ?",
+            "R": "La girafe.",
+            "source": "https://www.giraffeconservation.org/",
+            "position": 3
+        },
+        {
+            "Q": "Quel animal africain possède une corne sur le nez et est malheureusement menacé par le braconnage ?",
+            "R": "Le rhinocéros.",
+            "source": "https://www.savetherhino.org/",
+            "position": 4
+        },
+        {
+            "Q": "Quel grand mammifère africain passe une grande partie de sa journée dans l'eau pour se rafraîchir ?",
+            "R": "L'hippopotame.",
+            "source": "https://www.awf.org/wildlife-conservation/hippopotamus",
+            "position": 5
+        },
+        {
+            "Q": "Quel animal africain est capable de courir très rapidement et possède des taches noires sur son pelage doré ?",
+            "R": "Le guépard.",
+            "source": "https://cheetah.org/",
+            "position": 6
+        },
+        {
+            "Q": "Quel grand singe africain vit principalement dans les forêts tropicales d'Afrique centrale et possède une intelligence remarquable ?",
+            "R": "Le gorille.",
+            "source": "https://www.worldwildlife.org/species/gorilla",
+            "position": 7
+        },
+        {
+            "Q": "Quel oiseau africain, considéré comme le plus grand oiseau vivant du monde, est incapable de voler ?",
+            "R": "L'autruche.",
+            "source": "https://www.britannica.com/animal/ostrich",
+            "position": 8
+        },
+        {
+            "Q": "Quel mammifère africain possède une langue particulièrement longue et collante pour capturer les fourmis et les termites ?",
+            "R": "L'oryctérope, également appelé cochon de terre.",
+            "source": "https://www.awf.org/wildlife-conservation/giant-aardvark",
+            "position": 9
+        },
+        {
+            "Q": "Quel petit mammifère africain est célèbre pour sa résistance à certains venins de serpents et sa peau particulièrement épaisse et lâche ?",
+            "R": "Le ratel, aussi appelé blaireau à miel.",
+            "source": "https://www.nationalgeographic.com/animals/mammals/facts/honey-badger",
+            "position": 10
+        }
+    ]
+}
