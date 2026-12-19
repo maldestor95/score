@@ -4,7 +4,6 @@
 
   <!-- The Modal -->
   <div
-    ref="myModal"
     class="modal flex place-content-center pt-40 px-2"
     @click="closeModal"
     :class="[showModal ? 'block' : 'hidden']"
@@ -29,7 +28,6 @@ const props = withDefaults(defineProps<Props>(), {
   clickAnywhere: true,
 });
 
-const myModal = ref(null);
 const showModal = ref(false);
 const openModal = () => {
   showModal.value = true;
