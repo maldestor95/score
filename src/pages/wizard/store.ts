@@ -37,6 +37,7 @@ const gameSetup = [
     { game: 'Uno', steps: [-20, -10, -5, -2, -1, 1, 2, 5, 10, 20], betSteps: [] },
     { game: 'Wizard', steps: [-20, -10, 10, 20], betSteps: [-1, 1] },
     { game: '301', steps: [-20, -10, -5, -2, -1, 1, 2, 5, 10, 20], betSteps: [], initialScore:301 },
+    { game: 'Tu Te Mets Combien', steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], betSteps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] },
 ]
 
 const preDefinedGames = gameSetup.map(game => game.game)
