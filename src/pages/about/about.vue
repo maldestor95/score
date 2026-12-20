@@ -6,6 +6,9 @@
     <li>
       <RouterLink to="/ColtExpress">ColtExpress</RouterLink>
     </li>
+    <li>
+      <RouterLink to="/ttm">Tu Te Mets Combien</RouterLink>
+    </li>
   </ul>
   <main>
     <RouterView />

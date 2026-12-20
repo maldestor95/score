@@ -1,0 +1,127 @@
+{
+    "theme": "Les Marseillais",
+    "questions": [
+        {
+            "Q": "Sur quelle chaîne de télévision l'émission Les Marseillais a-t-elle été diffusée ?",
+            "R": "W9",
+            "source": "https://www.m6.fr/les-marseillais-p_21445",
+            "position": 1
+        },
+        {
+            "Q": "Dans quelle ville se déroule la toute première saison des Marseillais ?",
+            "R": "Miami",
+            "source": "https://actu.m6.fr/divertissement/les-marseillais-les-11-saisons-de-lemission-desormais-disponibles-sur-6play",
+            "position": 2
+        },
+        {
+            "Q": "Quel candidat est surnommé le roi des problèmes dans l'émission ?",
+            "R": "Julien Tanti",
+            "source": "https://www.m6.fr/les-marseillais-p_21445",
+            "position": 3
+        },
+        {
+            "Q": "Quel candidat emblématique de l'émission est également connu pour être DJ ?",
+            "R": "Paga",
+            "source": "https://www.m6.fr/les-marseillais-p_21445",
+            "position": 4
+        },
+        {
+            "Q": "Avec quel candidat Jessica Thivenin a-t-elle construit sa vie de famille ?",
+            "R": "Thibault Garcia",
+            "source": "https://actu.m6.fr/divertissement/les-marseillais-les-11-saisons-de-lemission-desormais-disponibles-sur-6play",
+            "position": 5
+        },
+        {
+            "Q": "Dans quelle destination les Marseillais ont-ils tourné leur saison de 2015 ?",
+            "R": "En Thaïlande",
+            "source": "https://actu.m6.fr/divertissement/les-marseillais-les-11-saisons-de-lemission-desormais-disponibles-sur-6play",
+            "position": 6
+        },
+        {
+            "Q": "Quelle candidate a participé aux Marseillais en Australie et est devenue célèbre pour son fort caractère ?",
+            "R": "Maeva Ghennam",
+            "source": "https://www.m6.fr/les-marseillais-p_21445",
+            "position": 7
+        },
+        {
+            "Q": "Quel couple emblématique de l'émission est composé de Julien Tanti et Manon Marsault ?",
+            "R": "Julien et Manon Tanti",
+            "source": "https://actu.m6.fr/divertissement/les-marseillais-les-11-saisons-de-lemission-desormais-disponibles-sur-6play",
+            "position": 8
+        },
+        {
+            "Q": "Combien de saisons originales des Marseillais ont été diffusées sur W9 ?",
+            "R": "11 saisons",
+            "source": "https://actu.m6.fr/divertissement/les-marseillais-les-11-saisons-de-lemission-desormais-disponibles-sur-6play",
+            "position": 9
+        },
+        {
+            "Q": "Quelle a été la destination de la onzième et dernière saison des Marseillais ?",
+            "R": "Puerto Vallarta, au Mexique",
+            "source": "https://programmetv.ouest-france.fr/divers/telerealite/les-marseillais/les-marseillais-banijay-adapte-sa-telerealite-en-allemagne-c38248c2-2c79-11ee-af2f-cffc1593ec3f",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite Julien Tanti lorsqu'il annonce qu'il a un problème.",
+            "R": "Les autres joueurs doivent reconnaître Julien Tanti.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 3 candidats emblématiques des Marseillais en moins de 10 secondes.",
+            "R": "Donner 3 noms de candidats différents.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Imite Paga en train de mixer dans une soirée.",
+            "R": "Faire deviner le personnage aux autres joueurs.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Trouve 5 destinations dans lesquelles les Marseillais ont tourné en moins de 20 secondes.",
+            "R": "Citer 5 destinations réellement présentes dans l'émission.",
+            "source": "https://actu.m6.fr/divertissement/les-marseillais-les-11-saisons-de-lemission-desormais-disponibles-sur-6play",
+            "position": 4
+        },
+        {
+            "Q": "Mime une dispute de couple dans une villa des Marseillais sans prononcer un seul mot.",
+            "R": "Les autres joueurs doivent comprendre la scène.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Fais deviner Maeva Ghennam en imitant ses expressions et sa façon de parler.",
+            "R": "Les autres joueurs doivent trouver son identité.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Raconte une fausse histoire de clash entre deux candidats en utilisant obligatoirement les mots villa, problème, amour et trahison.",
+            "R": "Inventer une histoire cohérente contenant les 4 mots.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Fais deviner 5 candidats des Marseillais uniquement avec des mimes, sans parler.",
+            "R": "Faire trouver les 5 candidats aux autres joueurs.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Organise une fausse cérémonie d'élimination : choisis un candidat imaginaire, annonce son départ et invente un discours dramatique.",
+            "R": "Réaliser une annonce théâtrale d'au moins 30 secondes.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Pendant 60 secondes, improvise un épisode inédit des Marseillais en incarnant au moins 3 personnages différents, avec un clash, une révélation et une réconciliation.",
+            "R": "Réussir à jouer les 3 personnages et intégrer les 3 événements dans une scène cohérente.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

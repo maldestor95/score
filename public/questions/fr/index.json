@@ -1,0 +1,30 @@
+[
+    {
+        "theme": "Les Hauts-de-France",
+        "file": "les-hauts-de-france.json"
+    },
+    {
+        "theme": "Le vocabulaire anglais",
+        "file": "le-vocabulaire-anglais.json"
+    },
+    {
+        "theme": "Le sport français",
+        "file": "le-sport-francais.json"
+    },
+    {
+        "theme": "L'histoire de France",
+        "file": "l-histoire-de-france.json"
+    },
+    {
+        "theme": "Les animaux d'Afrique",
+        "file": "les-animaux-d-afrique.json"
+    },
+    {
+        "theme": "Voiture",
+        "file": "voiture.json"
+    },
+    {
+        "theme": "Les Marseillais",
+        "file": "les-marseillais.json"
+    }
+]
