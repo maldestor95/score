@@ -1,0 +1,65 @@
+{
+    "theme": "Voiture",
+    "questions": [
+        {
+            "Q": "Mime un conducteur qui essaie de se garer dans une place beaucoup trop petite.",
+            "R": "Faire deviner la situation aux autres joueurs sans parler.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 marques de voitures en moins de 10 secondes.",
+            "R": "Citer 5 marques différentes sans répétition.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Imite le bruit de démarrage de trois voitures différentes.",
+            "R": "Les autres joueurs doivent deviner les trois types de voitures.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Trouve 5 modèles de voitures dont le nom commence par la lettre C.",
+            "R": "Donner 5 modèles automobiles différents.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais deviner une marque automobile uniquement en dessinant son logo.",
+            "R": "Les autres joueurs doivent identifier la marque.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 10 marques automobiles en moins de 20 secondes.",
+            "R": "Trouver 10 marques différentes dans le temps imparti.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Décris une voiture célèbre sans prononcer son nom ni celui de sa marque.",
+            "R": "Les autres joueurs doivent retrouver le modèle.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Récite l'alphabet en donnant une marque ou un modèle de voiture pour chaque lettre possible, sans préparation.",
+            "R": "Trouver au moins 15 réponses différentes et valides.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Fais deviner trois marques automobiles en les mimant successivement, sans parler ni dessiner.",
+            "R": "Faire identifier correctement les trois marques.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Organise un quiz automobile improvisé : pose 5 questions difficiles aux autres joueurs, sans consulter Internet.",
+            "R": "Obtenir au moins 4 bonnes réponses sur les 5 questions posées.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "theme": "Le vocabulaire anglais",
+    "questions": [
+        {
+            "Q": "Comment dit-on « chien » en anglais ?",
+            "R": "Dog",
+            "source": "https://dictionary.cambridge.org/dictionary/english-french/dog",
+            "position": 1
+        },
+        {
+            "Q": "Que signifie le mot anglais « beautiful » en français ?",
+            "R": "Beau ou belle.",
+            "source": "https://dictionary.cambridge.org/dictionary/english-french/beautiful",
+            "position": 2
+        },
+        {
+            "Q": "Comment traduit-on « bibliothèque » en anglais ?",
+            "R": "Library",
+            "source": "https://dictionary.cambridge.org/dictionary/english-french/bibliotheque",
+            "position": 3
+        },
+        {
+            "Q": "Que signifie l'expression anglaise « once in a blue moon » ?",
+            "R": "Très rarement, une fois de temps en temps.",
+            "source": "https://dictionary.cambridge.org/dictionary/english/once-in-a-blue-moon",
+            "position": 4
+        },
+        {
+            "Q": "Quel est le contraire de « generous » en anglais ?",
+            "R": "Selfish (égoïste).",
+            "source": "https://dictionary.cambridge.org/dictionary/english/generous",
+            "position": 5
+        },
+        {
+            "Q": "Que signifie le verbe anglais « to borrow » en français ?",
+            "R": "Emprunter.",
+            "source": "https://dictionary.cambridge.org/dictionary/english/borrow",
+            "position": 6
+        },
+        {
+            "Q": "Quelle est la différence de sens entre « sensible » en anglais et « sensible » en français ?",
+            "R": "En anglais, « sensible » signifie raisonnable ou sensé, tandis qu'en français, il signifie notamment capable de ressentir ou émotif.",
+            "source": "https://dictionary.cambridge.org/dictionary/english/sensible",
+            "position": 7
+        },
+        {
+            "Q": "Que signifie l'expression « to spill the beans » ?",
+            "R": "Vendre la mèche, révéler un secret.",
+            "source": "https://dictionary.cambridge.org/dictionary/english/spill-the-beans",
+            "position": 8
+        },
+        {
+            "Q": "Quel mot anglais désigne une personne qui aime particulièrement les livres et la lecture ?",
+            "R": "A bibliophile (un bibliophile).",
+            "source": "https://www.merriam-webster.com/dictionary/bibliophile",
+            "position": 9
+        },
+        {
+            "Q": "Que signifie le verbe anglais « to procrastinate » et quelle nuance exprime-t-il ?",
+            "R": "Remettre volontairement à plus tard une tâche ou une décision, souvent alors qu'on pourrait la faire immédiatement.",
+            "source": "https://dictionary.cambridge.org/dictionary/english/procrastinate",
+            "position": 10
+        }
+    ]
+}

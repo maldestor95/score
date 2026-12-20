@@ -1,0 +1,65 @@
+{
+    "theme": "L'histoire de France",
+    "questions": [
+        {
+            "Q": "Quel roi de France était surnommé le Roi-Soleil ?",
+            "R": "Louis XIV.",
+            "source": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv",
+            "position": 1
+        },
+        {
+            "Q": "En quelle année a eu lieu la prise de la Bastille, événement emblématique de la Révolution française ?",
+            "R": "1789, le 14 juillet.",
+            "source": "https://www.elysee.fr/la-presidence/le-14-juillet",
+            "position": 2
+        },
+        {
+            "Q": "Quel empereur français a été définitivement vaincu lors de la bataille de Waterloo en 1815 ?",
+            "R": "Napoléon Ier.",
+            "source": "https://www.napoleon.org/",
+            "position": 3
+        },
+        {
+            "Q": "Quelle héroïne française a contribué à la libération d'Orléans pendant la guerre de Cent Ans ?",
+            "R": "Jeanne d'Arc.",
+            "source": "https://www.jeanne-darc.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quel roi des Francs a été couronné empereur à Rome le jour de Noël de l'an 800 ?",
+            "R": "Charlemagne.",
+            "source": "https://www.bnf.fr/fr/charlemagne",
+            "position": 5
+        },
+        {
+            "Q": "Quel roi de France a signé l'édit de Nantes en 1598, accordant notamment des droits aux protestants ?",
+            "R": "Henri IV.",
+            "source": "https://www.elysee.fr/la-presidence/henri-iv",
+            "position": 6
+        },
+        {
+            "Q": "Quel roi de France a été guillotiné le 21 janvier 1793 pendant la Révolution française ?",
+            "R": "Louis XVI.",
+            "source": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xvi",
+            "position": 7
+        },
+        {
+            "Q": "Quel homme politique français est à l'origine de la loi de séparation des Églises et de l'État adoptée en 1905 ?",
+            "R": "Aristide Briand, rapporteur de la loi au Parlement.",
+            "source": "https://www.vie-publique.fr/fiches/271428-la-loi-de-1905-de-separation-des-eglises-et-de-letat",
+            "position": 8
+        },
+        {
+            "Q": "Quel général français a lancé depuis Londres l'appel du 18 juin 1940 pour poursuivre le combat contre l'Allemagne nazie ?",
+            "R": "Le général Charles de Gaulle.",
+            "source": "https://www.charles-de-gaulle.org/",
+            "position": 9
+        },
+        {
+            "Q": "Quel roi de France a été le dernier souverain à régner avant la Révolution de 1848, qui a instauré la Deuxième République ?",
+            "R": "Louis-Philippe Ier, roi des Français de 1830 à 1848.",
+            "source": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-philippe",
+            "position": 10
+        }
+    ]
+}
