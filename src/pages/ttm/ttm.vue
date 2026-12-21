@@ -53,9 +53,11 @@
       </div>
     </div>
   </div>
+  <ttmMap></ttmMap>
 </template>
 
 <script setup lang="ts">
+import ttmMap from "./ttmMap.vue";
 import { computed, onMounted, ref } from "vue";
 import Countdown from "../../components/countdown.vue";
 type questionT = {
