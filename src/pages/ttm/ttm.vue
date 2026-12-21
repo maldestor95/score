@@ -75,7 +75,7 @@ const showResponse = ref(false);
 
 onMounted(async () => {
   // const baseUrl = "http://192.168.1.133:3000";
-  const baseUrl = "/questions";
+  const baseUrl = "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
   const index = (await (await fetch(`${baseUrl}/fr/index.json`)).json()) as {
     theme: string;
     file: string;
