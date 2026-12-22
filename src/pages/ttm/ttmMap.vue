@@ -18,31 +18,8 @@
           class="score-track__pion"
           :style="pionMarkerStyle(pion.marker)"
           :aria-label="`Déplacer ${pion.name}, case ${pion.position}`"
-          @click.stop="openScoreInput(pion)"
+          @click.stop="handlePionClick(pion)"
         />
-        <form
-          v-if="selectedPionId === pion.id"
-          class="score-track__score-form"
-          role="dialog"
-          :aria-label="`Déplacer ${pion.name}`"
-          @submit.prevent="advancePion"
-        >
-          <label :for="`score-${pion.id}`">Cases à avancer (1 à 10)</label>
-          <input
-            :id="`score-${pion.id}`"
-            v-model.number="scoreInput"
-            type="number"
-            min="1"
-            max="10"
-            step="1"
-            required
-          />
-          <p v-if="scoreError" class="score-track__error" role="alert">{{ scoreError }}</p>
-          <div class="score-track__form-actions">
-            <button type="submit">Avancer</button>
-            <button type="button" @click.stop="closeScoreInput">Annuler</button>
-          </div>
-        </form>
       </div>
     </div>
 
@@ -87,6 +64,17 @@
           </tr>
         </tbody>
       </table>
+      <div class="grid grid-cols-2 gap-x-20 gap-y-5 w-24 mx-auto mt-10" v-if="selectedPionId!=null">
+        <button v-for="item in 10" @click="advancePion(item)">
+            {{ item }}
+        </button>
+        <button  @click="advancePion(-1)">
+            {{ -1 }}
+        </button>
+        <button  @click="advancePion(0)">
+            {{ 0}}
+        </button>
+      </div>
     </aside>
   </div>
 </template>
@@ -156,6 +144,9 @@ const startPositions = [
 ] as const;
 
 const scoreStore = useScoreStore();
+const emit = defineEmits<{
+  (event: "pion-click", payload: { pion: Pion; categorie: string | null }): void;
+}>();
 const pions = ref<Pion[]>([]);
 const selectedPionId = ref<string | null>(null);
 const scoreInput = ref<number | null>(1);
@@ -186,6 +177,8 @@ const showPions = (items: PionInput[]) => {
     return { ...item, name: item.name ?? item.id, marker };
   });
 };
+
+
 
 const positionPion = (id: string, position: number, marker?: number) => {
   if (!id) {
@@ -238,22 +231,29 @@ const openScoreInput = (pion: Pion) => {
   scoreError.value = "";
 };
 
+const handlePionClick = (pion: Pion) => {
+  const categorie =
+    pion.position === 0 ? null : trackPositions[pion.position - 1]?.categorie ?? null;
+  emit("pion-click", { pion, categorie });
+  openScoreInput(pion);
+};
+
 const closeScoreInput = () => {
   selectedPionId.value = null;
   scoreError.value = "";
 };
 
-const advancePion = () => {
+const advancePion = (score:number) => {
   const pion = pions.value.find((item) => item.id === selectedPionId.value);
-  const score = scoreInput.value;
+//   const score = scoreInput.value;
 
-  if (score === null || !Number.isInteger(score) || score < 1 || score > 10 || !pion) {
+  if (score === null || !Number.isInteger(score) || score < -1 || score > 10 || !pion) {
     scoreError.value = "Saisis un nombre entier entre 1 et 10.";
     return;
   }
 
-  pion.position = Math.min(trackPositions.length, pion.position + score);
-  closeScoreInput();
+    pion.position = Math.min(trackPositions.length, pion.position + score);
+  if (score!=-1) closeScoreInput();
 };
 
 const syncPionsWithPlayers = () => {

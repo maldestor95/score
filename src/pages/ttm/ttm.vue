@@ -1,59 +1,74 @@
 <template>
-  <div class="flex gap-2 flex-wrap">
-    <button @click="resetForm">Nouveau</button>
-
+  <div class="grid grid-cols-[400px,1fr] bg-red-300">
     <div>
-      <select name="themes" id="themes-select" @change="changeTheme">
-        <option value="-1">Veuillez choisir un thème</option>
-        <template v-for="th in themes">
-          <option :value="th">{{ th }}</option>
-        </template>
-      </select>
-    </div>
+      <div class="flex gap-2 flex-wrap">
+        <button @click="resetForm">Nouveau</button>
 
-    <template v-if="selectTheme!='---'">
-      <button @click="defiselected = false" :class="{'bg-green-300':!defiselected}">Question</button>
-      <button @click="defiselected = true" v-if="hasdefi && selectTheme!='---'" :class="{'bg-green-300':defiselected}">Defi</button>
-    </template>
+        <div>
+          <select name="themes" id="themes-select" @change="changeTheme">
+            <option value="-1">Veuillez choisir un thème</option>
+            <template v-for="th in themes">
+              <option :value="th">{{ th }}</option>
+            </template>
+          </select>
+        </div>
 
-    <div v-if="selectTheme!='---'">
-      <select name="question" id="question-select" @change="changeQuestion">
-        <option value="-1">--</option>
-        <template v-for="th in 10">
-          <option :value="th">{{ th.toString() }}</option>
+        <template v-if="selectTheme != '---'">
+          <button
+            @click="defiselected = false"
+            :class="{ 'bg-green-300': !defiselected }"
+          >
+            Question
+          </button>
+          <button
+            @click="defiselected = true"
+            v-if="hasdefi && selectTheme != '---'"
+            :class="{ 'bg-green-300': defiselected }"
+          >
+            Defi
+          </button>
         </template>
-      </select>
+
+        <div v-if="selectTheme != '---'">
+          <select name="question" id="question-select" @change="changeQuestion">
+            <option value="-1">--</option>
+            <template v-for="th in 10">
+              <option :value="th">{{ th.toString() }}</option>
+            </template>
+          </select>
+        </div>
+        <div class="grow"></div>
+        <Countdown v-if="selectedPosition > 0"></Countdown>
+      </div>
+      <div>
+        <div v-if="defiselected">
+          <div class="w-full py-4">
+            {{ targetDefi?.Q }}
+          </div>
+          <div class="container bg-gray-200" v-if="showResponse">
+            <div>{{ targetDefi?.R }}</div>
+            <div>{{ targetDefi?.source }}</div>
+          </div>
+          <div class="container bg-gray-200" v-if="!showResponse">
+            <button @click="showResponse = true">Show Response</button>
+          </div>
+        </div>
+        <div v-else>
+          <div class="w-full py-4">
+            {{ targetQuestion?.Q }}
+          </div>
+          <div class="container bg-gray-200" v-if="showResponse">
+            <div>{{ targetQuestion?.R }}</div>
+            <div>{{ targetQuestion?.source }}</div>
+          </div>
+          <div class="container bg-gray-200" v-if="!showResponse">
+            <button @click="showResponse = true">Show Response</button>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="grow"></div>
-  <Countdown v-if="selectedPosition>0"></Countdown>
+    <ttmMap @pion-click="console.log"></ttmMap>
   </div>
-  <div>
-    <div v-if="defiselected">
-      <div class="w-full py-4">
-        {{ targetDefi?.Q }}
-      </div>
-      <div class="container bg-gray-200" v-if="showResponse">
-        <div>{{ targetDefi?.R }}</div>
-        <div>{{ targetDefi?.source }}</div>
-      </div>
-      <div class="container bg-gray-200" v-if="!showResponse">
-        <button @click="showResponse = true">Show Response</button>
-      </div>
-    </div>
-    <div v-else>
-      <div class="w-full py-4">
-        {{ targetQuestion?.Q }}
-      </div>
-      <div class="container bg-gray-200" v-if="showResponse">
-        <div>{{ targetQuestion?.R }}</div>
-        <div>{{ targetQuestion?.source }}</div>
-      </div>
-      <div class="container bg-gray-200" v-if="!showResponse">
-        <button @click="showResponse = true">Show Response</button>
-      </div>
-    </div>
-  </div>
-  <ttmMap></ttmMap>
 </template>
 
 <script setup lang="ts">
@@ -77,7 +92,8 @@ const showResponse = ref(false);
 
 onMounted(async () => {
   // const baseUrl = "http://192.168.1.133:3000";
-  const baseUrl = "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
+  const baseUrl =
+    "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
   const index = (await (await fetch(`${baseUrl}/fr/index.json`)).json()) as {
     theme: string;
     file: string;
@@ -135,7 +151,7 @@ const changeQuestion = (event: Event) => {
 
 const resetForm = () => {
   selectedPosition.value = "-1";
-  selectTheme.value='---'
+  selectTheme.value = "---";
   // defiselected.value=hasdefi.value
 };
 </script>

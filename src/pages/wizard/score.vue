@@ -58,7 +58,6 @@
     </div>
   </div>
 
-    <Ttm v-if="scoreStore.targetGame=='Tu Te Mets Combien'"></Ttm>
 
 
 </template>
@@ -67,7 +66,6 @@
 import { useScoreStore } from "./store";
 import editscore from "./editscore.vue";
 import toggleSwitch from "../../components/toggleswitch.vue";
-import Ttm from "../ttm/ttm.vue";
 import { ref } from "vue";
 const scoreStore = useScoreStore();
 const activeUser = ref("");
