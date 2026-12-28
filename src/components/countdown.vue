@@ -2,9 +2,9 @@
   <div class="flex items-center gap-3" role="timer" aria-live="polite">
     <span class="min-w-16 text-xl tabular-nums">{{ formattedTime }}</span>
     <button type="button" @click="toggleTimer" class="bg-blue-400">
-      {{ running ? "Pause" : remainingSeconds === 0 ? "Recommencer" : "Demarrer" }}
+      {{ running ? "Stop" : remainingSeconds === 0 ? "Go" : "Go" }}
     </button>
-    <button type="button" @click="resetTimer" class="bg-blue-400">Reset</button>
+    <button type="button" @click="resetTimer" class="bg-blue-400">R</button>
   </div>
 </template>
 

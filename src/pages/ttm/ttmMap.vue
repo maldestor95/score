@@ -62,9 +62,9 @@
               {{
                 pion.position === 0
                   ? "Départ"
-                  : pion.position === trackPositions.length
+                  : pion.position === ttmConst.trackPositions.length
                     ? "Arrivée"
-                    : `${pion.position} / ${trackPositions.length - 1}`
+                    : `${pion.position} / ${ttmConst.trackPositions.length - 1}`
               }}
             </td>
           </tr>
@@ -103,41 +103,8 @@ type PionInput = {
   marker?: number;
 };
 
-const trackPositions = [
-  { categorie: "plaisir", left: 22.1, top: 88.9 },
-  { categorie: "mature", left: 30.2, top: 88.9 },
-  { categorie: "improbable", left: 38.1, top: 88.9 },
-  { categorie: "scolaire", left: 46.5, top: 88.9 },
-  { categorie: "plaisir", left: 54.8, top: 88.7 },
-  { categorie: "challenge", left: 62.8, top: 88.4 },
-  { categorie: "mature", left: 70.6, top: 88.2 },
-  { categorie: "improbable", left: 78.1, top: 88.0 },
-  { categorie: "scolaire", left: 85.2, top: 81.8 },
-  { categorie: "plaisir", left: 88.9, top: 76 },
-  { categorie: "mature", left: 88.9, top: 66.3 },
-  { categorie: "improbable", left: 90.3, top: 56.4 },
-  { categorie: "scolaire", left: 84, top: 50 },
-  { categorie: "challenge", left: 77.3, top: 50.8 },
-  { categorie: "mature", left: 70.2, top: 53.6 },
-  { categorie: "improbable", left: 63, top: 55.2 },
-  { categorie: "plaisir", left: 57, top: 57.9 },
-  { categorie: "scolaire", left: 47, top: 60.0 },
-  { categorie: "mature", left: 40, top: 62.2 },
-  { categorie: "challenge", left: 31, top: 64.7 },
-  { categorie: "improbable", left: 24, top: 67.1 },
-  { categorie: "scolaire", left: 16, top: 65 },
-  { categorie: "plaisir", left: 11, top: 60 },
-  { categorie: "mature", left: 9.8, top: 48 },
-  { categorie: "improbable", left: 13, top: 38 },
-  { categorie: "plaisir", left: 21, top: 33.0 },
-  { categorie: "mature", left: 29, top: 30.6 },
-  { categorie: "improbable", left: 37, top: 30.6 },
-  { categorie: "scolaire", left: 46, top: 30.6 },
-  { categorie: "plaisir", left: 53, top: 30.6 },
-  { categorie: "challenge", left: 62, top: 30.6 },
-  { categorie: "plaisir", left: 69, top: 30.6 },
-  { categorie: "challenge", left: 86.0, top: 27.0 },
-] as const;
+
+import ttmConst from './ttm.const.ts'
 
 const startPositions = [
   { left: 7.0, top: 87.5 },
@@ -159,8 +126,8 @@ const scoreError = ref("");
 const showName = ref(false);
 
 const validatePosition = (position: number) => {
-  if (!Number.isInteger(position) || position < 0 || position > trackPositions.length) {
-    throw new RangeError(`La position doit être comprise entre 0 et ${trackPositions.length}.`);
+  if (!Number.isInteger(position) || position < 0 || position > ttmConst.trackPositions.length) {
+    throw new RangeError(`La position doit être comprise entre 0 et ${ttmConst.trackPositions.length}.`);
   }
 };
 
@@ -214,7 +181,7 @@ const pionStyle = (pion: Pion, index: number) => {
     };
   }
 
-  const position = trackPositions[pion.position - 1];
+  const position = ttmConst.trackPositions[pion.position - 1];
   const pionsOnPosition = pions.value.filter((item) => item.position === pion.position);
   const positionIndex = pionsOnPosition.findIndex((item) => item.id === pion.id);
   const angle = (2 * Math.PI * positionIndex) / pionsOnPosition.length;
@@ -239,7 +206,7 @@ const openScoreInput = (pion: Pion) => {
 
 const handlePionClick = (pion: Pion) => {
   const categorie =
-    pion.position === 0 ? null : trackPositions[pion.position - 1]?.categorie ?? null;
+    pion.position === 0 ? null : ttmConst.trackPositions[pion.position - 1]?.categorie ?? null;
   emit("pion-click", { pion, categorie });
   openScoreInput(pion);
 };
@@ -261,7 +228,7 @@ const advancePion = (score:number) => {
   const selecteduser= scoreStore.getUsers.findIndex(u=>u.name==seleectedName.name)
   scoreStore.editCurrentRound(selecteduser, score)
   scoreStore.newRound()
-    pion.position = Math.min(trackPositions.length, pion.position + score);
+    pion.position = Math.min(ttmConst.trackPositions.length, pion.position + score);
   if (score!=-1) closeScoreInput();
 };
 

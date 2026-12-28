@@ -1,30 +1,32 @@
 [
     {
         "theme": "Les Hauts-de-France",
-        "file": "les-hauts-de-france.json"
+        "file": "les-hauts-de-france.json",
+        "categorie":"plaisir"
     },
     {
         "theme": "Le vocabulaire anglais",
-        "file": "le-vocabulaire-anglais.json"
+        "file": "le-vocabulaire-anglais.json",
+        "categorie":"scolaire"
     },
     {
         "theme": "Le sport français",
-        "file": "le-sport-francais.json"
+        "file": "le-sport-francais.json",
+        "categorie":"plaisir"
     },
     {
         "theme": "L'histoire de France",
-        "file": "l-histoire-de-france.json"
+        "file": "l-histoire-de-france.json",
+        "categorie":"scolaire"
     },
     {
         "theme": "Les animaux d'Afrique",
-        "file": "les-animaux-d-afrique.json"
+        "file": "les-animaux-d-afrique.json",
+        "categorie":"scolaire"
     },
     {
         "theme": "Voiture",
-        "file": "voiture.json"
-    },
-    {
-        "theme": "Les Marseillais",
-        "file": "les-marseillais.json"
+        "file": "voiture.json",
+        "categorie":"plaisir"
     }
 ]
