@@ -10,16 +10,22 @@
       <div
         v-for="(pion, index) in pions"
         :key="pion.id"
-        class="score-track__pion-container"
+        class="score-track__pion-container "
         :style="pionStyle(pion, index)"
       >
         <button
           type="button"
           class="score-track__pion"
+          :class="{ 'hover:scale-150': showName }"
           :style="pionMarkerStyle(pion.marker)"
           :aria-label="`Déplacer ${pion.name}, case ${pion.position}`"
           @click.stop="handlePionClick(pion)"
+          @mouseover="showName=true"
+          @mouseleave="showName=false"
         />
+        <div :class="{'bg-white':showName, 'invisible':!showName}" class="mx-auto rounded-lg">
+         {{pion.name}}
+        </div>
       </div>
     </div>
 
@@ -115,22 +121,21 @@ const trackPositions = [
   { categorie: "mature", left: 70.2, top: 53.6 },
   { categorie: "improbable", left: 63, top: 55.2 },
   { categorie: "plaisir", left: 57, top: 57.9 },
-  { categorie: "scolaire", left: 54.0, top: 60.0 },
-  { categorie: "mature", left: 47.3, top: 62.2 },
-  { categorie: "challenge", left: 40.2, top: 64.7 },
-  { categorie: "improbable", left: 31.9, top: 67.1 },
-  { categorie: "scolaire", left: 23.9, top: 69.6 },
-  { categorie: "plaisir", left: 15.7, top: 66.9 },
-  { categorie: "mature", left: 9.8, top: 56.8 },
-  { categorie: "improbable", left: 8.9, top: 46.5 },
-  { categorie: "plaisir", left: 13.1, top: 35.0 },
-  { categorie: "mature", left: 20.8, top: 30.6 },
-  { categorie: "improbable", left: 28.9, top: 30.6 },
-  { categorie: "scolaire", left: 37.4, top: 30.6 },
-  { categorie: "plaisir", left: 45.7, top: 30.6 },
-  { categorie: "challenge", left: 54.0, top: 30.6 },
-  { categorie: "plaisir", left: 62.5, top: 30.6 },
-  { categorie: "plaisir", left: 70.3, top: 30.6 },
+  { categorie: "scolaire", left: 47, top: 60.0 },
+  { categorie: "mature", left: 40, top: 62.2 },
+  { categorie: "challenge", left: 31, top: 64.7 },
+  { categorie: "improbable", left: 24, top: 67.1 },
+  { categorie: "scolaire", left: 16, top: 65 },
+  { categorie: "plaisir", left: 11, top: 60 },
+  { categorie: "mature", left: 9.8, top: 48 },
+  { categorie: "improbable", left: 13, top: 38 },
+  { categorie: "plaisir", left: 21, top: 33.0 },
+  { categorie: "mature", left: 29, top: 30.6 },
+  { categorie: "improbable", left: 37, top: 30.6 },
+  { categorie: "scolaire", left: 46, top: 30.6 },
+  { categorie: "plaisir", left: 53, top: 30.6 },
+  { categorie: "challenge", left: 62, top: 30.6 },
+  { categorie: "plaisir", left: 69, top: 30.6 },
   { categorie: "challenge", left: 86.0, top: 27.0 },
 ] as const;
 
@@ -151,6 +156,7 @@ const pions = ref<Pion[]>([]);
 const selectedPionId = ref<string | null>(null);
 const scoreInput = ref<number | null>(1);
 const scoreError = ref("");
+const showName = ref(false);
 
 const validatePosition = (position: number) => {
   if (!Number.isInteger(position) || position < 0 || position > trackPositions.length) {
@@ -250,8 +256,11 @@ const advancePion = (score:number) => {
   if (score === null || !Number.isInteger(score) || score < -1 || score > 10 || !pion) {
     scoreError.value = "Saisis un nombre entier entre 1 et 10.";
     return;
-  }
-
+    }
+    const seleectedName= pions.value.find(p=>p.id==selectedPionId.value)||{name:""}
+  const selecteduser= scoreStore.getUsers.findIndex(u=>u.name==seleectedName.name)
+  scoreStore.editCurrentRound(selecteduser, score)
+  scoreStore.newRound()
     pion.position = Math.min(trackPositions.length, pion.position + score);
   if (score!=-1) closeScoreInput();
 };
@@ -264,7 +273,8 @@ const syncPionsWithPlayers = () => {
       return {
         id: player.userId,
         name: player.name,
-        position: currentPion?.position ?? 0,
+          position: scoreStore.getScore(index),
+          //. currentPion?.position ?? 0,
         marker: currentPion?.marker ?? index % 6,
       };
     })
@@ -323,6 +333,7 @@ defineExpose({ showPions, positionPion });
   border: 0;
   padding: 0;
   cursor: pointer;
+  @apply transition delay-150 duration-300 ease-in-out
 }
 
 .score-track__players {
