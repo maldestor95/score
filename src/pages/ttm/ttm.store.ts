@@ -13,7 +13,7 @@ interface State {
         position: number,
         categorie: categorie
     },
-    step: number,
+    step: steps,
     activePlayerId: string
 }
 
@@ -45,6 +45,18 @@ const getQuestions = async (): Promise<questionsT> => {
     );
     return questionsCollection
 }
+const stepsTable = [
+    '',
+    'categorie',
+    'theme',
+    'questionOrDefi',
+    'question',
+    'resultat',
+] as const
+
+type steps = typeof stepsTable[number]
+
+
 
 export const useTtmStore = defineStore('ttm', {
     state: (): State => ({
@@ -55,7 +67,7 @@ export const useTtmStore = defineStore('ttm', {
             DefiOrQuestion: 'question',
             position: -1
         },
-        step: 1,
+        step: '',
         activePlayerId: ''
     }),
     getters: {
@@ -91,6 +103,7 @@ export const useTtmStore = defineStore('ttm', {
     actions: {
         async loadQuestions() {
             this.questions = await getQuestions()
+            this.step=""
         },
         setTheme(themeName: string) {
             this.selectedQuestion.theme = themeName
@@ -124,6 +137,7 @@ export const useTtmStore = defineStore('ttm', {
         },
         setActivePlayer(pionID: string) {
             this.activePlayerId = pionID
+            this.reinitQuestion()
         },
         setNextActivePlayer() {
             const scoreStore = useScoreStore()
@@ -157,8 +171,15 @@ export const useTtmStore = defineStore('ttm', {
                 DefiOrQuestion: 'question',
                 position: -1
             }
-            this.step=1
+            this.step = 'categorie'
+            
+        },
+        nextStep() {
+            const avancement = stepsTable.indexOf(this.step)
+            this.step = stepsTable[avancement + 1]
+            
         }
+
     }
 
 

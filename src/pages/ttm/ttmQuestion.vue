@@ -1,16 +1,23 @@
 <template>
   <div>
-  <div>{{ ttmStore.step}}</div>
-    <div class="flex justify-evenly gap-2" :class="{'stepActive':stepActive==1, 'stepInActive': stepActive>1}">
-      <button
+    <div class="choice" disabled>STEP {{ ttmStore.step }}</div>
+    <div
+      class="flex justify-evenly gap-2"
+      :class="{
+        stepActive: ttmStore.step == 'categorie',
+        'stepInActive ': ttmStore.step != 'categorie',
+      }"
+    >
+      <div
         v-for="cat in ttmStore.getPossibleCategorie"
         :key="cat"
         @click="
           if (['---'].includes(ttmStore.selectedQuestion.categorie)) {
             ttmStore.setCategorie(cat);
-            ttmStore.step = 2;
+            ttmStore.nextStep();
           }
         "
+        class="choice"
         :class="{
           'bg-gray-300': !['---', cat].includes(ttmStore.selectedQuestion.categorie),
           'hover:cursor-not-allowed': !['---'].includes(
@@ -19,54 +26,70 @@
         }"
       >
         {{ cat }}
-      </button>
+      </div>
     </div>
 
-    <div :class="{'stepActive':stepActive==2, 'stepInActive': stepActive>2}"
-    class="grid grid-cols-2 "
+    <div
+      :class="{
+        stepActive: ttmStore.step == 'theme',
+        stepInActive: ttmStore.step != 'theme',
+      }"
+      class="grid grid-cols-2"
     >
-      <button
+      <div
         v-for="theme in ttmStore.getListThemeForCategorie"
         :key="theme"
         @click="
           ttmStore.setTheme(theme);
-          ttmStore.step = 3;
+          ttmStore.nextStep();
         "
+        class="choice"
       >
         {{ theme }}
-      </button>
+      </div>
     </div>
 
-    <div :class="{'stepActive':stepActive==3, 'stepInActive': stepActive>3}">
-      <button
+    <div
+      :class="{
+        stepActive: ttmStore.step == 'questionOrDefi',
+        stepInActive: ttmStore.step != 'questionOrDefi',
+      }"
+    >
+      <div
         v-if="ttmStore.hasdefi"
+        class="choice"
         @click="
           ttmStore.setDefiOrQuestion('defi');
-          ttmStore.step = 3;
+          ttmStore.nextStep();
         "
       >
         defi
-      </button>
-      <button
+      </div>
+      <div
         @click="
           ttmStore.setDefiOrQuestion('question');
-
-          ttmStore.step = 3;
+          ttmStore.nextStep();
         "
+        class="choice"
       >
         question
-      </button>
+      </div>
     </div>
 
-    <div :class="{'stepActive':stepActive==4, 'stepInActive': stepActive>4}">
+    <div
+      :class="{
+        stepActive: ttmStore.step == 'question',
+        stepInActive: ttmStore.step != 'question',
+      }"
+    >
       <div class="grid grid-cols-5 justify-evenly">
         <div
           v-for="th in 10"
           @click="
             setQuestion(th);
-            ttmStore.step = 4;
+            ttmStore.nextStep();
           "
-          class="selectNumber"
+          class="choice"
           :class="{ selectedQuestion: selectedPosition == th }"
         >
           {{ th }}
@@ -74,9 +97,14 @@
       </div>
     </div>
 
-    <div :class="{'stepActive':stepActive==5, 'stepInActive': stepActive>5}">
-      <button @click="ttmStore.correctAnswer">bonne réponse</button>
-      <button @click="ttmStore.wrongAnswer">mauvaise réponse</button>
+    <div
+      :class="{
+        stepActive: ttmStore.step == 'resultat',
+        stepInActive: ttmStore.step != 'resultat',
+      }"
+    >
+      <div class="choice" @click="ttmStore.correctAnswer">bonne réponse</div>
+      <div class="choice" @click="ttmStore.wrongAnswer">mauvaise réponse</div>
     </div>
 
     <div v-if="ttmStore.step > 0 /*== 4*/" @click="ttmStore.step = 1">Q/R</div>
@@ -84,7 +112,7 @@
       <div v-if="selectedPosition != -1 && defiOrQuestionChoice != 'none'">
         <div>{{ ttmStore.selectedQuestion.theme }}</div>
         <div class="question">{{ activeQuestion.Q }}</div>
-        <button @click="showResponse = true">Réponse</button>
+        <div class="choice" @click="showResponse = true">Réponse</div>
         <template v-if="showResponse">
           <div class="reponse">{{ activeQuestion.R }}</div>
           <div class="source">{{ activeQuestion.source }}</div>
@@ -114,8 +142,8 @@ const setQuestion = (n: number) => {
 };
 
 const stepActive = computed(() => {
-  return ttmStore.step
-})
+  return ttmStore.step;
+});
 </script>
 
 <style scoped>
@@ -140,9 +168,12 @@ const stepActive = computed(() => {
   @apply bg-green-300;
 }
 .stepInActive {
-  @apply border-4 border-blue-800 
+  @apply cursor-not-allowed pointer-events-none bg-slate-200 italic text-slate-600  border-2;
 }
 .stepActive {
-  @apply border-4 border-green-500 
+  @apply border-2 border-dashed border-blue-500 ;
+}
+.choice {
+  @apply bg-blue-300 rounded-md m-2 h-8 cursor-pointer;
 }
 </style>
