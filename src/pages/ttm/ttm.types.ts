@@ -9,4 +9,5 @@ export type questionsT = {
   theme: string;
   questions: questionT[];
   defis?: questionT[];
+  categorie: string
 }[] ;

@@ -2,7 +2,7 @@
   <div class="flex flex-wrap md:flex-nowrap">
   
     
-    <TtmQuestion class="w-[50%]"></TtmQuestion>
+    <TtmQuestion class="w-[30%] bg-red-200"></TtmQuestion>
 
     <ttmMap @pion-click="console.log" class="basis-3/4" ></ttmMap>
 
@@ -10,6 +10,7 @@
     <Countdown
         class="border-2 border-dashed border-black rounded-lg p-2 "
       ></Countdown>
+      <div>{{ ttmStore.getActiveThemeQuestions }}</div>
 </template>
 
 <script setup lang="ts">

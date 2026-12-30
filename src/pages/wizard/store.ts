@@ -7,7 +7,8 @@ interface State {
     trackBets: boolean
     scoreSteps: number[]
     betSteps: number[]
-    targetGame: string
+    targetGame: string,
+    activePlayer: number
 }
 
 export type UserInfo = {
@@ -29,14 +30,15 @@ const DefaultSettings = () => {
         trackBets: false,
         scoreSteps: [1, 5, 10],
         betSteps: [1, 2, 5, 10],
-        targetGame: 'Uno'
+        targetGame: 'Uno',
+        activePlayer:''
     }
 }
 
 const gameSetup = [
     { game: 'Uno', steps: [-20, -10, -5, -2, -1, 1, 2, 5, 10, 20], betSteps: [] },
     { game: 'Wizard', steps: [-20, -10, 10, 20], betSteps: [-1, 1] },
-    { game: '301', steps: [-20, -10, -5, -2, -1, 1, 2, 5, 10, 20], betSteps: [], initialScore:301 },
+    { game: '301', steps: [-20, -10, -5, -2, -1, 1, 2, 5, 10, 20], betSteps: [], initialScore: 301 },
 ]
 
 const preDefinedGames = gameSetup.map(game => game.game)
@@ -175,9 +177,16 @@ export const useScoreStore = defineStore('scores', {
         getCumulativeScore(userId: number): number | number[] {
             return this.cumulativeScore[userId]
         },
-setInitialScoreForAllPlayers(initScore: number) {
-    this.userList.forEach(uu => { uu.scorePerRound.push(initScore); uu.betPerRound.push(0) })
-}
+        setInitialScoreForAllPlayers(initScore: number) {
+            this.userList.forEach(uu => { uu.scorePerRound.push(initScore); uu.betPerRound.push(0) })
+        },
+        setActivePlayer(userId: string) {
+            this.activePlayer = this.userList.findIndex(user => user.userId === userId)
+            updateLocalStorage(this.$state)
+        },
+        getCurrentScoreForActivePlayer() {
+            return this.cumulativeScore[this.activePlayer] 
+        }
     }
 })
 

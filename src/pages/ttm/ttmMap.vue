@@ -16,14 +16,14 @@
         <button
           type="button"
           class="score-track__pion"
-          :class="{ 'hover:scale-150': showName }"
+          :class="{ 'hover:scale-150': showName, 'scale-150':activePlayerId == pion.id }""
           :style="pionMarkerStyle(pion.marker)"
           :aria-label="`Déplacer ${pion.name}, case ${pion.position}`"
           @click.stop="handlePionClick(pion)"
           @mouseover="showName=true"
           @mouseleave="showName=false"
         />
-        <div :class="{'bg-white':showName, 'invisible':!showName}" class="mx-auto rounded-lg">
+        <div :class="{'bg-white':showName|| activePlayerId == pion.id, 'invisible':!(showName|| activePlayerId == pion.id)}" class="mx-auto rounded-lg">
          {{pion.name}}
         </div>
       </div>
@@ -48,6 +48,7 @@
             @click="openScoreInput(pion)"
             @keydown.enter="openScoreInput(pion)"
             @keydown.space.prevent="openScoreInput(pion)"
+            :class="{'bg-yellow-50 border-2 border-dashed border-blue-500':activePlayerId==pion.id}"
           >
             <th scope="row">{{ pion.name }}</th>
             <td>
@@ -86,7 +87,7 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted, ref, watch } from "vue";
+import { computed, onMounted, ref, watch } from "vue";
 import { useScoreStore } from "../wizard/store";
 
 type Pion = {
@@ -105,7 +106,7 @@ type PionInput = {
 
 
 import ttmConst from './ttm.const.ts'
-
+import { useTtmStore } from "./ttm.store.ts";
 const startPositions = [
   { left: 7.0, top: 87.5 },
   { left: 12.0, top: 87.5 },
@@ -116,6 +117,7 @@ const startPositions = [
 ] as const;
 
 const scoreStore = useScoreStore();
+const ttmStore=useTtmStore()
 const emit = defineEmits<{
   (event: "pion-click", payload: { pion: Pion; categorie: string | null }): void;
 }>();
@@ -199,15 +201,17 @@ const pionMarkerStyle = (marker: number) => ({
 });
 
 const openScoreInput = (pion: Pion) => {
-  selectedPionId.value = pion.id;
+  ttmStore.setActivePlayer(pion.id);
   scoreInput.value = 1;
   scoreError.value = "";
 };
 
 const handlePionClick = (pion: Pion) => {
   const categorie =
-    pion.position === 0 ? null : ttmConst.trackPositions[pion.position - 1]?.categorie ?? null;
+    pion.position === 0 ? '---' : ttmConst.trackPositions[pion.position - 1]?.categorie ?? '---';
   emit("pion-click", { pion, categorie });
+  ttmStore.setCategorie(categorie);
+  scoreStore.setActivePlayer(pion.id)
   openScoreInput(pion);
 };
 
@@ -248,10 +252,14 @@ const syncPionsWithPlayers = () => {
   );
 };
 
+const activePlayerId = computed(() => {
+  return ttmStore.activePlayerId
+})
 watch(
   () => scoreStore.getUsers.map((player) => ({ id: player.userId, name: player.name })),
   syncPionsWithPlayers
 );
+watch(scoreStore.cumulativeScore, syncPionsWithPlayers)
 
 onMounted(() => {
   syncPionsWithPlayers();

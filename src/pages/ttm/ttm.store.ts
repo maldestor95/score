@@ -1,34 +1,42 @@
 import { defineStore } from "pinia"
 import { questionsT, questionT } from "./ttm.types";
 import ttmConst from "./ttm.const";
+import { useScoreStore } from "../wizard/store.ts";
+
+
 
 interface State {
     questions: questionsT,
-    categorie: categorie,
     selectedQuestion: {
         theme: string,
         DefiOrQuestion: "defi" | "question",
-        position:number
-    }
+        position: number,
+        categorie:categorie
+    },
+    step: number,
+    activePlayerId:string
 }
 
-type categorie = 'plaisir' | 'mature' | 'improbable' | 'scolaire' | 'plaisir'|'challenge'|'';
-const getQuestions = async (): Promise<questionsT> =>{
-    // const baseUrl = "http://192.168.1.133:3000";
-    const baseUrl =
-         "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
+type categorie = 'plaisir' | 'mature' | 'improbable' | 'scolaire' | 'plaisir'|'challenge'|'---';
+
+const getQuestions = async (): Promise<questionsT> => {
+    const baseUrl = "http://192.168.1.133:3000";
+    // const baseUrl =        //  "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
      
     const indexFile = (await (await fetch(`${baseUrl}/fr/index.json`)).json()) as {
         theme: string;
         file: string;
+        categorie: categorie;
      }[];
      
 
     const questionsCollection= await Promise.all(
         indexFile.map(async (entry) => {
             const theme = await (await fetch(`${baseUrl}/fr/${entry.file}`)).json();
+            console.log(theme)
             return {
                 theme: entry.theme,
+                categorie:entry.categorie,
                 questions: (theme.questions as questionT[]?? []),
                 defis: (theme.defis as questionT[]?? []),
             };
@@ -40,15 +48,20 @@ const getQuestions = async (): Promise<questionsT> =>{
 export const useTtmStore = defineStore('ttm', {
     state: (): State => ({
         questions: [],
-        categorie: "",
         selectedQuestion: {
             theme: '---',
+            categorie: 'plaisir',
             DefiOrQuestion: 'question',
             position: -1
-        }
+        },
+        step: 1,
+        activePlayerId:''
     }),
     getters: {
         getListThemes: (state) => { return state.questions.map(q => q.theme) },
+        getListThemeForCategorie: (state) => {
+            return state.questions.filter(q => q.categorie==state.selectedQuestion.categorie).map(q => q.theme)
+        },
         getActiveThemeQuestions: (state) => {
             return state.questions.filter(q=>q.theme==state.selectedQuestion.theme)[0]
         },
@@ -58,8 +71,8 @@ export const useTtmStore = defineStore('ttm', {
             // if (Object.keys(activeTheme).includes('defis') == false) return false
             if (activeTheme.defis?.length==0) return false
             return true
-        }
-
+        },
+        getActivePlayerId:(state)=>{ return state.activePlayerId}
     },
     actions: {
         async loadQuestions() {
@@ -67,6 +80,9 @@ export const useTtmStore = defineStore('ttm', {
         },
         setTheme(themeName:string) {
             this.selectedQuestion.theme=themeName
+        },
+        setCategorie(categoryName: categorie ) {
+             this.selectedQuestion.categorie=categoryName
         },
         setPosition(position=-2) {
             this.selectedQuestion.position=position
@@ -91,6 +107,17 @@ export const useTtmStore = defineStore('ttm', {
             const result= this.getActiveThemeQuestions.questions[this.selectedQuestion.position]
             
             return result == undefined ? emptyQ : result;
+        },
+        setActivePlayer(pionID: string) {
+            this.activePlayerId=pionID
+        },
+        correctAnswer() {
+            const scoreStore = useScoreStore()
+            const userIdPosition = scoreStore.getUsers.findIndex(u => u.userId == this.activePlayerId)
+            if (userIdPosition > -1) {
+                scoreStore.editCurrentRound(userIdPosition, this.selectedQuestion.position)
+                scoreStore.newRound()
+            }
         }
     }
 
