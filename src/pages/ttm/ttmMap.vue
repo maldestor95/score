@@ -16,7 +16,7 @@
         <button
           type="button"
           class="score-track__pion"
-          :class="{ 'hover:scale-150': showName, 'scale-150':activePlayerId == pion.id }""
+          :class="{ 'hover:scale-150': showName, 'scale-150':activePlayerId == pion.id }"
           :style="pionMarkerStyle(pion.marker)"
           :aria-label="`Déplacer ${pion.name}, case ${pion.position}`"
           @click.stop="handlePionClick(pion)"
@@ -71,18 +71,9 @@
           </tr>
         </tbody>
       </table>
-      <div class="grid grid-cols-2 gap-x-20 gap-y-5 w-24 mx-auto mt-10" v-if="selectedPionId!=null">
-        <button v-for="item in 10" @click="advancePion(item)">
-            {{ item }}
-        </button>
-        <button  @click="advancePion(-1)">
-            {{ -1 }}
-        </button>
-        <button  @click="advancePion(0)">
-            {{ 0}}
-        </button>
-      </div>
+        <div class="invisible">{{cumulatedScores}}</div>
     </aside>
+
   </div>
 </template>
 
@@ -259,7 +250,13 @@ watch(
   () => scoreStore.getUsers.map((player) => ({ id: player.userId, name: player.name })),
   syncPionsWithPlayers
 );
-watch(scoreStore.cumulativeScore, syncPionsWithPlayers)
+const cumulatedScores = computed(() => {
+  const scores = ttmStore.getCurrentScores
+  for (let index = 0; index < pions.value.length; index++) {
+    pions.value[index].position=scores[index]
+  }
+  return ttmStore.getCurrentScores
+})
 
 onMounted(() => {
   syncPionsWithPlayers();

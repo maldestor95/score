@@ -72,7 +72,11 @@ export const useTtmStore = defineStore('ttm', {
             if (activeTheme.defis?.length==0) return false
             return true
         },
-        getActivePlayerId:(state)=>{ return state.activePlayerId}
+        getActivePlayerId: (state) => { return state.activePlayerId },
+        getCurrentScores: () => {
+            const scoreStore = useScoreStore()
+            return scoreStore.totalScore
+        }
     },
     actions: {
         async loadQuestions() {

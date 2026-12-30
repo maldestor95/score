@@ -71,6 +71,7 @@
         </template>
       </div>
     </div>
+    <div>{{ ttmStore.getCurrentScores }}</div>
 <div class="debug">SELECTED QUESTION </div>
 {{ ttmStore.selectedQuestion }}
 
