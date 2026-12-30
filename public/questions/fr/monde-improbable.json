@@ -1,0 +1,29 @@
+
+{
+  "theme": "Le monde à l'envers",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Comment appelle-t-on le fait de voyager dans le passé ou dans le futur ?","R":"Le voyage dans le temps.","source":"","position":1},
+    {"Q":"Quel écrivain a écrit le roman La Machine à explorer le temps ?","R":"H. G. Wells.","source":"https://www.britannica.com/topic/The-Time-Machine-novel-by-Wells","position":2},
+    {"Q":"Quel personnage de fiction est célèbre pour voyager dans le temps à bord d'une DeLorean ?","R":"Marty McFly, dans Retour vers le futur.","source":"https://www.universalpictures.com/","position":3},
+    {"Q":"Comment appelle-t-on un univers parallèle imaginé comme une autre version possible de notre réalité ?","R":"Un univers parallèle.","source":"https://science.nasa.gov/","position":4},
+    {"Q":"Quel physicien est célèbre pour sa théorie de la relativité, qui a profondément modifié notre compréhension du temps et de l'espace ?","R":"Albert Einstein.","source":"https://www.nobelprize.org/prizes/physics/1921/einstein/facts/","position":5},
+    {"Q":"Dans quel film un personnage remonte-t-il le temps grâce à une DeLorean ?","R":"Retour vers le futur.","source":"https://www.universalpictures.com/","position":6},
+    {"Q":"Comment appelle-t-on une histoire dans laquelle les événements se déroulent dans un ordre chronologique inversé ?","R":"Une narration à rebours.","source":"","position":7},
+    {"Q":"Quel phénomène physique permet à deux horloges de mesurer des durées différentes selon leur vitesse ou leur environnement gravitationnel ?","R":"La dilatation du temps, prévue par la relativité.","source":"https://www.nasa.gov/","position":8},
+    {"Q":"Quel célèbre paradoxe de voyage dans le temps imagine qu'un voyageur empêche la naissance de l'un de ses ancêtres ?","R":"Le paradoxe du grand-père.","source":"https://www.britannica.com/science/time-travel","position":9},
+    {"Q":"Comment appelle-t-on une hypothèse selon laquelle un événement futur pourrait influencer un événement passé ?","R":"La rétrocausalité.","source":"https://plato.stanford.edu/entries/causation-backwards/","position":10}
+  ],
+  "defis": [
+    {"Q":"Imagine que tu te réveilles en 1850 avec ton téléphone portable. Explique ce que tu fais.","R":"Raconter une aventure amusante.","source":"","position":1},
+    {"Q":"Tu peux voyager dans le futur de 100 ans. Cite trois choses que tu aimerais découvrir.","R":"Présenter trois découvertes imaginaires.","source":"","position":2},
+    {"Q":"Imagine que les enfants dirigent le monde et que les adultes doivent aller à l'école.","R":"Décrire une journée dans cette société.","source":"","position":3},
+    {"Q":"Tu retournes à l'époque des dinosaures avec ton sac de courses. Comment te débrouilles-tu ?","R":"Inventer une stratégie de survie amusante.","source":"","position":4},
+    {"Q":"Imagine que les animaux deviennent les maîtres du monde et que les humains doivent travailler pour eux.","R":"Décrire une journée dans ce monde inversé.","source":"","position":5},
+    {"Q":"Tu peux rencontrer ton double dans 30 ans. Quelles sont les trois questions que tu lui poses ?","R":"Présenter trois questions originales.","source":"","position":6},
+    {"Q":"Imagine une journée pendant laquelle tout le monde dit exactement le contraire de ce qu'il pense.","R":"Décrire trois situations absurdes.","source":"","position":7},
+    {"Q":"Tu te retrouves en 2126 et tu découvres que les voitures sont remplacées par des animaux volants. Décris ton trajet pour aller travailler.","R":"Raconter une scène futuriste amusante.","source":"","position":8},
+    {"Q":"Tu as la possibilité de modifier un événement historique, mais uniquement pour une raison complètement ridicule. Que changes-tu ?","R":"Présenter une modification et ses conséquences.","source":"","position":9},
+    {"Q":"Tu dois expliquer à une personne de l'année 1800 comment fonctionne notre monde actuel, mais tu n'as pas le droit d'utiliser les mots téléphone, Internet, voiture ou télévision.","R":"Faire une explication de 60 secondes en utilisant d'autres descriptions.","source":"","position":10}
+  ]
+}

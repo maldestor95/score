@@ -260,6 +260,8 @@ const cumulatedScores = computed(() => {
 
 onMounted(() => {
   syncPionsWithPlayers();
+  ttmStore.activePlayerId=''
+
 });
 
 defineExpose({ showPions, positionPion });

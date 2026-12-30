@@ -1,0 +1,29 @@
+
+{
+  "theme": "Si j'étais roi du monde",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Quel est le titre porté par un souverain qui règne sur un royaume ?","R":"Un roi.","source":"","position":1},
+    {"Q":"Comment appelle-t-on une règle officielle décidée par une autorité politique ?","R":"Une loi.","source":"","position":2},
+    {"Q":"Quel objet symbolise traditionnellement le pouvoir royal et se porte sur la tête ?","R":"Une couronne.","source":"","position":3},
+    {"Q":"Comment appelle-t-on la résidence officielle d'un roi ou d'une reine ?","R":"Un palais royal.","source":"","position":4},
+    {"Q":"Quel roi de France est surnommé le Roi-Soleil ?","R":"Louis XIV.","source":"https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv","position":5},
+    {"Q":"Comment appelle-t-on le pouvoir exercé par un seul souverain héréditaire ?","R":"La monarchie héréditaire.","source":"https://www.vie-publique.fr/","position":6},
+    {"Q":"Quel célèbre document anglais de 1215 a limité certains pouvoirs du roi Jean sans Terre ?","R":"La Magna Carta, ou Grande Charte.","source":"https://www.bl.uk/magna-carta","position":7},
+    {"Q":"Quel roi français a fait construire le château de Versailles à partir d'un pavillon de chasse de son père ?","R":"Louis XIV.","source":"https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv","position":8},
+    {"Q":"Comment appelle-t-on un système politique dans lequel le chef de l'État est élu plutôt que d'hériter de son pouvoir ?","R":"Une république.","source":"https://www.vie-publique.fr/","position":9},
+    {"Q":"Quel philosophe français des Lumières a défendu le principe de séparation des pouvoirs dans De l'esprit des lois ?","R":"Montesquieu.","source":"https://www.bnf.fr/","position":10}
+  ],
+  "defis": [
+    {"Q":"Imagine une loi qui rendrait la vie quotidienne beaucoup plus drôle.","R":"Présenter une loi et expliquer son intérêt.","source":"","position":1},
+    {"Q":"Tu es roi et tu interdis une chose totalement banale. Laquelle ?","R":"Proposer une interdiction absurde.","source":"","position":2},
+    {"Q":"Invente ton hymne national en chantant quelques paroles.","R":"Faire rire ou impressionner les autres joueurs.","source":"","position":3},
+    {"Q":"Choisis trois ministres parmi les personnages présents autour de la table et explique leurs fonctions.","R":"Attribuer trois ministères amusants.","source":"","position":4},
+    {"Q":"Tu dois créer une nouvelle fête nationale. Explique ce que les habitants devront faire.","R":"Inventer une fête originale.","source":"","position":5},
+    {"Q":"Imagine un impôt complètement ridicule que tous les habitants devront payer.","R":"Présenter cet impôt et sa justification.","source":"","position":6},
+    {"Q":"Tu es roi pendant 24 heures. Quelle est ta première décision ?","R":"Présenter une décision originale et ses conséquences.","source":"","position":7},
+    {"Q":"Rédige oralement un discours royal pour interdire les mauvaises journées du lundi.","R":"Faire un discours solennel et amusant.","source":"","position":8},
+    {"Q":"Tu dois choisir un animal comme Premier ministre. Lequel choisis-tu et pourquoi ?","R":"Présenter un choix argumenté et drôle.","source":"","position":9},
+    {"Q":"Tu deviens roi du monde et tu as le pouvoir de modifier trois règles de la société. Présente tes trois décisions et explique comment elles vont transformer l'humanité.","R":"Faire un discours royal de 60 secondes.","source":"","position":10}
+  ]
+}

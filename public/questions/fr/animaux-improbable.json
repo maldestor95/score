@@ -1,0 +1,29 @@
+
+{
+  "theme": "Les animaux complètement fous",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Quel animal peut dormir debout ?","R":"Le cheval.","source":"https://www.nationalgeographic.com/animals","position":1},
+    {"Q":"Quel animal possède trois cœurs ?","R":"La pieuvre.","source":"https://ocean.si.edu/ocean-life/invertebrates/octopus","position":2},
+    {"Q":"Quel mammifère pond des œufs ?","R":"L'ornithorynque.","source":"https://www.australian.museum/learn/animals/mammals/platypus/","position":3},
+    {"Q":"Quel animal peut changer de couleur pour communiquer et se camoufler ?","R":"Le caméléon.","source":"https://www.nationalgeographic.com/animals","position":4},
+    {"Q":"Quel animal est capable de régénérer certains de ses membres ?","R":"L'axolotl.","source":"https://www.smithsonianmag.com/science-nature/","position":5},
+    {"Q":"Quel oiseau est célèbre pour imiter les sons et parfois la voix humaine ?","R":"Le perroquet gris du Gabon, notamment.","source":"https://www.nationalgeographic.com/animals","position":6},
+    {"Q":"Quel animal possède une langue qui peut être plus longue que son propre corps ?","R":"Le caméléon.","source":"https://www.nationalgeographic.com/animals","position":7},
+    {"Q":"Quel animal marin peut sembler se transformer en boule épineuse lorsqu'il est menacé ?","R":"Le poisson-globe.","source":"https://ocean.si.edu/ocean-life/fish/pufferfish","position":8},
+    {"Q":"Quel mammifère est capable de voler réellement et non simplement de planer ?","R":"La chauve-souris.","source":"https://www.nationalgeographic.com/animals","position":9},
+    {"Q":"Quel animal possède des empreintes digitales étonnamment similaires à celles des humains ?","R":"Le koala.","source":"https://www.australian.museum/learn/animals/mammals/koala/","position":10}
+  ],
+  "defis": [
+    {"Q":"Imite un pingouin qui essaie de séduire une autre pingouine.","R":"Faire rire les autres joueurs.","source":"","position":1},
+    {"Q":"Fais le bruit de cinq animaux différents en moins de 20 secondes.","R":"Faire reconnaître les cinq animaux.","source":"","position":2},
+    {"Q":"Imite un chat qui vient de découvrir qu'il est interdit de dormir sur le canapé.","R":"Faire deviner la situation.","source":"","position":3},
+    {"Q":"Imagine une conversation entre un chien et son vétérinaire.","R":"Jouer les deux personnages.","source":"","position":4},
+    {"Q":"Invente un animal qui mélange trois animaux existants et donne-lui un nom.","R":"Présenter une créature originale et amusante.","source":"","position":5},
+    {"Q":"Imite un coq qui se réveille en retard et découvre que le soleil est déjà levé.","R":"Faire rire les autres joueurs.","source":"","position":6},
+    {"Q":"Vends un escargot comme s'il s'agissait du meilleur animal de compagnie du monde.","R":"Convaincre les autres joueurs en 30 secondes.","source":"","position":7},
+    {"Q":"Fais deviner trois animaux uniquement avec des gestes, sans parler.","R":"Faire trouver les trois animaux.","source":"","position":8},
+    {"Q":"Imagine une compétition sportive entre une tortue, un paresseux et un kangourou.","R":"Raconter le déroulement de la compétition.","source":"","position":9},
+    {"Q":"Tu es un perroquet qui vient de découvrir les secrets de toute la famille. Fais un discours pour tout révéler.","R":"Improviser un discours drôle de 60 secondes.","source":"","position":10}
+  ]
+}

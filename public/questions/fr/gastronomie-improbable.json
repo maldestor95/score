@@ -1,0 +1,29 @@
+
+{
+  "theme": "La gastronomie de l'extrême",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Quel fruit est célèbre pour son odeur particulièrement forte et est interdit dans certains transports et hôtels en Asie ?","R":"Le durian.","source":"https://www.britannica.com/plant/durian","position":1},
+    {"Q":"Quel fromage français est célèbre pour son odeur très puissante et sa croûte lavée ?","R":"Le munster.","source":"https://www.inao.gouv.fr/","position":2},
+    {"Q":"Quel aliment japonais est connu pour sa texture très gluante et accompagne souvent le petit-déjeuner ?","R":"Le nattō, à base de soja fermenté.","source":"https://www.maff.go.jp/e/","position":3},
+    {"Q":"Quel insecte est consommé dans certaines régions du monde et est parfois vendu grillé sur les marchés ?","R":"Le grillon.","source":"https://www.fao.org/edible-insects/en/","position":4},
+    {"Q":"Quel fruit tropical est surnommé le fruit du dragon ?","R":"Le pitaya.","source":"https://www.britannica.com/plant/pitaya","position":5},
+    {"Q":"Quel plat écossais traditionnel est préparé notamment avec de l'estomac de mouton farci ?","R":"Le haggis.","source":"https://www.visitscotland.com/","position":6},
+    {"Q":"Quelle spécialité islandaise traditionnelle est préparée à partir de requin fermenté ?","R":"Le hákarl.","source":"https://www.visiticeland.com/","position":7},
+    {"Q":"Quel fromage sarde traditionnel est connu pour contenir des larves vivantes de mouche ?","R":"Le casu marzu.","source":"https://www.britannica.com/","position":8},
+    {"Q":"Quel aliment est fabriqué à partir de graines de soja fermentées et peut être transformé en une pâte très salée au Japon ?","R":"Le miso.","source":"https://www.maff.go.jp/e/","position":9},
+    {"Q":"Quel plat philippin traditionnel est préparé avec un œuf de canard contenant un embryon partiellement développé ?","R":"Le balut.","source":"https://www.britannica.com/topic/balut","position":10}
+  ],
+  "defis": [
+    {"Q":"Imagine une pizza composée de trois ingrédients complètement improbables.","R":"Présenter ta recette et lui donner un nom.","source":"","position":1},
+    {"Q":"Cite cinq aliments que tu refuserais de manger, même si on te payait.","R":"Citer cinq aliments différents.","source":"","position":2},
+    {"Q":"Fais la publicité d'un sandwich composé de chocolat, de sardines et de cornichons.","R":"Convaincre les autres joueurs de le goûter.","source":"","position":3},
+    {"Q":"Invente un nom de restaurant pour des plats complètement ratés.","R":"Trouver un nom original et amusant.","source":"","position":4},
+    {"Q":"Décris le repas le plus horrible que tu puisses imaginer.","R":"Présenter un menu complet et improbable.","source":"","position":5},
+    {"Q":"Fais deviner un aliment sans utiliser son nom ni décrire sa couleur.","R":"Les autres joueurs doivent le retrouver.","source":"","position":6},
+    {"Q":"Tu dois cuisiner un repas gastronomique avec uniquement trois ingrédients tirés au hasard. Invente le menu.","R":"Présenter une entrée, un plat ou un dessert original.","source":"","position":7},
+    {"Q":"Imagine un concours de cuisine dans lequel les candidats doivent cuisiner les yeux fermés.","R":"Décrire une épreuve amusante et ses règles.","source":"","position":8},
+    {"Q":"Vends un dessert composé de moutarde, de banane et de fromage comme la nouvelle spécialité mondiale.","R":"Faire une présentation commerciale convaincante.","source":"","position":9},
+    {"Q":"Tu es invité à la télévision pour présenter le pire repas jamais imaginé. Tu dois convaincre le public qu'il s'agit d'une révolution gastronomique.","R":"Improviser une présentation de 60 secondes.","source":"","position":10}
+  ]
+}
