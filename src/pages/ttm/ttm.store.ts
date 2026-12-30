@@ -21,8 +21,8 @@ type categorie = 'plaisir' | 'mature' | 'improbable' | 'scolaire' | 'plaisir' | 
 
 const defaultCategories: categorie[] = ['plaisir', 'scolaire', 'mature']
 const getQuestions = async (): Promise<questionsT> => {
-    const baseUrl = "http://192.168.1.133:3000";
-    // const baseUrl =        //  "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
+    // const baseUrl = "http://192.168.1.133:3000";
+    const baseUrl = "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
 
     const indexFile = (await (await fetch(`${baseUrl}/fr/index.json`)).json()) as {
         theme: string;
@@ -51,6 +51,7 @@ const stepsTable = [
     'theme',
     'questionOrDefi',
     'question',
+    'reponse',
     'resultat',
 ] as const
 
@@ -178,8 +179,12 @@ export const useTtmStore = defineStore('ttm', {
             const avancement = stepsTable.indexOf(this.step)
             this.step = stepsTable[avancement + 1]
             
+        },
+        avancement(stepName: steps) {
+            const avan=stepsTable.indexOf(stepName)
+            return stepsTable.indexOf(this.step)-avan<0
         }
-
+        
     }
 
 

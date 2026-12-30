@@ -1,16 +1,14 @@
 <template>
-  <div class="flex flex-wrap md:flex-nowrap">
-  
-    
-    <TtmQuestion class="w-[30%] bg-red-200"></TtmQuestion>
-
-    <ttmMap @pion-click="console.log" class="basis-3/4" ></ttmMap>
+  <div class="">
+    <ttmMap >
+      <TtmQuestion ></TtmQuestion>
+    </ttmMap>
 
   </div>
     <Countdown
         class="border-2 border-dashed border-black rounded-lg p-2 "
       ></Countdown>
-      <div>{{ ttmStore.getActiveThemeQuestions }}</div>
+      <!-- <div>{{ ttmStore.getActiveThemeQuestions }}</div> -->
 </template>
 
 <script setup lang="ts">

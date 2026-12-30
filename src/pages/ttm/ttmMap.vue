@@ -1,6 +1,6 @@
 <template>
-  <div class="score-track-layout">
-    <div class="score-track" role="group" aria-label="Piste de score">
+  <div class="score-track-layout flex flex-row-reverse lg:flex-nowrap flex-wrap">
+    <div class="score-track grow md:basis-1/2" role="group" aria-label="Piste de score">
       <img
         class="score-track__map"
         src="/questions/map.jpeg"
@@ -10,70 +10,77 @@
       <div
         v-for="(pion, index) in pions"
         :key="pion.id"
-        class="score-track__pion-container "
+        class="score-track__pion-container"
         :style="pionStyle(pion, index)"
       >
         <button
           type="button"
           class="score-track__pion"
-          :class="{ 'hover:scale-150': showName, 'scale-150':activePlayerId == pion.id }"
+          :class="{ 'hover:scale-150': showName, 'scale-150': activePlayerId == pion.id }"
           :style="pionMarkerStyle(pion.marker)"
           :aria-label="`Déplacer ${pion.name}, case ${pion.position}`"
           @click.stop="handlePionClick(pion)"
-          @mouseover="showName=true"
-          @mouseleave="showName=false"
+          @mouseover="showName = true"
+          @mouseleave="showName = false"
         />
-        <div :class="{'bg-white':showName|| activePlayerId == pion.id, 'invisible':!(showName|| activePlayerId == pion.id)}" class="mx-auto rounded-lg">
-         {{pion.name}}
+        <div
+          :class="{
+            'bg-white': showName || activePlayerId == pion.id,
+            invisible: !(showName || activePlayerId == pion.id),
+          }"
+          class="mx-auto rounded-lg"
+        >
+          {{ pion.name }}
         </div>
       </div>
     </div>
-
-    <aside class="score-track__players" aria-labelledby="score-track-players-title">
-      <h2 id="score-track-players-title">Joueurs</h2>
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Nom</th>
-            <th scope="col">Pion</th>
-            <th scope="col">Position</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr
-            v-for="pion in pions"
-            :key="pion.id"
-            tabindex="0"
-            :aria-label="`Déplacer le pion de ${pion.name}`"
-            @click="openScoreInput(pion)"
-            @keydown.enter="openScoreInput(pion)"
-            @keydown.space.prevent="openScoreInput(pion)"
-            :class="{'bg-yellow-50 border-2 border-dashed border-blue-500':activePlayerId==pion.id}"
-          >
-            <th scope="row">{{ pion.name }}</th>
-            <td>
-              <span
-                class="score-track__table-pion"
-                :style="pionMarkerStyle(pion.marker)"
-                role="img"
-                :aria-label="`Pion de ${pion.name}`"
-              />
-            </td>
-            <td>
-              {{
-                pion.position === 0
-                  ? "Départ"
-                  : pion.position === ttmConst.trackPositions.length
+    <div class="grow md:basis-1/2">
+      <aside class="score-track__players" aria-labelledby="score-track-players-title">
+        <h2 id="score-track-players-title">Joueurs</h2>
+        <div class="invisible">{{ cumulatedScores }}</div>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Nom</th>
+              <th scope="col">Pion</th>
+              <th scope="col">Position</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr
+              v-for="pion in pions"
+              :key="pion.id"
+              tabindex="0"
+              :aria-label="`Déplacer le pion de ${pion.name}`"
+              @click="openScoreInput(pion)"
+              @keydown.enter="openScoreInput(pion)"
+              @keydown.space.prevent="openScoreInput(pion)"
+              :class="{ 'bg-yellow-50 QA': activePlayerId == pion.id }"
+            >
+              <th scope="row">{{ pion.name }}</th>
+              <td>
+                <span
+                  class="score-track__table-pion"
+                  :style="pionMarkerStyle(pion.marker)"
+                  role="img"
+                  :aria-label="`Pion de ${pion.name}`"
+                />
+              </td>
+              <td>
+                {{
+                  pion.position === 0
+                    ? "Départ"
+                    : pion.position === ttmConst.trackPositions.length
                     ? "Arrivée"
                     : `${pion.position} / ${ttmConst.trackPositions.length - 1}`
-              }}
-            </td>
-          </tr>
-        </tbody>
-      </table>
-        <div class="invisible">{{cumulatedScores}}</div>
-    </aside>
-
+                }}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </aside>
+        <slot></slot>
+    </div>
   </div>
 </template>
 
@@ -95,8 +102,7 @@ type PionInput = {
   marker?: number;
 };
 
-
-import ttmConst from './ttm.const.ts'
+import ttmConst from "./ttm.const.ts";
 import { useTtmStore } from "./ttm.store.ts";
 const startPositions = [
   { left: 7.0, top: 87.5 },
@@ -108,7 +114,7 @@ const startPositions = [
 ] as const;
 
 const scoreStore = useScoreStore();
-const ttmStore=useTtmStore()
+const ttmStore = useTtmStore();
 const emit = defineEmits<{
   (event: "pion-click", payload: { pion: Pion; categorie: string | null }): void;
 }>();
@@ -119,8 +125,14 @@ const scoreError = ref("");
 const showName = ref(false);
 
 const validatePosition = (position: number) => {
-  if (!Number.isInteger(position) || position < 0 || position > ttmConst.trackPositions.length) {
-    throw new RangeError(`La position doit être comprise entre 0 et ${ttmConst.trackPositions.length}.`);
+  if (
+    !Number.isInteger(position) ||
+    position < 0 ||
+    position > ttmConst.trackPositions.length
+  ) {
+    throw new RangeError(
+      `La position doit être comprise entre 0 et ${ttmConst.trackPositions.length}.`
+    );
   }
 };
 
@@ -143,8 +155,6 @@ const showPions = (items: PionInput[]) => {
     return { ...item, name: item.name ?? item.id, marker };
   });
 };
-
-
 
 const positionPion = (id: string, position: number, marker?: number) => {
   if (!id) {
@@ -199,33 +209,16 @@ const openScoreInput = (pion: Pion) => {
 
 const handlePionClick = (pion: Pion) => {
   const categorie =
-    pion.position === 0 ? '---' : ttmConst.trackPositions[pion.position - 1]?.categorie ?? '---';
+    pion.position === 0
+      ? "---"
+      : ttmConst.trackPositions[pion.position - 1]?.categorie ?? "---";
   emit("pion-click", { pion, categorie });
   ttmStore.setCategorie(categorie);
-  scoreStore.setActivePlayer(pion.id)
+  scoreStore.setActivePlayer(pion.id);
   openScoreInput(pion);
 };
 
-const closeScoreInput = () => {
-  selectedPionId.value = null;
-  scoreError.value = "";
-};
 
-const advancePion = (score:number) => {
-  const pion = pions.value.find((item) => item.id === selectedPionId.value);
-//   const score = scoreInput.value;
-
-  if (score === null || !Number.isInteger(score) || score < -1 || score > 10 || !pion) {
-    scoreError.value = "Saisis un nombre entier entre 1 et 10.";
-    return;
-    }
-    const seleectedName= pions.value.find(p=>p.id==selectedPionId.value)||{name:""}
-  const selecteduser= scoreStore.getUsers.findIndex(u=>u.name==seleectedName.name)
-  scoreStore.editCurrentRound(selecteduser, score)
-  scoreStore.newRound()
-    pion.position = Math.min(ttmConst.trackPositions.length, pion.position + score);
-  if (score!=-1) closeScoreInput();
-};
 
 const syncPionsWithPlayers = () => {
   const currentPions = new Map(pions.value.map((pion) => [pion.id, pion]));
@@ -235,8 +228,8 @@ const syncPionsWithPlayers = () => {
       return {
         id: player.userId,
         name: player.name,
-          position: scoreStore.getScore(index),
-          //. currentPion?.position ?? 0,
+        position: scoreStore.getScore(index),
+        //. currentPion?.position ?? 0,
         marker: currentPion?.marker ?? index % 6,
       };
     })
@@ -244,24 +237,23 @@ const syncPionsWithPlayers = () => {
 };
 
 const activePlayerId = computed(() => {
-  return ttmStore.activePlayerId
-})
+  return ttmStore.activePlayerId;
+});
 watch(
   () => scoreStore.getUsers.map((player) => ({ id: player.userId, name: player.name })),
   syncPionsWithPlayers
 );
 const cumulatedScores = computed(() => {
-  const scores = ttmStore.getCurrentScores
+  const scores = ttmStore.getCurrentScores;
   for (let index = 0; index < pions.value.length; index++) {
-    pions.value[index].position=scores[index]
+    pions.value[index].position = scores[index];
   }
-  return ttmStore.getCurrentScores
-})
+  return ttmStore.getCurrentScores;
+});
 
 onMounted(() => {
   syncPionsWithPlayers();
-  ttmStore.activePlayerId=''
-
+  ttmStore.activePlayerId = "";
 });
 
 defineExpose({ showPions, positionPion });
@@ -273,7 +265,6 @@ defineExpose({ showPions, positionPion });
   align-items: flex-start;
   gap: 16px;
   width: 100%;
-  max-width: 1500px;
   margin-inline: auto;
 }
 
@@ -307,11 +298,11 @@ defineExpose({ showPions, positionPion });
   border: 0;
   padding: 0;
   cursor: pointer;
-  @apply transition delay-150 duration-300 ease-in-out
+  @apply transition delay-150 duration-300 ease-in-out;
 }
 
 .score-track__players {
-  flex: 0 0 270px;
+  /* flex: 0 0 270px; */
   overflow-x: auto;
   border: 1px solid #d1d5db;
   border-radius: 8px;
