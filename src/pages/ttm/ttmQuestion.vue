@@ -1,5 +1,17 @@
 <template>
   <div>
+    <div v-for="item in [
+    '',
+    'categorie',
+    'theme',
+    'questionOrDefi',
+    'question',
+    'reponse',
+    'resultat',
+
+]" >
+      {{ item }} -- {{ ttmStore.avancement(item)  }}
+    </div>
     <section v-if="!['reponse', 'resultat'].includes(ttmStore.step)">
       <div
         class="flex justify-evenly gap-2"

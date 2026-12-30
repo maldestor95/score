@@ -22,6 +22,7 @@ type categorie = 'plaisir' | 'mature' | 'improbable' | 'scolaire' | 'plaisir' | 
 const defaultCategories: categorie[] = ['plaisir', 'scolaire', 'mature']
 const getQuestions = async (): Promise<questionsT> => {
     // const baseUrl = "http://192.168.1.133:3000";
+    //  https://raw.githubusercontent.com/maldestor95/score/master/public/questions/fr/index.json
     const baseUrl = "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
 
     const indexFile = (await (await fetch(`${baseUrl}/fr/index.json`)).json()) as {
@@ -34,7 +35,7 @@ const getQuestions = async (): Promise<questionsT> => {
     const questionsCollection = await Promise.all(
         indexFile.map(async (entry) => {
             const theme = await (await fetch(`${baseUrl}/fr/${entry.file}`)).json();
-            console.log(theme)
+            // console.log(theme)
             return {
                 theme: entry.theme,
                 categorie: entry.categorie,
