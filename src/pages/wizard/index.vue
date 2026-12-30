@@ -22,6 +22,13 @@
       History
     </div>
     <div
+      class="grow border-b border-r border-solid border-black h-8 pt-1 hover:cursor-pointer"
+      :class="{ 'font-bold bg-slate-200': showSection == 'TTM' }"
+      @click="showSection = 'TTM'"
+    >
+      TTM
+    </div>
+    <div
       class="grow border-b border-solid border-black h-8 pt-1 hover:cursor-pointer"
       :class="{ 'font-bold bg-slate-200': showSection == 'About' }"
       @click="showSection = 'About'"
@@ -42,11 +49,12 @@
       </svg>
     </div>
   </div>
-  <div class="container mx-auto mt-2">
-    <players v-if="showSection == 'Setup'" class="pb-4">Players</players>
-    <score v-if="showSection == 'Score'" class="pb-4">Score</score>
-    <history v-if="showSection == 'History'" class="pb-4"></history>
+  <div class="mt-2">
+    <players v-if="showSection == 'Setup'" class="pb-4 container mx-auto">Players</players>
+    <score v-if="showSection == 'Score'" class="pb-4 container mx-auto">Score</score>
+    <history v-if="showSection == 'History'" class="pb-4 container mx-auto"></history>
     <About v-if="showSection == 'About'" class="pb-4"></About>
+    <Ttm v-if="showSection == 'TTM'" class="pb-4"></Ttm>
   </div>
 </template>
 
@@ -56,6 +64,7 @@ import players from "./players.vue";
 import score from "./score.vue";
 import history from "./history.vue";
 import About from "../about/about.vue";
+import Ttm from "../ttm/ttm.vue";
 
 const showSection = ref("Setup");
 </script>

@@ -1,0 +1,29 @@
+
+{
+  "theme": "Les extraterrestres débarquent",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Comment appelle-t-on une personne qui étudie les astres et l'Univers ?","R":"Un astronome.","source":"https://www.iau.org/","position":1},
+    {"Q":"Quelle planète est surnommée la planète rouge ?","R":"Mars.","source":"https://science.nasa.gov/mars/","position":2},
+    {"Q":"Comment appelle-t-on une planète située en dehors de notre système solaire ?","R":"Une exoplanète.","source":"https://science.nasa.gov/exoplanets/","position":3},
+    {"Q":"Quelle est l'étoile la plus proche de la Terre après le Soleil ?","R":"Proxima du Centaure.","source":"https://science.nasa.gov/universe/stars/","position":4},
+    {"Q":"Comment appelle-t-on le phénomène par lequel une planète passe devant son étoile et en diminue légèrement la luminosité ?","R":"Un transit planétaire.","source":"https://science.nasa.gov/exoplanets/","position":5},
+    {"Q":"Quel est le nom de la galaxie dans laquelle se trouve notre système solaire ?","R":"La Voie lactée.","source":"https://science.nasa.gov/universe/galaxies/","position":6},
+    {"Q":"Quelle planète de notre système solaire possède des anneaux particulièrement célèbres ?","R":"Saturne.","source":"https://science.nasa.gov/saturn/","position":7},
+    {"Q":"Comment appelle-t-on une zone autour d'une étoile où les conditions pourraient permettre la présence d'eau liquide à la surface d'une planète ?","R":"La zone habitable.","source":"https://science.nasa.gov/exoplanets/","position":8},
+    {"Q":"Quel programme scientifique américain a été lancé pour rechercher des signaux susceptibles de provenir de civilisations extraterrestres ?","R":"SETI, pour Search for Extraterrestrial Intelligence.","source":"https://www.seti.org/","position":9},
+    {"Q":"Quel paradoxe pose la question de savoir pourquoi nous n'avons pas encore détecté de civilisation extraterrestre alors que l'Univers est immense ?","R":"Le paradoxe de Fermi.","source":"https://www.seti.org/","position":10}
+  ],
+  "defis": [
+    {"Q":"Imite un extraterrestre qui découvre une machine à café pour la première fois.","R":"Faire rire les autres joueurs.","source":"","position":1},
+    {"Q":"Invente un nom de planète et décris ses habitants.","R":"Présenter une planète originale.","source":"","position":2},
+    {"Q":"Explique à un extraterrestre comment utiliser des toilettes sans utiliser les mots habituels.","R":"Faire comprendre le fonctionnement de cet objet.","source":"","position":3},
+    {"Q":"Fais deviner cinq objets terrestres à un extraterrestre qui ne connaît rien à notre civilisation.","R":"Décrire cinq objets de manière originale.","source":"","position":4},
+    {"Q":"Tu dois expliquer à des extraterrestres pourquoi les humains mangent trois fois par jour.","R":"Donner une explication amusante et cohérente.","source":"","position":5},
+    {"Q":"Invente une nouvelle monnaie intergalactique et explique comment elle fonctionne.","R":"Présenter un système original.","source":"","position":6},
+    {"Q":"Imagine le premier rendez-vous amoureux entre un humain et un extraterrestre.","R":"Raconter une rencontre amusante.","source":"","position":7},
+    {"Q":"Tu dois convaincre un extraterrestre de ne pas envahir la Terre. Tu as 30 secondes.","R":"Présenter trois arguments convaincants.","source":"","position":8},
+    {"Q":"Invente une émission de télé-réalité destinée aux extraterrestres qui viennent passer leurs vacances sur Terre.","R":"Présenter le concept de l'émission.","source":"","position":9},
+    {"Q":"Tu es ambassadeur de la Terre et tu dois présenter l'humanité à une assemblée extraterrestre. Tu disposes de 60 secondes pour éviter que la Terre soit déclarée planète ridicule.","R":"Faire un discours drôle et convaincant.","source":"","position":10}
+  ]
+}

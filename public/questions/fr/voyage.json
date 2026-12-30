@@ -1,0 +1,129 @@
+
+{
+  "theme": "Voyage",
+  "categorie": "mature",
+  "questions": [
+    {
+      "Q": "Quelle ville italienne est célèbre pour ses canaux, ses gondoles et son carnaval ?",
+      "R": "Venise.",
+      "source": "https://www.italia.it/fr/veneto/venise",
+      "position": 1
+    },
+    {
+      "Q": "Dans quel pays faut-il se rendre pour découvrir les pyramides de Gizeh ?",
+      "R": "En Égypte.",
+      "source": "https://whc.unesco.org/en/list/86/",
+      "position": 2
+    },
+    {
+      "Q": "Quelle île grecque est particulièrement connue pour ses maisons blanches aux toits bleus et ses couchers de soleil sur la mer Égée ?",
+      "R": "Santorin.",
+      "source": "https://www.visitgreece.gr/",
+      "position": 3
+    },
+    {
+      "Q": "Quel pays d'Amérique du Sud abrite le célèbre Machu Picchu, ancienne cité de la civilisation inca ?",
+      "R": "Le Pérou.",
+      "source": "https://whc.unesco.org/fr/list/274/",
+      "position": 4
+    },
+    {
+      "Q": "Dans quelle ville peut-on visiter le Colisée, le Forum romain et la fontaine de Trevi ?",
+      "R": "À Rome, en Italie.",
+      "source": "https://www.turismoroma.it/fr",
+      "position": 5
+    },
+    {
+      "Q": "Quel pays est surnommé le pays du Soleil-Levant ?",
+      "R": "Le Japon.",
+      "source": "https://www.japan.travel/fr/",
+      "position": 6
+    },
+    {
+      "Q": "Dans quel pays se trouve la cité antique de Pétra, célèbre pour ses monuments sculptés dans la roche rose ?",
+      "R": "En Jordanie.",
+      "source": "https://whc.unesco.org/en/list/326/",
+      "position": 7
+    },
+    {
+      "Q": "Quel détroit sépare l'Europe de l'Afrique et permet de relier la mer Méditerranée à l'océan Atlantique ?",
+      "R": "Le détroit de Gibraltar.",
+      "source": "https://www.britannica.com/place/Strait-of-Gibraltar",
+      "position": 8
+    },
+    {
+      "Q": "Quel célèbre monument indien a été construit par l'empereur Shah Jahan en mémoire de son épouse Mumtaz Mahal ?",
+      "R": "Le Taj Mahal, situé à Agra, en Inde.",
+      "source": "https://whc.unesco.org/en/list/252/",
+      "position": 9
+    },
+    {
+      "Q": "Quel pays possède le plus grand nombre de fuseaux horaires si l'on prend en compte ses territoires d'outre-mer ?",
+      "R": "La France, avec 12 fuseaux horaires en temps normal, grâce à ses territoires répartis dans le monde.",
+      "source": "https://www.gouvernement.fr/",
+      "position": 10
+    }
+  ],
+  "defis": [
+    {
+      "Q": "En 20 secondes, cite 5 pays dans lesquels on peut passer des vacances au bord de la mer.",
+      "R": "Citer 5 pays différents.",
+      "source": "",
+      "position": 1
+    },
+    {
+      "Q": "Imite une personne qui arrive à l'aéroport et découvre que sa valise a disparu.",
+      "R": "Faire deviner la situation aux autres joueurs uniquement avec son interprétation.",
+      "source": "",
+      "position": 2
+    },
+    {
+      "Q": "Fais deviner une destination de vacances célèbre uniquement avec des gestes, sans prononcer un mot.",
+      "R": "Les autres joueurs doivent trouver la destination choisie.",
+      "source": "",
+      "position": 3
+    },
+    {
+      "Q": "Cite 5 spécialités culinaires étrangères que tu aimerais goûter pendant un voyage.",
+      "R": "Citer 5 plats ou spécialités de pays différents.",
+      "source": "",
+      "position": 4
+    },
+    {
+      "Q": "Raconte en 30 secondes tes vacances idéales en utilisant obligatoirement les mots : plage, cocktail, soleil, aventure et rencontre.",
+      "R": "Raconter une histoire cohérente en intégrant les 5 mots.",
+      "source": "",
+      "position": 5
+    },
+    {
+      "Q": "Tu pars demain faire le tour du monde avec un seul sac. Cite 7 objets indispensables que tu emporterais en moins de 30 secondes.",
+      "R": "Citer 7 objets différents et justifier rapidement leur utilité.",
+      "source": "",
+      "position": 6
+    },
+    {
+      "Q": "Fais deviner 3 destinations touristiques célèbres en les décrivant sans prononcer leur nom ni celui de leur pays.",
+      "R": "Faire découvrir les 3 destinations aux autres joueurs.",
+      "source": "",
+      "position": 7
+    },
+    {
+      "Q": "Imagine que tu as raté ton avion, que ton hôtel est complet et que ton téléphone n'a plus de batterie. Invente une solution originale pour sauver tes vacances.",
+      "R": "Proposer une solution cohérente et convaincante en moins d'une minute.",
+      "source": "",
+      "position": 8
+    },
+    {
+      "Q": "En moins de 45 secondes, organise un voyage de rêve pour deux personnes avec un budget fictif de 5 000 euros. Tu dois choisir un pays, un moyen de transport, un hébergement et trois activités.",
+      "R": "Présenter un séjour cohérent en respectant le budget annoncé.",
+      "source": "",
+      "position": 9
+    },
+    {
+      "Q": "Tu as 60 secondes pour raconter une anecdote de voyage, vraie ou inventée, dans laquelle doivent apparaître un douanier, une valise mystérieuse, un hôtel de luxe, un animal inattendu et un passeport oublié.",
+      "R": "Réussir à intégrer les 5 éléments dans une histoire amusante et cohérente sans dépasser le temps.",
+      "source": "",
+      "position": 10
+    }
+  ]
+}

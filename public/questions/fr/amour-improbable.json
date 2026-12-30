@@ -1,0 +1,29 @@
+
+{
+  "theme": "L'amour complètement improbable",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Comment appelle-t-on une personne qui célèbre un mariage ?","R":"Un officiant de cérémonie.","source":"","position":1},
+    {"Q":"Quelle fleur est traditionnellement associée à l'amour et à la Saint-Valentin ?","R":"La rose rouge.","source":"","position":2},
+    {"Q":"Quel personnage de la mythologie romaine est associé à l'amour et représenté avec un arc et des flèches ?","R":"Cupidon.","source":"https://www.britannica.com/topic/Cupid-Roman-god","position":3},
+    {"Q":"Comment appelle-t-on un mariage célébré après 25 années de vie commune ?","R":"Les noces d'argent.","source":"https://www.service-public.fr/","position":4},
+    {"Q":"Quel écrivain anglais a écrit Roméo et Juliette ?","R":"William Shakespeare.","source":"https://www.rsc.org.uk/romeo-and-juliet","position":5},
+    {"Q":"Quel dieu grec est associé à l'amour et au désir amoureux ?","R":"Éros.","source":"https://www.britannica.com/topic/Eros-Greek-god","position":6},
+    {"Q":"Quelle expression désigne le fait de tomber amoureux au premier regard ?","R":"Le coup de foudre.","source":"","position":7},
+    {"Q":"Comment appelle-t-on un mariage dans lequel les époux sont séparés géographiquement une grande partie du temps ?","R":"Un mariage à distance.","source":"","position":8},
+    {"Q":"Dans la tradition française, combien d'années de mariage correspondent aux noces d'or ?","R":"50 ans.","source":"https://www.service-public.fr/","position":9},
+    {"Q":"Quel célèbre roman de Jane Austen raconte notamment les relations entre Elizabeth Bennet et Mr Darcy ?","R":"Orgueil et Préjugés.","source":"https://www.britannica.com/topic/Pride-and-Prejudice","position":10}
+  ],
+  "defis": [
+    {"Q":"Fais une déclaration d'amour passionnée à une chaise.","R":"Jouer une déclaration romantique convaincante.","source":"","position":1},
+    {"Q":"Imite quelqu'un qui essaie de séduire une personne en racontant une blague complètement ratée.","R":"Faire rire les autres joueurs.","source":"","position":2},
+    {"Q":"Invente un surnom amoureux pour chacun des joueurs présents.","R":"Trouver des surnoms amusants sans être méchant.","source":"","position":3},
+    {"Q":"Fais une déclaration d'amour à ton plat préféré.","R":"Présenter une déclaration passionnée.","source":"","position":4},
+    {"Q":"Imagine le pire rendez-vous amoureux de l'histoire.","R":"Raconter une scène amusante.","source":"","position":5},
+    {"Q":"Chante une chanson d'amour en remplaçant les paroles par des mots liés à la cuisine.","R":"Improviser quelques paroles.","source":"","position":6},
+    {"Q":"Tu dois séduire une personne qui ne parle qu'une langue extraterrestre. Fais ta déclaration sans utiliser de vrais mots.","R":"Faire comprendre ton intention avec des gestes et des sons.","source":"","position":7},
+    {"Q":"Imagine un mariage entre deux personnes qui ne se sont jamais rencontrées. Raconte leur première discussion.","R":"Jouer les deux personnages.","source":"","position":8},
+    {"Q":"Tu dois écrire une lettre d'amour à ton réfrigérateur parce qu'il est toujours là pour toi.","R":"Faire une déclaration romantique et drôle.","source":"","position":9},
+    {"Q":"Tu participes à une émission de rencontres et tu dois séduire un jury composé de trois légumes. Présente-toi et explique pourquoi ils devraient tomber amoureux de toi.","R":"Improviser une déclaration de 60 secondes.","source":"","position":10}
+  ]
+}

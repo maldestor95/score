@@ -1,0 +1,29 @@
+
+{
+  "theme": "Les sports qui n'existent pas",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Quel sport consiste à lancer des boules métalliques le plus près possible d'une petite boule appelée cochonnet ?","R":"La pétanque.","source":"https://www.fipjp.org/","position":1},
+    {"Q":"Quel sport consiste à courir tout en franchissant des obstacles placés sur une piste ?","R":"La course de haies.","source":"https://worldathletics.org/","position":2},
+    {"Q":"Quel sport se pratique sur une planche avec une voile et utilise le vent pour avancer ?","R":"La planche à voile.","source":"https://www.sailing.org/","position":3},
+    {"Q":"Quel sport mélange le football et le rugby et se pratique avec un ballon ovale en Australie ?","R":"Le football australien.","source":"https://www.afl.com.au/","position":4},
+    {"Q":"Quel sport consiste à descendre une rivière dans un bateau pneumatique en franchissant des rapides ?","R":"Le rafting.","source":"https://www.canoeicf.com/","position":5},
+    {"Q":"Quel sport d'origine japonaise consiste à projeter ou immobiliser son adversaire sans lui porter de coups ?","R":"Le judo.","source":"https://www.ijf.org/","position":6},
+    {"Q":"Quel sport consiste à jouer au golf sur un parcours miniature avec des obstacles ?","R":"Le minigolf.","source":"https://www.minigolf.sport/","position":7},
+    {"Q":"Quel sport collectif se joue sur glace avec des balais et des pierres que l'on fait glisser vers une cible ?","R":"Le curling.","source":"https://worldcurling.org/","position":8},
+    {"Q":"Quel sport insolite consiste à transporter son épouse sur un parcours d'obstacles ?","R":"Le porté d'épouse, ou wife carrying.","source":"https://www.eukonkanto.fi/","position":9},
+    {"Q":"Quel sport collectif combine notamment des éléments de rugby, de lutte et de course dans une discipline inventée aux États-Unis ?","R":"Le quidditch, aujourd'hui appelé quadball dans sa version sportive réelle.","source":"https://www.quadball.org/","position":10}
+  ],
+  "defis": [
+    {"Q":"Invente un sport qui se pratique avec une cuillère et une pomme de terre.","R":"Expliquer les règles du sport.","source":"","position":1},
+    {"Q":"Mime un joueur de tennis qui vient de perdre la finale de Wimbledon contre une mouche.","R":"Faire rire les autres joueurs.","source":"","position":2},
+    {"Q":"Imagine une compétition sportive dans laquelle les participants doivent courir avec des chaussures beaucoup trop grandes.","R":"Décrire les règles et le gagnant.","source":"","position":3},
+    {"Q":"Invente un sport qui mélange la danse, le football et la natation.","R":"Présenter les règles de ce sport.","source":"","position":4},
+    {"Q":"Commente une course imaginaire entre un escargot, une tortue et un paresseux comme un journaliste sportif.","R":"Faire un commentaire enthousiaste.","source":"","position":5},
+    {"Q":"Tu dois organiser les Jeux olympiques des personnes qui n'aiment pas faire du sport. Propose trois épreuves.","R":"Présenter trois disciplines originales.","source":"","position":6},
+    {"Q":"Invente une discipline sportive qui se pratique uniquement assis sur un canapé.","R":"Expliquer les règles et le système de points.","source":"","position":7},
+    {"Q":"Imagine une compétition mondiale de lancer de chaussettes sales.","R":"Décrire le déroulement de la compétition.","source":"","position":8},
+    {"Q":"Tu dois commenter une finale de championnat du monde de sieste. Fais vivre la compétition comme un grand événement sportif.","R":"Improviser un commentaire sportif de 45 secondes.","source":"","position":9},
+    {"Q":"Tu es président d'une fédération sportive internationale et tu dois faire reconnaître le championnat du monde de marche arrière en costume de pingouin comme une discipline olympique.","R":"Défendre ton sport avec un discours de 60 secondes.","source":"","position":10}
+  ]
+}
