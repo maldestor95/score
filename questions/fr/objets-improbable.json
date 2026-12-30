@@ -1,0 +1,29 @@
+
+{
+  "theme": "Les objets inutiles mais indispensables",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Comment appelle-t-on un objet qui sert à ouvrir les bouteilles ?","R":"Un décapsuleur.","source":"","position":1},
+    {"Q":"Quel objet domestique est souvent utilisé pour retrouver un objet que l'on vient de perdre ?","R":"Une lampe de poche.","source":"","position":2},
+    {"Q":"Quel objet permet de savoir si un œuf est encore frais en le plongeant dans l'eau ?","R":"Un récipient rempli d'eau : un œuf frais coule généralement, tandis qu'un œuf plus ancien flotte davantage.","source":"https://www.anses.fr/","position":3},
+    {"Q":"Quel objet a été inventé pour protéger les vêtements de la pluie, mais peut aussi servir de parasol ?","R":"Le parapluie.","source":"","position":4},
+    {"Q":"Quel objet possède généralement deux branches et permet de tenir ses lunettes sur le nez ?","R":"La monture de lunettes.","source":"","position":5},
+    {"Q":"Quel objet de cuisine permet de séparer le blanc du jaune d'un œuf ?","R":"Un séparateur d'œufs, ou simplement la coquille.","source":"","position":6},
+    {"Q":"Quel objet peut servir de réveil, de téléphone, de GPS, d'appareil photo et de calculatrice ?","R":"Un smartphone.","source":"","position":7},
+    {"Q":"Quel objet a été conçu pour faciliter le transport des courses et possède généralement quatre roues ?","R":"Un chariot de courses.","source":"","position":8},
+    {"Q":"Quel objet du quotidien a été inventé pour permettre de prendre des notes sans utiliser de papier ?","R":"Une ardoise effaçable, ou un appareil numérique de prise de notes.","source":"","position":9},
+    {"Q":"Quel objet complètement banal peut devenir un instrument de musique en étant rempli d'eau à différents niveaux ?","R":"Des verres en verre remplis avec différentes quantités d'eau.","source":"","position":10}
+  ],
+  "defis": [
+    {"Q":"Vends une fourchette comme si c'était une invention révolutionnaire.","R":"Convaincre les autres joueurs en 20 secondes.","source":"","position":1},
+    {"Q":"Trouve trois utilisations improbables pour une chaussette seule.","R":"Proposer trois utilisations originales.","source":"","position":2},
+    {"Q":"Présente une brosse à dents comme un produit de luxe.","R":"Faire une publicité convaincante.","source":"","position":3},
+    {"Q":"Invente un objet qui permettrait de ne plus jamais faire le ménage.","R":"Décrire son fonctionnement.","source":"","position":4},
+    {"Q":"Imagine un objet qui permettrait de supprimer les réunions interminables.","R":"Présenter une invention drôle et utile.","source":"","position":5},
+    {"Q":"Fais la publicité d'une boîte vide en prétendant qu'elle vaut 1 000 euros.","R":"Convaincre les autres joueurs.","source":"","position":6},
+    {"Q":"Invente un objet destiné aux personnes qui perdent systématiquement leurs clés.","R":"Décrire son utilité et son fonctionnement.","source":"","position":7},
+    {"Q":"Choisis un objet dans la pièce et explique pourquoi il pourrait sauver l'humanité.","R":"Faire une présentation de 30 secondes.","source":"","position":8},
+    {"Q":"Imagine le pire objet possible à offrir à un mariage et justifie ton choix.","R":"Faire rire les autres joueurs.","source":"","position":9},
+    {"Q":"Tu dois présenter un objet qui ne sert absolument à rien à un investisseur milliardaire. Convaincs-le de financer ton invention.","R":"Faire un discours commercial de 60 secondes.","source":"","position":10}
+  ]
+}

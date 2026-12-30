@@ -1,0 +1,129 @@
+
+{
+  "theme": "Pâtisserie",
+  "categorie": "mature",
+  "questions": [
+    {
+      "Q": "Quelle pâtisserie française est composée de deux coques rondes à base de poudre d'amande, réunies par une garniture crémeuse ?",
+      "R": "Le macaron.",
+      "source": "https://www.france.fr/fr/article/patisserie-francaise/",
+      "position": 1
+    },
+    {
+      "Q": "Quel dessert traditionnel est préparé en faisant caraméliser des pommes avant de les recouvrir de pâte et de retourner la tarte après cuisson ?",
+      "R": "La tarte Tatin.",
+      "source": "https://www.france.fr/fr/article/patisserie-francaise/",
+      "position": 2
+    },
+    {
+      "Q": "Quel ingrédient donne son goût caractéristique au Paris-Brest traditionnel ?",
+      "R": "Le praliné, généralement à base de noisettes et d'amandes caramélisées.",
+      "source": "https://www.france.fr/fr/article/patisserie-francaise/",
+      "position": 3
+    },
+    {
+      "Q": "Quel dessert italien est préparé avec du mascarpone, du café, des biscuits imbibés et du cacao ?",
+      "R": "Le tiramisu.",
+      "source": "https://www.routard.com/fr/mag/dossier/a/gastronomie-15-desserts-du-monde-entier",
+      "position": 4
+    },
+    {
+      "Q": "Comment s'appelle cette pâtisserie française composée de plusieurs couches de pâte feuilletée alternées avec de la crème pâtissière ?",
+      "R": "Le mille-feuille.",
+      "source": "https://www.france.fr/fr/article/patisserie-francaise/",
+      "position": 5
+    },
+    {
+      "Q": "Quel pâtissier français du XIXe siècle est surnommé le roi des chefs et le chef des rois ?",
+      "R": "Antonin Carême, considéré comme l'un des grands fondateurs de la haute pâtisserie française.",
+      "source": "https://www.paris-conciergerie.fr/enseignants/ressources-pedagogiques/documents/dossier-pedagogique-paris-capitale-de-la-gastronomie2",
+      "position": 6
+    },
+    {
+      "Q": "Quelle spécialité portugaise est une petite tartelette garnie de crème aux œufs, souvent saupoudrée de cannelle ?",
+      "R": "Le pastel de nata.",
+      "source": "https://www.routard.com/fr/mag/dossier/a/gastronomie-15-desserts-du-monde-entier",
+      "position": 7
+    },
+    {
+      "Q": "Quelle différence principale existe entre une meringue française et une meringue italienne concernant la préparation du sucre ?",
+      "R": "Pour la meringue française, le sucre est incorporé directement aux blancs d'œufs montés. Pour la meringue italienne, on verse un sirop de sucre chaud sur les blancs montés.",
+      "source": "https://www.meilleurduchef.com/",
+      "position": 8
+    },
+    {
+      "Q": "Quel gâteau autrichien célèbre est composé de chocolat et traditionnellement garni d'une fine couche de confiture d'abricot, puis recouvert d'un glaçage au chocolat ?",
+      "R": "La Sachertorte, ou gâteau Sacher.",
+      "source": "https://www.routard.com/fr/mag/dossier/a/gastronomie-15-desserts-du-monde-entier",
+      "position": 9
+    },
+    {
+      "Q": "En pâtisserie, quel phénomène permet à une pâte à choux de gonfler dans le four sans utiliser de levure chimique ou boulangère ?",
+      "R": "La vapeur d'eau contenue dans la pâte se transforme en vapeur sous l'effet de la chaleur et fait gonfler la pâte. La structure se fixe ensuite à la cuisson.",
+      "source": "https://www.meilleurduchef.com/",
+      "position": 10
+    }
+  ],
+  "defis": [
+    {
+      "Q": "Cite 5 pâtisseries françaises classiques en moins de 15 secondes.",
+      "R": "Citer 5 pâtisseries différentes, comme un éclair, un mille-feuille, un Paris-Brest, une religieuse ou un fraisier.",
+      "source": "",
+      "position": 1
+    },
+    {
+      "Q": "Imite une personne qui goûte un gâteau au chocolat tellement bon qu'elle en oublie complètement les bonnes manières.",
+      "R": "Faire rire les autres joueurs avec son interprétation.",
+      "source": "",
+      "position": 2
+    },
+    {
+      "Q": "Fais deviner un dessert ou une pâtisserie célèbre uniquement avec des gestes, sans parler.",
+      "R": "Les autres joueurs doivent retrouver le dessert choisi.",
+      "source": "",
+      "position": 3
+    },
+    {
+      "Q": "Cite 5 ingrédients indispensables ou couramment utilisés en pâtisserie en moins de 15 secondes.",
+      "R": "Citer 5 ingrédients différents, comme la farine, le sucre, les œufs, le beurre et le chocolat.",
+      "source": "",
+      "position": 4
+    },
+    {
+      "Q": "Tu dois convaincre les autres joueurs que le meilleur dessert du monde est celui que tu préfères. Tu as 30 secondes pour défendre ton choix.",
+      "R": "Présenter des arguments convaincants et amusants pour donner envie aux autres de goûter ce dessert.",
+      "source": "",
+      "position": 5
+    },
+    {
+      "Q": "Cite 5 desserts ou pâtisseries originaires de pays différents en moins de 30 secondes.",
+      "R": "Donner 5 desserts et associer chacun à son pays ou sa région d'origine.",
+      "source": "",
+      "position": 6
+    },
+    {
+      "Q": "Fais deviner aux autres joueurs une recette de gâteau en décrivant ses ingrédients sans prononcer son nom.",
+      "R": "Faire découvrir le gâteau choisi grâce aux ingrédients et aux indices donnés.",
+      "source": "",
+      "position": 7
+    },
+    {
+      "Q": "Tu organises un dîner et ton dessert vient de tomber par terre juste avant l'arrivée des invités. Invente une solution de secours originale en moins de 45 secondes.",
+      "R": "Trouver une solution gourmande, crédible et amusante pour sauver le dessert.",
+      "source": "",
+      "position": 8
+    },
+    {
+      "Q": "Imagine que tu participes à une émission de cuisine. Tu dois présenter en 45 secondes un dessert gastronomique composé de trois textures, trois saveurs et un nom digne d'un grand restaurant.",
+      "R": "Inventer un dessert original, lui donner un nom et présenter sa composition de manière convaincante.",
+      "source": "",
+      "position": 9
+    },
+    {
+      "Q": "Tu as 60 secondes pour inventer une histoire autour d'un pâtissier amoureux, d'un gâteau raté, d'une déclaration d'amour, d'un ingrédient secret et d'un concours de pâtisserie.",
+      "R": "Raconter une histoire cohérente et amusante en intégrant obligatoirement les cinq éléments.",
+      "source": "",
+      "position": 10
+    }
+  ]
+}

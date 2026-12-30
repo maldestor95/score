@@ -1,0 +1,129 @@
+
+{
+  "theme": "Pâtisserie",
+  "categorie": "plaisir",
+  "questions": [
+    {
+      "Q": "Quelle pâtisserie française en forme de coquillage est particulièrement associée à la ville de Commercy ?",
+      "R": "La madeleine.",
+      "source": "https://www.commercy.org/telech_La%20madeleine%20de%20Commercy.pdf",
+      "position": 1
+    },
+    {
+      "Q": "Quel dessert célèbre porte le nom de deux sœurs qui auraient oublié leur tarte aux pommes pendant sa préparation ?",
+      "R": "La tarte Tatin, créée selon la tradition par les sœurs Tatin.",
+      "source": "https://www.france.fr/fr/article/patisserie-francaise/",
+      "position": 2
+    },
+    {
+      "Q": "Quel gâteau breton est composé de pâte à pain, de beurre et de sucre, avec une croûte délicieusement caramélisée ?",
+      "R": "Le kouign-amann.",
+      "source": "https://www.boulangerie.org/wp-content/uploads/2017/10/code-usages.pdf",
+      "position": 3
+    },
+    {
+      "Q": "Quel petit gâteau bordelais possède une croûte caramélisée à l'extérieur et un cœur moelleux parfumé à la vanille et parfois au rhum ?",
+      "R": "Le cannelé bordelais.",
+      "source": "https://www.nouvelle-aquitaine.fr/le-territoire/produits-de-nouvelle-aquitaine/le-cannele-bordelais",
+      "position": 4
+    },
+    {
+      "Q": "Quelle pâtisserie doit son nom à une célèbre course cycliste reliant Paris à la Bretagne et possède une forme de roue ?",
+      "R": "Le Paris-Brest.",
+      "source": "https://www.france.fr/fr/article/petits-secrets-5-delices-patisserie-francaise/",
+      "position": 5
+    },
+    {
+      "Q": "Quel dessert français est traditionnellement composé de choux garnis de crème, nappés de chocolat et accompagnés d'une sauce au chocolat chaud ?",
+      "R": "Les profiteroles.",
+      "source": "https://www.france.fr/fr/article/patisserie-francaise/",
+      "position": 6
+    },
+    {
+      "Q": "Quel dessert italien signifie littéralement « tire-moi vers le haut » et associe café, mascarpone et biscuits ?",
+      "R": "Le tiramisu.",
+      "source": "https://www.accademiaitalianadellacucina.it/",
+      "position": 7
+    },
+    {
+      "Q": "Quelle pâtisserie française doit son nom à une célèbre avenue parisienne et se compose notamment de pâte à choux et de crème pralinée ?",
+      "R": "Le Saint-Honoré ? Non, il s'agit du Paris-Brest.",
+      "source": "https://www.france.fr/fr/article/petits-secrets-5-delices-patisserie-francaise/",
+      "position": 8
+    },
+    {
+      "Q": "Quel dessert autrichien est constitué de fines couches de pâte garnies de pommes, de raisins secs et de cannelle ?",
+      "R": "L'Apfelstrudel.",
+      "source": "https://www.austria.info/fr/",
+      "position": 9
+    },
+    {
+      "Q": "Quel célèbre pâtissier français du XIXe siècle est considéré comme l'un des fondateurs de la haute pâtisserie et a notamment contribué à populariser les pièces montées spectaculaires ?",
+      "R": "Antonin Carême.",
+      "source": "https://gallica.bnf.fr/accueil/fr/html/surprenante-patisserie",
+      "position": 10
+    }
+  ],
+  "defis": [
+    {
+      "Q": "Cite 5 pâtisseries que l'on peut trouver dans une boulangerie française en moins de 15 secondes.",
+      "R": "Citer 5 pâtisseries différentes.",
+      "source": "",
+      "position": 1
+    },
+    {
+      "Q": "Imite quelqu'un qui découvre qu'il ne reste qu'une seule part de gâteau au chocolat pour toute la famille.",
+      "R": "Faire rire les autres joueurs avec son interprétation.",
+      "source": "",
+      "position": 2
+    },
+    {
+      "Q": "Cite 5 parfums de glace ou de garniture que l'on peut retrouver dans les desserts.",
+      "R": "Donner 5 parfums différents, comme vanille, chocolat, fraise, pistache et caramel.",
+      "source": "",
+      "position": 3
+    },
+    {
+      "Q": "Fais deviner un éclair au chocolat, un mille-feuille ou un macaron uniquement avec des gestes.",
+      "R": "Les autres joueurs doivent retrouver la pâtisserie choisie.",
+      "source": "",
+      "position": 4
+    },
+    {
+      "Q": "Tu entres dans une pâtisserie avec seulement 5 euros. Explique en 30 secondes ce que tu achètes et pourquoi tu as fait ce choix.",
+      "R": "Présenter un achat gourmand et convaincre les autres joueurs.",
+      "source": "",
+      "position": 5
+    },
+    {
+      "Q": "Cite 5 desserts que tu as probablement mangés pendant ton enfance et raconte celui qui te rappelle le plus de souvenirs.",
+      "R": "Citer 5 desserts et partager une anecdote personnelle.",
+      "source": "",
+      "position": 6
+    },
+    {
+      "Q": "Tu dois inventer une pâtisserie qui porte ton prénom. Trouve-lui un nom, trois ingrédients et une présentation originale.",
+      "R": "Présenter une création gourmande et originale aux autres joueurs.",
+      "source": "",
+      "position": 7
+    },
+    {
+      "Q": "Imagine que tu participes à un concours de pâtisserie sans avoir jamais fait de gâteau. Explique comment tu vas convaincre le jury de te donner le premier prix.",
+      "R": "Faire une présentation drôle et convaincante en moins de 45 secondes.",
+      "source": "",
+      "position": 8
+    },
+    {
+      "Q": "Tu organises un anniversaire et tu dois créer le gâteau parfait pour réunir trois générations autour de la table. Décris ton gâteau en moins de 45 secondes.",
+      "R": "Imaginer un gâteau original qui pourrait plaire aux enfants, aux adultes et aux grands-parents.",
+      "source": "",
+      "position": 9
+    },
+    {
+      "Q": "Tu as 60 secondes pour inventer une histoire dans laquelle un pâtissier, une religieuse, un éclair au chocolat, une déclaration d'amour et un gâteau d'anniversaire jouent tous un rôle essentiel.",
+      "R": "Raconter une histoire amusante et cohérente en intégrant les cinq éléments.",
+      "source": "",
+      "position": 10
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+
+{
+  "theme": "Les rêves les plus bizarres",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Comment appelle-t-on le fait de savoir que l'on est en train de rêver ?","R":"Un rêve lucide.","source":"https://www.sleepfoundation.org/dreams/lucid-dreams","position":1},
+    {"Q":"Pendant quelle phase du sommeil les rêves sont-ils souvent les plus vivaces ?","R":"Le sommeil paradoxal, également appelé sommeil REM.","source":"https://www.inserm.fr/","position":2},
+    {"Q":"Comment appelle-t-on le fait de se réveiller avec l'impression de tomber dans le vide ?","R":"Une secousse hypnique, parfois appelée sursaut d'endormissement.","source":"https://www.sleepfoundation.org/","position":3},
+    {"Q":"Comment appelle-t-on un rêve particulièrement effrayant qui provoque le réveil ?","R":"Un cauchemar.","source":"https://www.sleepfoundation.org/dreams/nightmares","position":4},
+    {"Q":"Quel phénomène peut donner l'impression de ne plus pouvoir bouger au moment de s'endormir ou de se réveiller ?","R":"La paralysie du sommeil.","source":"https://www.nhs.uk/conditions/sleep-paralysis/","position":5},
+    {"Q":"Comment appelle-t-on le fait de parler pendant son sommeil ?","R":"La somniloquie.","source":"https://www.sleepfoundation.org/parasomnias/sleep-talking","position":6},
+    {"Q":"Comment appelle-t-on le fait de marcher pendant son sommeil ?","R":"Le somnambulisme.","source":"https://www.nhs.uk/conditions/sleepwalking/","position":7},
+    {"Q":"Quel terme désigne un rêve dans lequel une personne se retrouve dans un scénario déjà vécu en rêve auparavant ?","R":"Un rêve récurrent.","source":"https://www.sleepfoundation.org/dreams","position":8},
+    {"Q":"Quel phénomène psychologique désigne l'impression étrange d'avoir déjà vécu une situation ?","R":"Le déjà-vu.","source":"https://www.britannica.com/science/deja-vu","position":9},
+    {"Q":"Comment appelle-t-on les hallucinations qui peuvent apparaître lors de la transition entre l'éveil et le sommeil ?","R":"Les hallucinations hypnagogiques.","source":"https://www.sleepfoundation.org/how-sleep-works/hypnagogic-hallucinations","position":10}
+  ],
+  "defis": [
+    {"Q":"Raconte un rêve complètement absurde que tu aurais pu faire.","R":"Inventer ou raconter un rêve amusant.","source":"","position":1},
+    {"Q":"Imite quelqu'un qui se réveille après avoir fait un cauchemar.","R":"Faire deviner la situation.","source":"","position":2},
+    {"Q":"Imagine que tu peux voler pendant une journée. Où vas-tu ?","R":"Décrire une aventure originale.","source":"","position":3},
+    {"Q":"Invente un rêve dans lequel tu deviens président d'un pays peuplé uniquement de chats.","R":"Raconter une histoire amusante.","source":"","position":4},
+    {"Q":"Tu peux choisir une personne célèbre pour apparaître dans ton prochain rêve. Qui choisis-tu et que faites-vous ?","R":"Présenter un scénario drôle.","source":"","position":5},
+    {"Q":"Imagine un rêve dans lequel tous les objets de ta maison se mettent à parler.","R":"Décrire la scène et les dialogues.","source":"","position":6},
+    {"Q":"Invente une destination touristique qui n'existe que dans les rêves.","R":"Décrire ses paysages et ses attractions.","source":"","position":7},
+    {"Q":"Tu te réveilles et tu découvres que tu es devenu invisible. Raconte ta première journée.","R":"Improviser une histoire cohérente.","source":"","position":8},
+    {"Q":"Imagine un cauchemar dans lequel tu dois passer un entretien d'embauche devant des animaux.","R":"Jouer la scène pendant 45 secondes.","source":"","position":9},
+    {"Q":"Tu es chargé de créer un parc d'attractions entièrement consacré aux rêves les plus fous. Présente cinq attractions improbables.","R":"Faire une présentation de 60 secondes.","source":"","position":10}
+  ]
+}

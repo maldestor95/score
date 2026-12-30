@@ -1,0 +1,29 @@
+
+{
+  "theme": "Le travail dans tous ses états",
+  "categorie": "improbable",
+  "questions": [
+    {"Q":"Comment appelle-t-on une personne dont le métier consiste à tester des matelas ?","R":"Un testeur de matelas.","source":"","position":1},
+    {"Q":"Quel métier consiste à goûter des aliments pour évaluer leur qualité ?","R":"Dégustateur professionnel.","source":"","position":2},
+    {"Q":"Comment appelle-t-on une personne chargée de promener les chiens des autres ?","R":"Un promeneur de chiens.","source":"","position":3},
+    {"Q":"Quel métier consiste à donner des noms aux produits, aux marques ou aux entreprises ?","R":"Le naming, pratiqué notamment par des consultants en stratégie de marque.","source":"","position":4},
+    {"Q":"Quel métier consiste à tester des jeux vidéo avant leur commercialisation ?","R":"Testeur de jeux vidéo.","source":"","position":5},
+    {"Q":"Comment appelle-t-on une personne rémunérée pour faire la queue à la place de quelqu'un ?","R":"Un professionnel de la file d'attente, ou queueur.","source":"","position":6},
+    {"Q":"Quel métier consiste à rechercher et sentir des odeurs pour créer des parfums ?","R":"Nez, ou parfumeur-créateur.","source":"https://www.fragrancefoundation.fr/","position":7},
+    {"Q":"Quel métier consiste à observer les réactions des clients dans un magasin sans se faire remarquer ?","R":"Client mystère.","source":"https://www.economie.gouv.fr/","position":8},
+    {"Q":"Quel métier consiste à accompagner les personnes qui souhaitent améliorer leur sommeil ?","R":"Consultant en sommeil ou spécialiste du sommeil, selon la formation et le contexte.","source":"https://www.inserm.fr/","position":9},
+    {"Q":"Comment appelle-t-on une personne dont le métier consiste à créer des expériences immersives pour des visiteurs, en mêlant décors, sons et scénarios ?","R":"Un concepteur d'expériences immersives ou scénographe immersif.","source":"","position":10}
+  ],
+  "defis": [
+    {"Q":"Imite un patron qui annonce une réunion urgente pour discuter de quelque chose qui aurait pu tenir dans un simple mail.","R":"Faire rire les autres joueurs.","source":"","position":1},
+    {"Q":"Présente le métier de dormeur professionnel comme une véritable carrière.","R":"Convaincre les autres joueurs en 20 secondes.","source":"","position":2},
+    {"Q":"Invente un métier qui n'existe pas et explique son utilité.","R":"Présenter une profession originale.","source":"","position":3},
+    {"Q":"Imite un collègue qui arrive au bureau le lundi matin après un week-end catastrophique.","R":"Faire deviner la situation.","source":"","position":4},
+    {"Q":"Fais une publicité pour une entreprise dont le seul service est de trouver des excuses aux retardataires.","R":"Présenter l'entreprise de manière convaincante.","source":"","position":5},
+    {"Q":"Invente trois nouvelles règles absurdes à appliquer au bureau.","R":"Proposer trois règles amusantes.","source":"","position":6},
+    {"Q":"Tu es candidat à un entretien d'embauche pour devenir testeur de siestes. Convaincs le recruteur.","R":"Faire une présentation de 30 secondes.","source":"","position":7},
+    {"Q":"Imagine une journée de travail dans une entreprise où tous les employés sont des animaux.","R":"Raconter une journée professionnelle complètement improbable.","source":"","position":8},
+    {"Q":"Tu dois licencier ton patron parce qu'il ne travaille pas assez. Fais ton discours.","R":"Improviser un discours drôle et convaincant.","source":"","position":9},
+    {"Q":"Tu es nommé directeur d'une entreprise où personne n'a le droit de travailler plus de 10 minutes par jour. Explique comment tu vas faire prospérer cette entreprise.","R":"Présenter un plan complètement absurde mais cohérent en 60 secondes.","source":"","position":10}
+  ]
+}
