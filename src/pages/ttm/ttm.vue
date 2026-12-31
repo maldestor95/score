@@ -1,12 +1,12 @@
 <template>
   <div class="relative">
-    <ttmMap >
-      <TtmQuestion ></TtmQuestion>
+    <ttmMap>
+      <TtmQuestion></TtmQuestion>
     </ttmMap>
-    <Countdown class="absolute top-0 right-0"      ></Countdown>
-
+    <Countdown class="absolute top-0 right-0"></Countdown>
+    <TtmReadme class="absolute top-0 w-full"></TtmReadme>
   </div>
-      <!-- <div>{{ ttmStore.getActiveThemeQuestions }}</div> -->
+  <!-- <div>{{ ttmStore.getActiveThemeQuestions }}</div> -->
 </template>
 
 <script setup lang="ts">
@@ -15,11 +15,11 @@ import TtmQuestion from "./ttmQuestion.vue";
 import Countdown from "../../components/countdown.vue";
 import { useTtmStore } from "./ttm.store.ts";
 import { onMounted } from "vue";
-
-const ttmStore = useTtmStore()
+import TtmReadme from "./ttm.readme.vue";
+const ttmStore = useTtmStore();
 onMounted(() => {
-  ttmStore.loadQuestions()
-})
+  ttmStore.loadQuestions();
+});
 </script>
 
 <style scoped></style>

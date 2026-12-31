@@ -1,6 +1,6 @@
 <template>
   <div>
-    <section v-if="!['reponse', 'resultat'].includes(ttmStore.step)">
+    <section v-if="!['reponse', 'resultat'].includes(ttmStore.step)" >
       <div
         class="flex justify-evenly gap-2"
         :class="{

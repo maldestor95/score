@@ -1,6 +1,6 @@
 <template>
-  <div class="score-track-layout flex flex-row-reverse lg:flex-nowrap flex-wrap">
-    <div class="score-track grow md:basis-1/2" role="group" aria-label="Piste de score">
+  <div class="score-track-layout flex flex-row-reverse lg:flex-nowrap flex-wrap justify-center align-middle">
+    <div class="score-track md:basis-1/2" role="group" aria-label="Piste de score">
       <img
         class="score-track__map"
         src="/questions/map.jpeg"
@@ -34,7 +34,7 @@
         </div>
       </div>
     </div>
-    <div class="grow md:basis-1/2">
+    <div class="w-full md:basis-1/2">
       <aside class="score-track__players" aria-labelledby="score-track-players-title">
         <h2 id="score-track-players-title">Joueurs</h2>
         <div class="invisible">{{ cumulatedScores }}</div>
@@ -104,14 +104,6 @@ type PionInput = {
 
 import ttmConst from "./ttm.const.ts";
 import { useTtmStore } from "./ttm.store.ts";
-const startPositions = [
-  { left: 7.0, top: 87.5 },
-  { left: 12.0, top: 87.5 },
-  { left: 17.0, top: 87.5 },
-  { left: 7.0, top: 93.0 },
-  { left: 12.0, top: 93.0 },
-  { left: 17.0, top: 93.0 },
-] as const;
 
 const scoreStore = useScoreStore();
 const ttmStore = useTtmStore();
@@ -175,16 +167,15 @@ const positionPion = (id: string, position: number, marker?: number) => {
 };
 
 const pionStyle = (pion: Pion, index: number) => {
-  if (pion.position === 0) {
-    const position = startPositions[pion.marker];
-    return {
-      left: `${position.left}%`,
-      top: `${position.top}%`,
-      zIndex: selectedPionId.value === pion.id ? 100 : index + 1,
-    };
-  }
-
-  const position = ttmConst.trackPositions[pion.position - 1];
+  let position = ttmConst.startPositions[pion.marker];
+  // if (pion.position === 0) {
+  //   return {
+  //     left: `${position.left}%`,
+  //     top: `${position.top}%`,
+  //     zIndex: selectedPionId.value === pion.id ? 100 : index + 1,
+  //   };
+  // }
+  if (pion.position != 0) { position = ttmConst.trackPositions[pion.position - 1] };
   const pionsOnPosition = pions.value.filter((item) => item.position === pion.position);
   const positionIndex = pionsOnPosition.findIndex((item) => item.id === pion.id);
   const angle = (2 * Math.PI * positionIndex) / pionsOnPosition.length;
