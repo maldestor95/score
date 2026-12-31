@@ -23,13 +23,12 @@
           </template>
         </div>
         <div
-          class="col-span-2 grid grid-cols-[20px, 1fr,1fr,1fr] border border-black bg-yellow-100"
+          class="col-span-2 grid grid-cols-[20px,1fr,1fr] border border-black bg-yellow-100"
         >
           <template v-for="Qs in questions.defis">
             <div>{{ Qs.position }}</div>
-            <div>{{ Qs.Q }}</div>
-            <div>{{ Qs.R }}</div>
-            <div>{{ Qs.source }}</div>
+            <div >{{ Qs.Q }}</div>
+            <div >{{ Qs.R }}</div>
           </template>
         </div>
       </div>

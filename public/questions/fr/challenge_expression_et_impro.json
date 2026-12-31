@@ -1,0 +1,128 @@
+{
+    "theme": "Expression orale et improvisation",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Comment appelle-t-on le fait de s'exprimer en public avec aisance et persuasion ?",
+            "R": "L'éloquence.",
+            "source": "https://www.larousse.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quelle est la signification de l'expression « parler à bâtons rompus » ?",
+            "R": "Parler sans suite logique, en passant d'un sujet à l'autre.",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Que signifie « avoir la langue bien pendue » ?",
+            "R": "Parler beaucoup et facilement.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel mot désigne la peur intense de parler en public ?",
+            "R": "La glossophobie.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Dans l'expression « vendre la mèche », que signifie « la mèche » ?",
+            "R": "Révéler un secret ou une information confidentielle.",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Comment appelle-t-on un discours prononcé par un personnage seul sur scène ?",
+            "R": "Un monologue (ou soliloque).",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Que signifie l'expression « couper la poire en deux » ?",
+            "R": "Faire un compromis en partageant les torts ou les frais équitablement.",
+            "source": "https://www.larousse.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Comment appelle-t-on une phrase difficile à prononcer rapidement (ex : « Un chasseur sachant chasser... ») ?",
+            "R": "Un virelangue.",
+            "source": "https://www.larousse.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quelle figure de style consiste à dire le contraire de ce que l'on pense pour se moquer ?",
+            "R": "L'antiphrase (ou l'ironie).",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Comment appelle-t-on la répétition d'un même son consonne au début de plusieurs mots proches ?",
+            "R": "Une allitération.",
+            "source": "https://www.larousse.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Prononce « Un chasseur sachant chasser doit savoir chasser sans son chien » deux fois sans bafouiller.",
+            "R": "Réussir sans fourcher.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Vends un stylo ou une serviette en papier comme si c'était la révolution technologique de l'année en 20 secondes.",
+            "R": "Convaincre ou faire rire la table.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Parle pendant 20 secondes de ton plat préféré sans utiliser les mots « bon », « délicieux » ou « manger ».",
+            "R": "Tenir le chrono sans mot interdit.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Raconte une histoire de 15 secondes en commençant chaque phrase par « Heureusement » puis « Malheureusement ».",
+            "R": "Enchaîner au moins 4 phrases.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais un discours de remerciement comme si tu venais de remporter l'Oscar du meilleur joueur de la soirée.",
+            "R": "Tenir 15 secondes avec émotion.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Prononce « Natacha n'attacha pas son chat » 3 fois très vite.",
+            "R": "Réussir sans erreur.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Parle pendant 20 secondes sur le thème imposé « Les chaussettes dépareillées » sans hésiter ni faire de « euh ».",
+            "R": "Tenir les 20 secondes.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Imite un présentateur météo qui annonce une tempête de confettis pour demain.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Énonce 5 expressions françaises contenant le nom d'un animal en moins de 15 secondes.",
+            "R": "Ex : avoir un chat dans la gorge, poser un lapin, temps de chien...",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Fais un compliment ultra poétique et exagéré à la personne à ta gauche.",
+            "R": "Faire sourire ou rire la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

@@ -1,0 +1,128 @@
+{
+    "theme": "Cinéma culte et thrillers",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Quel acteur incarne le docteur Hannibal Lecter dans le thriller culte « Le Silence des agneaux » (1991) ?",
+            "R": "Anthony Hopkins.",
+            "source": "https://www.imdb.com/",
+            "position": 1
+        },
+        {
+            "Q": "Dans quel film de Quentin Tarantino (1994) John Travolta et Uma Thurman dansent-ils un twist mémorable ?",
+            "R": "Pulp Fiction.",
+            "source": "https://www.imdb.com/",
+            "position": 2
+        },
+        {
+            "Q": "Quel film de 1995 avec Brad Pitt et Morgan Freeman s'articule autour des sept péchés capitaux ?",
+            "R": "Seven (Se7en).",
+            "source": "https://www.imdb.com/",
+            "position": 3
+        },
+        {
+            "Q": "Qui a réalisé le thriller érotique « Basic Instinct » (1992) avec Sharon Stone ?",
+            "R": "Paul Verhoeven.",
+            "source": "https://www.imdb.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quel acteur joue le rôle principal dans le film « Fight Club » (1999) aux côtés de Brad Pitt ?",
+            "R": "Edward Norton.",
+            "source": "https://www.imdb.com/",
+            "position": 5
+        },
+        {
+            "Q": "Dans quel film d'Alfred Hitchcock trouve-t-on la célèbre scène de la douche ?",
+            "R": "Psychose (Psycho, 1960).",
+            "source": "https://www.cinematheque.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Comment s'appelle le tueur au masque blanc dans la saga de films d'horreur « Scream » ?",
+            "R": "Ghostface.",
+            "source": "https://www.imdb.com/",
+            "position": 7
+        },
+        {
+            "Q": "Dans « Usual Suspects » (1995), quel est le nom du mystérieux criminel légendaire que tout le monde redoute ?",
+            "R": "Keyser Söze.",
+            "source": "https://www.imdb.com/",
+            "position": 8
+        },
+        {
+            "Q": "Quel réalisateur français est connu pour les thrillers sombres comme « Les Rivières pourpres » ou « La Haine » ?",
+            "R": "Mathieu Kassovitz.",
+            "source": "https://www.allocine.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le nom de l'hôtel isolé où se déroule l'action du film « Shining » (1980) de Stanley Kubrick ?",
+            "R": "L'hôtel Overlook.",
+            "source": "https://www.imdb.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite le célèbre rire ou le bruit de dégustation d'Hannibal Lecter.",
+            "R": "Faire frissonner ou rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 3 films de Quentin Tarantino en moins de 15 secondes.",
+            "R": "Donner 3 titres valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Imite la célèbre scène du croisement de jambes de Sharon Stone de manière totalement exagérée.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais deviner un film d'horreur culte en utilisant uniquement des bruitages, sans mots.",
+            "R": "Les autres joueurs doivent trouver le titre.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 5 méchants célèbres de l'histoire du cinéma en moins de 20 secondes.",
+            "R": "Donner 5 noms de personnages valides.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Joue en 10 secondes la scène d'un personnage qui répond au téléphone dans un film d'horreur.",
+            "R": "Convaincre le groupe avec ton jeu d'acteur.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 4 films avec Robert De Niro ou Al Pacino en moins de 20 secondes.",
+            "R": "Donner 4 titres valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Raconte le pitch d'un film culte en une seule phrase très mystérieuse pour le faire deviner.",
+            "R": "Au moins un joueur doit trouver le film.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Fais la voix grave d'une bande-annonce de thriller américain pour résumer ta journée d'hier.",
+            "R": "Tenir 15 secondes sans rire.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 thrillers sortis dans les années 1990 en moins de 25 secondes.",
+            "R": "Donner 5 titres corrects.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

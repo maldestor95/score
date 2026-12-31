@@ -1,0 +1,128 @@
+{
+    "theme": "Sports et Jeux olympiques",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Tous les combien d'années se déroulent les Jeux olympiques d'été ?",
+            "R": "Tous les 4 ans.",
+            "source": "https://olympics.com/",
+            "position": 1
+        },
+        {
+            "Q": "Combien d'anneaux entrelacés composent le drapeau olympique ?",
+            "R": "5 anneaux.",
+            "source": "https://olympics.com/",
+            "position": 2
+        },
+        {
+            "Q": "Quelle est la durée réglementaire d'un match de football (hors prolongations) ?",
+            "R": "90 minutes (deux mi-temps de 45 minutes).",
+            "source": "https://www.fff.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Au tennis, quel score obtient-on après avoir marqué le premier point d'un jeu ?",
+            "R": "15.",
+            "source": "https://www.fft.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Dans quel sport célèbre utilise-t-on un ballon ovale et marque-t-on des essais ?",
+            "R": "Le rugby.",
+            "source": "https://www.ffr.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+            "R": "Paris.",
+            "source": "https://olympics.com/",
+            "position": 6
+        },
+        {
+            "Q": "Au basket-ball, combien de points vaut un panier réussi depuis l'intérieur de l'arc (hors lancer franc) ?",
+            "R": "2 points.",
+            "source": "https://www.ffbb.com/",
+            "position": 7
+        },
+        {
+            "Q": "Quelle est la distance exacte d'un marathon ?",
+            "R": "42,195 km.",
+            "source": "https://worldathletics.org/",
+            "position": 8
+        },
+        {
+            "Q": "Quel Français a fondé les Jeux olympiques modernes en 1894 ?",
+            "R": "Pierre de Coubertin.",
+            "source": "https://olympics.com/",
+            "position": 9
+        },
+        {
+            "Q": "Au golf, comment appelle-t-on le fait de réussir un trou en un coup de moins que le par ?",
+            "R": "Un birdie.",
+            "source": "https://www.ffgolf.org/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Mime un service de tennis au ralenti avec le cri d'effort qui va avec.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite les 5 couleurs des anneaux olympiques en moins de 10 secondes.",
+            "R": "Bleu, jaune, noir, vert, rouge.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite 5 sports qui se jouent avec une raquette en moins de 15 secondes.",
+            "R": "Tennis, badminton, ping-pong, squash, padel...",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais deviner un sport d'hiver uniquement en mimant pendant 10 secondes.",
+            "R": "Au moins un joueur doit trouver.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Imite la célébration exagérée d'un footballeur qui vient de marquer un but en finale.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 5 nageurs, athlètes ou sportifs français célèbres en moins de 15 secondes.",
+            "R": "Donner 5 noms valides.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Fais 10 secondes de corde à sauter imaginaire le plus vite possible.",
+            "R": "Tenir les 10 secondes avec rythme.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 4 tournois du Grand Chelem de tennis en moins de 15 secondes.",
+            "R": "Open d'Australie, Roland-Garros, Wimbledon, US Open.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Mime un arbitre de football qui sort un carton rouge avec beaucoup d'autorité.",
+            "R": "Convaincre la table.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 sports de combat ou arts martiaux en moins de 15 secondes.",
+            "R": "Donner 5 disciplines valides.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

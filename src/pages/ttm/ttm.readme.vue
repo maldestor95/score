@@ -12,8 +12,10 @@
       <CloseIcon
         v-if="showReadme"
         @click="showReadme = !showReadme"
-        class="top-10 right-10 iconHover"
+        class="absolute top-0 left-0 iconHover"
       ></CloseIcon>
+      <section @click="showdebug = !showdebug" class="absolute right-0 top-0 cursor-help">-</section>
+
       <h1>Tu te mets combien</h1>
       <h2>Principe</h2>
       <p>
@@ -30,15 +32,20 @@
         Il suffira juste de se mettre d'accord si on considère la réponse bonne ou si l'on
         prend une nouvelle question.
       </p>
+      <div v-if="showdebug">
+        <TtmDebugQuestions></TtmDebugQuestions>
+      </div>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
 import { ref } from "vue";
+const showReadme = ref(false);
+const showdebug = ref(false);
 import CloseIcon from "../../components/icons/closeIcon.vue";
 import QuestionIcon from "../../components/icons/questionIcon.vue";
-const showReadme = ref(false);
+import TtmDebugQuestions from "./ttm.debugQuestions.vue";
 </script>
 
 <style scoped>
@@ -46,7 +53,7 @@ h2 {
   @apply mt-10  pl-10 text-start;
 }
 p {
-  @apply text-start pl-20 ;
+  @apply text-start pl-20;
 }
 .iconHover {
   @apply hover:scale-125 transition ease-in-out hover:stroke-blue-300;

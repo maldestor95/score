@@ -1,0 +1,128 @@
+{
+    "theme": "Les années 90",
+    "categorie": "plaisir",
+    "questions": [
+        {
+            "Q": "Quel petit animal virtuel japonais de poche fallait-il nourrir et nettoyer en 1997 ?",
+            "R": "Le Tamagotchi.",
+            "source": "https://www.ina.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quel boys band français a connu un immense succès en 1996 avec la chanson « Partir un jour » ?",
+            "R": "Les 2Be3.",
+            "source": "https://www.ina.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quelle console de salon sortie par Sony en France en 1995 a révolutionné le jeu vidéo ?",
+            "R": "La PlayStation.",
+            "source": "https://www.playstation.com/",
+            "position": 3
+        },
+        {
+            "Q": "Quel est le nom du célèbre groupe pop britannique composé de cinq filles, dont Sporty, Baby et Posh ?",
+            "R": "Les Spice Girls.",
+            "source": "https://www.britannica.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quelle série télévisée américaine racontait les aventures de sauveteurs sur les plages de Malibu en maillot rouge ?",
+            "R": "Alerte à Malibu (Baywatch).",
+            "source": "https://www.imdb.com/",
+            "position": 5
+        },
+        {
+            "Q": "Quel film de 1993 réalisé par Steven Spielberg a fait revivre des dinosaures sur grand écran ?",
+            "R": "Jurassic Park.",
+            "source": "https://www.imdb.com/",
+            "position": 6
+        },
+        {
+            "Q": "Quelle chanson de Céline Dion est devenue le thème emblématique du film Titanic en 1997 ?",
+            "R": "My Heart Will Go On.",
+            "source": "https://www.imdb.com/",
+            "position": 7
+        },
+        {
+            "Q": "Quel jeu de société de plateau, adapté au cinéma avec Robin Williams en 1995, libérait des créatures de la jungle ?",
+            "R": "Jumanji.",
+            "source": "https://www.imdb.com/",
+            "position": 8
+        },
+        {
+            "Q": "En quelle année la France a-t-elle remporté sa première Coupe du monde de football ?",
+            "R": "En 1998.",
+            "source": "https://www.fff.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel était le nom de la petite boule de poils interactive et bavarde de chez Hasbro qui a provoqué une pénurie à Noël 1998 ?",
+            "R": "Le Furby.",
+            "source": "https://www.ina.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite le bruit d'un modem 56k qui se connecte à Internet dans les années 90.",
+            "R": "Faire rire les autres joueurs avec ton bruitage.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 dessins animés ou émissions jeunesse des années 90 (Club Dorothée, Minikeums...) en moins de 15 secondes.",
+            "R": "Donner 5 titres valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Danse la chorégraphie de la Macarena pendant 10 secondes.",
+            "R": "Enchaîner les gestes dans le bon ordre.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Chante le refrain de « Partir un jour » ou « Wannabe » avec conviction.",
+            "R": "Tenir 10 secondes sans hésiter.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 4 objets technologiques cultes des années 90 qui ont presque disparu (Discman, VHS...) en moins de 15 secondes.",
+            "R": "Donner 4 objets valides.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Imite un sauveteur d'Alerte à Malibu qui court au ralenti sur la plage.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 joueurs de l'équipe de France championne du monde en 1998 en moins de 15 secondes.",
+            "R": "Donner 5 noms corrects.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Fais deviner un film culte des années 90 en mimant une seule scène.",
+            "R": "Les autres joueurs doivent trouver le titre.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 5 bonbons ou goûters cultes de notre enfance des années 90 en moins de 15 secondes.",
+            "R": "Donner 5 références valides.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Raconte en 20 secondes ce qu'on faisait avant l'arrivée des smartphones pour s'occuper aux toilettes ou dans le train.",
+            "R": "Convaincre et amuser la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

@@ -1,0 +1,128 @@
+{
+    "theme": "Jeux de société et loisirs",
+    "categorie": "plaisir",
+    "questions": [
+        {
+            "Q": "Quel jeu de société immobilier célèbre fait passer les joueurs par la « Case Départ » ?",
+            "R": "Le Monopoly.",
+            "source": "https://www.hasbro.com/",
+            "position": 1
+        },
+        {
+            "Q": "Dans le jeu de lettres « Scrabble », combien de points vaut la lettre « Z » ?",
+            "R": "10 points.",
+            "source": "https://www.ffsc.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel est le nom du jeu de cartes familial où l'on doit crier le nom du jeu lorsqu'il ne nous reste qu'une seule carte ?",
+            "R": "Le Uno.",
+            "source": "https://www.mattel.com/",
+            "position": 3
+        },
+        {
+            "Q": "Dans le jeu d'enquête « Cluedo », citez au moins une des pièces du manoir.",
+            "R": "La cuisine, le salon, la bibliothèque, la salle à manger, le bureau, le hall, le grand salon, la véranda ou la salle de billard.",
+            "source": "https://www.hasbro.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quel célèbre jeu de société français consiste à construire un village et à démasquer des créatures nocturnes qui dévorent les habitants ?",
+            "R": "Les Loups-Garous de Thiercelieux.",
+            "source": "https://www.asmodee.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Sur un échiquier, combien y a-t-il de cases au total ?",
+            "R": "64 cases (8x8).",
+            "source": "https://www.echecs.asso.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel jeu de pose de tuiles et de gestion très populaire se déroule sur une île fictive où l'on échange du bois, de l'argile, du blé, des moutons et du minerai ?",
+            "R": "Catan (Les Colons de Catane).",
+            "source": "https://www.asmodee.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Dans le jeu « Trivial Pursuit », combien de « camemberts » de couleurs différentes faut-il réunir pour gagner la partie ?",
+            "R": "6 camemberts.",
+            "source": "https://www.hasbro.com/",
+            "position": 8
+        },
+        {
+            "Q": "Quel célèbre salon européen du jeu de société se tient chaque année en Allemagne à l'automne ?",
+            "R": "Le salon d'Essen (SPIEL Essen).",
+            "source": "https://www.spiel-essen.de/",
+            "position": 9
+        },
+        {
+            "Q": "Dans le jeu de stratégie « Risk », quelle couleur de pions ou quel objectif classique retrouve-t-on sur les cartes missions ?",
+            "R": "Conquérir des continents (comme l'Asie et l'Amérique du Sud) ou détruire un joueur adverse.",
+            "source": "https://www.hasbro.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite un mauvais perdant au Monopoly qui renverse le plateau de jeu.",
+            "R": "Faire rire la table sans rien casser.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 jeux de société classiques que presque tout le monde a chez soi en moins de 15 secondes.",
+            "R": "Donner 5 titres valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Fais deviner un jeu de société célèbre en mimant son action principale.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 4 jeux de cartes traditionnels (belote, tarot...) en moins de 15 secondes.",
+            "R": "Donner 4 jeux valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Explique les règles du « Pierre-Feuille-Ciseaux » comme si c'était un sport olympique ultra complexe.",
+            "R": "Tenir 15 secondes avec sérieux.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Défie ton voisin de gauche à une partie de « Pierre-Feuille-Ciseaux » en 1 manche gagnante.",
+            "R": "Gagner la manche (ou faire rire la table).",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 sports olympiques où l'on utilise une balle ou un ballon en moins de 15 secondes.",
+            "R": "Donner 5 sports valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Mime un pêcheur qui lutte pendant 10 secondes pour sortir un poisson gigantesque de l'eau.",
+            "R": "Convaincre la table.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 5 pièces d'un jeu d'échecs en moins de 10 secondes.",
+            "R": "Donner 5 pièces valides.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Invente en 20 secondes le concept d'un jeu de société absurde basé sur ce qu'il y a sur la table.",
+            "R": "Présenter le nom et le but du jeu.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

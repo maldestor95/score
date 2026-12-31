@@ -20,9 +20,9 @@ interface State {
 
 const defaultCategories: categorie[] = ['plaisir', 'scolaire', 'mature']
 const getQuestions = async (): Promise<questionsT> => {
-    // const baseUrl = "http://192.168.1.133:3000";
+    const baseUrl = "http://192.168.1.133:3000";
     //  https://raw.githubusercontent.com/maldestor95/score/master/public/questions/fr/index.json
-    const baseUrl = "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
+    // const baseUrl = "https://raw.githubusercontent.com/maldestor95/score/master/public/questions";
 
     const indexFile = (await (await fetch(`${baseUrl}/fr/index.json`)).json()) as {
         theme: string;

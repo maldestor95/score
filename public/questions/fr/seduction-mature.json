@@ -1,0 +1,128 @@
+{
+    "theme": "Séduction et relations amoureuses",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Quel célèbre pharaon égyptien ou quelle reine d'Égypte est resté(e) dans l'histoire pour avoir séduit Jules César puis Marc Antoine ?",
+            "R": "Cléopâtre (Cléopâtre VII).",
+            "source": "https://www.chateauversailles.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Dans la chanson française, quel artiste a chanté en 1969 « Je t'aime… moi non plus » en duo avec Jane Birkin ?",
+            "R": "Serge Gainsbourg.",
+            "source": "https://www.ina.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Comment appelle-t-on le fait de couper brusquement toute communication avec quelqu'un que l'on fréquentait, sans aucune explication ?",
+            "R": "Le ghosting.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel romancier français du XVIIIe siècle est célèbre pour ses récits de séduction et sa vie de libertin, au point que son nom est devenu un synonyme de grand séducteur ?",
+            "R": "Giacomo Casanova (d'origine vénitienne, mais écrivant en français).",
+            "source": "https://gallica.bnf.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Dans le langage courant, quelle est la durée moyenne généralement attribuée au « septennat » amoureux, période souvent citée comme un cap critique dans la vie d'un couple ?",
+            "R": "7 ans (la fameuse « crise des 7 ans »).",
+            "source": "https://www.psychologies.com/",
+            "position": 5
+        },
+        {
+            "Q": "Quelle célèbre hormone, souvent surnommée « l'hormone de l'amour » ou « de l'attachement », est libérée lors d'un câlin ou d'un moment d'intimité ?",
+            "R": "L'ocytocine.",
+            "source": "https://www.inserm.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel écrivain français a publié en 1782 le roman épistolaire « Les Liaisons dangereuses », chef-d'œuvre sur la manipulation amoureuse ?",
+            "R": "Pierre Choderlos de Laclos.",
+            "source": "https://gallica.bnf.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quelle figure de la mythologie grecque est la déesse de l'amour, de la beauté et du désir ?",
+            "R": "Aphrodite (Vénus chez les Romains).",
+            "source": "https://www.louvre.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Dans le film culte « Quand Harry rencontre Sally » (1989), dans quel célèbre lieu new-yorkais Sally simule-t-elle un orgasme devant Harry ?",
+            "R": "Dans un restaurant (le Katz's Delicatessen).",
+            "source": "https://www.imdb.com/",
+            "position": 9
+        },
+        {
+            "Q": "Selon la théorie des « 5 langages de l'amour » popularisée par Gary Chapman, quels sont ces 5 langages ?",
+            "R": "Les paroles valorisantes, les moments de qualité, les cadeaux, les services rendus et le toucher physique.",
+            "source": "https://www.psychologies.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Fais ton meilleur clin d'œil de séducteur ou de séductrice à la personne en face de toi.",
+            "R": "Réussir à faire rire ou sourire la personne visée.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Donne la phrase d'accroche la plus ringarde que tu connaisses avec le plus grand sérieux.",
+            "R": "Réciter la phrase sans rire.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite 3 films romantiques ou cultes dans lesquels on trouve une scène de baiser mémorable, en moins de 15 secondes.",
+            "R": "Donner 3 titres de films valides dans le temps imparti.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais un compliment sincère mais un peu gênant à ton voisin ou ta voisine de gauche.",
+            "R": "Le groupe valide que le compliment est à la fois sympa et légèrement embarrassant.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Mime un premier rendez-vous amoureux qui tourne à la catastrophe, sans prononcer un mot.",
+            "R": "Faire deviner la situation aux autres joueurs.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Raconte en 20 secondes maximum le pire rateau ou le moment le plus gênant d'un de tes premiers rendez-vous (réel ou inventé).",
+            "R": "Les autres joueurs doivent juger si c'est crédible et divertissant.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Chante le refrain d'une chanson d'amour française des années 80 ou 90 avec une voix de velours très exagérée.",
+            "R": "Tenir au moins 15 secondes sans éclater de rire.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 5 tue-l'amour absolus en moins de 20 secondes.",
+            "R": "Donner 5 exemples différents validés par la table.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Fais une déclaration d'amour passionnée mais totalement absurde à un objet présent sur la table (une fourchette, un verre, une serviette...).",
+            "R": "Improviser une tirade d'au moins 20 secondes avec émotion.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Tu as 30 secondes pour rédiger à l'oral la pire annonce de site de rencontre possible qui vendrait quand même du rêve.",
+            "R": "Faire rire l'assemblée et respecter le temps imparti.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

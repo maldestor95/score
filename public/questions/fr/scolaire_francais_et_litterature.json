@@ -1,0 +1,128 @@
+{
+    "theme": "Français et littérature",
+    "categorie": "scolaire",
+    "questions": [
+        {
+            "Q": "Qui est l'auteur du roman « Les Misérables » ?",
+            "R": "Victor Hugo.",
+            "source": "https://gallica.bnf.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quel célèbre fabuliste français a écrit « Le Corbeau et le Renard » ?",
+            "R": "Jean de La Fontaine.",
+            "source": "https://gallica.bnf.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel dramaturge français a écrit « L'Avare » et « Le Malade imaginaire » ?",
+            "R": "Molière.",
+            "source": "https://www.comedie-francaise.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Comment appelle-t-on une phrase qui donne un ordre ou un conseil ?",
+            "R": "Une phrase impérative.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Dans la phrase « Le chat mange la souris », quelle est la fonction grammaticale de « la souris » ?",
+            "R": "Complément d'objet direct (COD).",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Qui a écrit le conte philosophique « Le Petit Prince » ?",
+            "R": "Antoine de Saint-Exupéry.",
+            "source": "https://www.antoinedesaintexupery.com/",
+            "position": 6
+        },
+        {
+            "Q": "Quelle figure de style consiste à exagérer une réalité (ex : « Je meurs de faim ») ?",
+            "R": "Une hyperbole.",
+            "source": "https://www.larousse.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quel écrivain français du XIXe siècle a écrit « Madame Bovary » ?",
+            "R": "Gustave Flaubert.",
+            "source": "https://gallica.bnf.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Comment appelle-t-on un mot qui se lit de la même façon dans les deux sens (ex : « kayak », « radar ») ?",
+            "R": "Un palindrome.",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel auteur français a écrit le roman « L'Étranger » en 1942 ?",
+            "R": "Albert Camus.",
+            "source": "https://gallica.bnf.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Récite les 4 premiers vers d'une fable de Jean de La Fontaine.",
+            "R": "Réciter sans se tromper.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Épelle le mot « anticonstitutionnellement » (ou essaie au moins d'aller au bout !).",
+            "R": "Réussir ou faire rire la table.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite 5 écrivains français célèbres en moins de 15 secondes.",
+            "R": "Donner 5 noms valides.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Imite un professeur de français très strict qui rend une copie avec un 2/20 en dictée.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais une phrase complète sans utiliser la lettre « E » (ou la lettre « A »).",
+            "R": "La table valide la phrase.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 3 temps de la conjugaison française (ex : présent, imparfait...) et conjugue le verbe « aller » à la 1re personne du singulier pour chacun.",
+            "R": "Réussir les 3 conjugaisons.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Trouve 3 palindromes (mots qui se lisent dans les deux sens) en moins de 20 secondes.",
+            "R": "Ex : kayak, radar, été, ressasser, rotor...",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Récite un virelangue 3 fois de suite très vite (ex : « Les chaussettes de l'archiduchesse... »).",
+            "R": "Ne pas fourcher sur la langue.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 5 adjectifs qualificatifs commençant par la lettre « C » en moins de 15 secondes.",
+            "R": "Donner 5 adjectifs valides.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Raconte une blague ou une anecdote en utilisant obligatoirement le mot « nonobstant » ou « pécuniaire ».",
+            "R": "Placer le mot naturellement.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

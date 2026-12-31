@@ -1,0 +1,128 @@
+{
+    "theme": "Géographie française et mondiale",
+    "categorie": "scolaire",
+    "questions": [
+        {
+            "Q": "Quel est le plus long fleuve de France métropolitaine (qui prend sa source et se jette en France) ?",
+            "R": "La Loire.",
+            "source": "https://www.ign.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quel est le sommet le plus élevé des Alpes et d'Europe occidentale ?",
+            "R": "Le mont Blanc (environ 4 805 m).",
+            "source": "https://www.ign.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel océan sépare l'Europe de l'Amérique ?",
+            "R": "L'océan Atlantique.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quelle est la capitale de l'Australie ?",
+            "R": "Canberra.",
+            "source": "https://www.britannica.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quel fleuve traverse Paris ?",
+            "R": "La Seine.",
+            "source": "https://www.paris.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quel est le plus grand pays du monde par sa superficie ?",
+            "R": "La Russie.",
+            "source": "https://www.britannica.com/",
+            "position": 6
+        },
+        {
+            "Q": "Combien de régions compte la France métropolitaine depuis la réforme de 2016 ?",
+            "R": "13 régions.",
+            "source": "https://www.gouvernement.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quelle chaîne de montagnes forme une frontière naturelle entre la France et l'Espagne ?",
+            "R": "Les Pyrénées.",
+            "source": "https://www.ign.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quel est le nom du plus grand désert chaud du monde ?",
+            "R": "Le Sahara.",
+            "source": "https://www.britannica.com/",
+            "position": 9
+        },
+        {
+            "Q": "Quel pays d'Amérique du Sud a la plus grande superficie et le portugais comme langue officielle ?",
+            "R": "Le Brésil.",
+            "source": "https://www.britannica.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Montre avec ton doigt la direction du nord géographique sans regarder ton téléphone.",
+            "R": "Vérifier ensuite avec une boussole.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 fleuves français en moins de 15 secondes.",
+            "R": "Donner 5 fleuves valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite 5 pays limitrophes de la France métropolitaine en moins de 15 secondes.",
+            "R": "Belgique, Luxembourg, Allemagne, Suisse, Italie, Espagne, Andorre ou Monaco.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Dessine de mémoire (dans l'air ou sur un papier) la forme de la France en 10 secondes.",
+            "R": "La table juge si c'est reconnaissable.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 5 capitales de pays d'Asie en moins de 20 secondes.",
+            "R": "Donner 5 capitales valides.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 4 îles ou archipels français d'outre-mer en moins de 15 secondes.",
+            "R": "Donner 4 réponses correctes.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Épelle à l'envers le nom d'une capitale européenne de ton choix (au moins 5 lettres).",
+            "R": "Réussir sans hésitation.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 5 pays d'Afrique en moins de 15 secondes.",
+            "R": "Donner 5 pays valides.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 3 mers ou océans qui bordent la France métropolitaine.",
+            "R": "Mer du Nord, Manche, océan Atlantique, mer Méditerranée.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Explique la différence entre une île, une presqu'île et un archipel en 20 secondes.",
+            "R": "Donner des définitions claires.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}
