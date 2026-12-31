@@ -1,0 +1,128 @@
+{
+    "theme": "Musique française",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Quel chanteur français était surnommé « l'idole des jeunes » ?",
+            "R": "Johnny Hallyday.",
+            "source": "https://catalogue.ina.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Qui chante la chanson « La Vie en rose » ?",
+            "R": "Édith Piaf.",
+            "source": "https://www.ina.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel instrument Georges Brassens accompagnait-il souvent ses chansons ?",
+            "R": "La guitare.",
+            "source": "https://vox.radiofrance.fr/sites/default/files/media/media/documents/2680/LeVent-Paroles%20.pdf",
+            "position": 3
+        },
+        {
+            "Q": "Quel chanteur a interprété « Les Lacs du Connemara » ?",
+            "R": "Michel Sardou.",
+            "source": "https://catalogue.ina.fr/doc/TV-RADIO/DA_CPA88000154/les-uns-et-les-autres-emission-du-22-janvier-1988",
+            "position": 4
+        },
+        {
+            "Q": "Quel duo a popularisé la chanson « Je t'aime… moi non plus » ?",
+            "R": "Serge Gainsbourg et Jane Birkin.",
+            "source": "https://presse.ina.fr/serge-gainsbourg-a-la-maison-de-la-radio/",
+            "position": 5
+        },
+        {
+            "Q": "Quel chanteur est l'interprète de « Tombe la neige » ?",
+            "R": "Salvatore Adamo.",
+            "source": "https://www.academie-francaise.fr/discours-sur-les-prix-litteraires-2024",
+            "position": 6
+        },
+        {
+            "Q": "Quel groupe français a connu un succès mondial avec « Get Lucky » ?",
+            "R": "Daft Punk.",
+            "source": "https://www.grammy.com/artists/daft-punk/",
+            "position": 7
+        },
+        {
+            "Q": "Quel chanteur a écrit et interprété « Quand la musique est bonne » ?",
+            "R": "Jean-Jacques Goldman.",
+            "source": "https://www.restosducoeur.org/",
+            "position": 8
+        },
+        {
+            "Q": "Quelle chanteuse française est connue pour « Joe le taxi » ?",
+            "R": "Vanessa Paradis.",
+            "source": "https://www.ina.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel chanteur a interprété « Le Sud » en 1975 ?",
+            "R": "Nino Ferrer.",
+            "source": "https://www.ina.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Cite cinq chanteurs ou chanteuses français en moins de 15 secondes.",
+            "R": "Donner cinq artistes différents.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Fredonne une chanson française connue sans prononcer les paroles.",
+            "R": "Les autres joueurs doivent retrouver le titre ou l'interprète.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite trois chansons françaises qui parlent d'amour.",
+            "R": "Donner trois titres différents.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais deviner un chanteur ou une chanteuse français uniquement en mimant sa façon de se produire sur scène.",
+            "R": "Les autres joueurs doivent trouver l'artiste.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Associe cinq chansons françaises à leur interprète en moins de 30 secondes.",
+            "R": "Donner cinq associations exactes titre-interprète.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Chante le refrain d'une chanson française connue en changeant son style : opéra, rap ou berceuse.",
+            "R": "Les autres joueurs doivent reconnaître la chanson.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite quatre groupes ou artistes français ayant connu un succès international.",
+            "R": "Donner quatre noms différents.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Fais deviner une chanson française des années 1980 en la décrivant sans citer aucun mot de son titre ni de ses paroles.",
+            "R": "Faire trouver le titre ou l'interprète.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Improvises un discours de remise de prix à un chanteur français en 30 secondes, avec une fausse anecdote drôle.",
+            "R": "Réaliser un discours cohérent et amusant.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "En 60 secondes, crée le début d'une chanson française avec un titre, deux rimes et un refrain mémorable.",
+            "R": "Présenter un titre, au moins deux rimes et un refrain original.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

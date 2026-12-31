@@ -1,6 +1,6 @@
 import { defineStore } from "pinia"
 import { questionsT, questionT } from "./ttm.types";
-import ttmConst from "./ttm.const";
+import ttmConst, {categorie} from "./ttm.const";
 import { useScoreStore } from "../wizard/store.ts";
 
 
@@ -17,7 +17,6 @@ interface State {
     activePlayerId: string
 }
 
-type categorie = 'plaisir' | 'mature' | 'improbable' | 'scolaire' | 'plaisir' | 'challenge' | '---';
 
 const defaultCategories: categorie[] = ['plaisir', 'scolaire', 'mature']
 const getQuestions = async (): Promise<questionsT> => {
@@ -58,7 +57,18 @@ const stepsTable = [
 
 type steps = typeof stepsTable[number]
 
+const getRandomItems=<ARR>(arr:ARR[], count = 4)=> {
+    // Create a shallow copy so the original array isn't modified
+    const copy = [...arr];
 
+    // Fisher-Yates shuffle
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+
+    return copy.slice(0, count);
+}
 
 export const useTtmStore = defineStore('ttm', {
     state: (): State => ({
@@ -75,7 +85,11 @@ export const useTtmStore = defineStore('ttm', {
     getters: {
         getListThemes: (state) => { return state.questions.map(q => q.theme) },
         getListThemeForCategorie: (state) => {
-            return state.questions.filter(q => q.categorie == state.selectedQuestion.categorie).map(q => q.theme)
+            const availableThemes= 
+            state.questions.filter(q => q.categorie == state.selectedQuestion.categorie).map(q => q.theme)
+
+            const randomThemes=getRandomItems(availableThemes,4)
+            return randomThemes
         },
         getActiveThemeQuestions: (state) => {
             return state.questions.filter(q => q.theme == state.selectedQuestion.theme)[0]
@@ -100,6 +114,13 @@ export const useTtmStore = defineStore('ttm', {
             )
             if (currentScore == 0) return defaultCategories
             return [ttmConst.trackPositions[currentScore - 1].categorie]
+        },
+        getQuestionsStats: (state) => {
+            const stats = ttmConst.CATEGORIES.map(cat => {
+                return { categorie:cat, count:state.questions.filter(q => q.categorie == cat).length }
+            }
+            )
+            return  stats
         }
     },
     actions: {

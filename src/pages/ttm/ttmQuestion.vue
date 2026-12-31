@@ -1,23 +1,12 @@
 <template>
   <div>
-    <div v-for="item in [
-    '',
-    'categorie',
-    'theme',
-    'questionOrDefi',
-    'question',
-    'reponse',
-    'resultat',
-
-]" >
-      {{ item }} -- {{ ttmStore.avancement(item)  }}
-    </div>
-    <section v-if="!['reponse', 'resultat'].includes(ttmStore.step)">
+    <section v-if="!['reponse', 'resultat'].includes(ttmStore.step)" >
       <div
         class="flex justify-evenly gap-2"
         :class="{
           stepActive: ttmStore.step == 'categorie',
           stepInActive: ttmStore.step != 'categorie',
+          hidden: ttmStore.avancement('categorie'),
         }"
       >
         <div
@@ -129,8 +118,10 @@
         <div>Combien</div>
         <div>{{ ttmStore.selectedQuestion.position }}</div>
       </div>
-        <div class="mt-4 text-2xl bg-yellow-200 rounded-lg p-4">{{ ttmStore.getQuestion().Q }}</div>
-        <div class="choice" @click="ttmStore.nextStep">Résultat ?</div>
+      <div class="mt-4 text-2xl bg-yellow-200 rounded-lg p-4">
+        {{ ttmStore.getQuestion().Q }}
+      </div>
+      <div class="choice" @click="ttmStore.nextStep">Résultat ?</div>
 
       <div
         :class="{
@@ -139,13 +130,22 @@
         class="mt-4 text-2xl bg-green-200 rounded-lg p-4"
       >
         <div>{{ ttmStore.getQuestion().R }}</div>
-        
-        <a :href="ttmStore.getQuestion().source" target="_blank">{{ ttmStore.getQuestion().source }}</a>
-        
-        <div class="flex justify-evenly">
-          <div class="!bg-green-400  my-10 !h-20 px-2 py-6 choice" @click="ttmStore.correctAnswer">bonne réponse</div>
 
-          <div class="choice my-10 !h-20 px-2 py-6" @click="ttmStore.wrongAnswer">mauvaise réponse</div>
+        <a :href="ttmStore.getQuestion().source" target="_blank">{{
+          ttmStore.getQuestion().source
+        }}</a>
+
+        <div class="flex justify-evenly">
+          <div
+            class="!bg-green-400 my-10 !h-20 px-2 py-6 choice"
+            @click="ttmStore.correctAnswer"
+          >
+            bonne réponse
+          </div>
+
+          <div class="choice my-10 !h-20 px-2 py-6" @click="ttmStore.wrongAnswer">
+            mauvaise réponse
+          </div>
         </div>
       </div>
     </section>

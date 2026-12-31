@@ -2,124 +2,67 @@
     "theme": "Les Hauts-de-France",
     "categorie":"plaisir",
     "questions": [
-        {
-            "Q": "Quelle est la capitale administrative de la région Hauts-de-France ?",
-            "R": "Lille",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/chiffres-cles/chiffres-cles-de-la-region-hauts-de-france",
-            "position": 1
-        },
+
         {
             "Q": "Combien de départements composent la région Hauts-de-France ?",
             "R": "5 : le Nord, le Pas-de-Calais, la Somme, l'Oise et l'Aisne.",
             "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/chiffres-cles/chiffres-cles-de-la-region-hauts-de-france",
-            "position": 2
+            "position": 1
         },
         {
             "Q": "Quelles sont les deux anciennes régions qui ont fusionné pour former les Hauts-de-France en 2016 ?",
             "R": "Le Nord-Pas-de-Calais et la Picardie.",
             "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region",
-            "position": 3
+            "position": 2
         },
         {
             "Q": "Dans quelle ville peut-on visiter la célèbre cathédrale Notre-Dame, connue pour ses dimensions exceptionnelles et son architecture gothique ?",
             "R": "À Amiens, dans la Somme.",
             "source": "https://www.france.fr/fr/destination/hauts-de-france/",
-            "position": 4
+            "position": 3
         },
         {
             "Q": "Quelle spécialité culinaire du Nord est une tarte salée garnie de maroilles, fromage emblématique de la région ?",
             "R": "La tarte au maroilles.",
             "source": "https://www.france.fr/fr/destination/hauts-de-france/",
-            "position": 5
+            "position": 4
         },
         {
             "Q": "Quel grand musée, antenne du célèbre musée parisien, a ouvert ses portes à Lens en 2012 ?",
             "R": "Le Louvre-Lens.",
             "source": "https://www.louvrelens.fr/",
-            "position": 6
+            "position": 5
         },
         {
             "Q": "Quelle bataille médiévale remportée par Philippe Auguste en 1214 s'est déroulée dans l'actuel département du Nord ?",
             "R": "La bataille de Bouvines.",
             "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 7
-        },
-        {
-            "Q": "Quelle ville des Hauts-de-France est célèbre pour sa grande braderie annuelle, considérée comme l'un des plus grands marchés aux puces d'Europe ?",
-            "R": "Lille.",
-            "source": "https://www.lilletourism.com/",
-            "position": 8
+            "position": 6
         },
         {
             "Q": "Dans quelle forêt de l'Oise a été signé l'armistice du 11 novembre 1918 mettant fin aux combats de la Première Guerre mondiale ?",
             "R": "Dans la forêt de Compiègne, dans la clairière de Rethondes.",
             "source": "https://www.cheminsdememoire.gouv.fr/fr/revue/1918-sortir-de-la-guerre",
-            "position": 9
+            "position": 7
         },
         {
             "Q": "Quelle ordonnance royale, signée en 1539 au château de Villers-Cotterêts par François Ier, a notamment imposé l'usage du français dans les actes juridiques et administratifs ?",
             "R": "L'ordonnance de Villers-Cotterêts.",
             "source": "https://www.cite-langue-francaise.fr/",
-            "position": 10
-        },
-        {
-            "Q": "Quelle est la capitale régionale des Hauts-de-France ?",
-            "R": "Lille",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region",
-            "position": 1
-        },
-        {
-            "Q": "Combien de départements composent la région des Hauts-de-France ?",
-            "R": "5 départements : le Nord, le Pas-de-Calais, la Somme, l'Oise et l'Aisne.",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/chiffres-cles/chiffres-cles-de-la-region-hauts-de-france",
-            "position": 2
-        },
-        {
-            "Q": "Quelle spécialité fromagère célèbre est fabriquée dans l'Avesnois ?",
-            "R": "Le Maroilles",
-            "source": "https://www.fromages-aop.com/",
-            "position": 3
-        },
-        {
-            "Q": "Dans quelle ville se déroule la célèbre Braderie qui attire des visiteurs venus de toute la France et de l'étranger ?",
-            "R": "À Lille",
-            "source": "https://www.lilletourism.com/",
-            "position": 4
-        },
-        {
-            "Q": "Comment s'appelle la célèbre cathédrale gothique qui possède l'une des plus grandes superficies de cathédrales de France ?",
-            "R": "La cathédrale Notre-Dame d'Amiens",
-            "source": "https://whc.unesco.org/en/list/162/",
-            "position": 5
-        },
-        {
-            "Q": "Quelle ville du Pas-de-Calais accueille le musée du Louvre installé dans une ancienne région minière ?",
-            "R": "Lens",
-            "source": "https://www.louvrelens.fr/",
-            "position": 6
-        },
-        {
-            "Q": "Quel événement festif célèbre la tradition carnavalesque et les marins à Dunkerque ?",
-            "R": "Le carnaval de Dunkerque",
-            "source": "https://www.dunkerque-tourisme.fr/",
-            "position": 7
-        },
-        {
-            "Q": "Dans quelle commune de l'Oise a été signé l'armistice du 11 novembre 1918 ?",
-            "R": "À Rethondes, dans la forêt de Compiègne",
-            "source": "https://www.musee-armistice-14-18.fr/",
             "position": 8
+    
         },
         {
-            "Q": "Quel site industriel et historique des Hauts-de-France est inscrit au patrimoine mondial de l'UNESCO depuis 2012 ?",
-            "R": "Le bassin minier du Nord-Pas-de-Calais",
-            "source": "https://whc.unesco.org/en/list/1360/",
+            "Q": "Combien y a t'il de beffrois dans les hauts de France",
+            "R": "Dans les Hauts-de-France, 23 beffrois sont inscrits au patrimoine mondial de l'UNESCO (sur un ensemble plus large de tours communales réparties surtout dans le Nord, le Pas-de-Calais et la Somme). Réponse acceptée à +/-3 près",
+            "source": "https://fr.wikipedia.org/wiki/Liste_des_beffrois_du_Nord-Pas-de-Calais",
             "position": 9
         },
+        
         {
-            "Q": "Quelle ville des Hauts-de-France est associée à l'ordonnance de 1539 de François Ier qui a imposé l'usage du français dans les actes officiels de justice et d'administration ?",
-            "R": "Villers-Cotterêts, dans l'Aisne",
-            "source": "https://www.cite-langue-francaise.fr/",
+            "Q": "qui est Nemetacum?",
+            "R": "Nemetacum est le nom d'une cité gallo-romaine, qui devint la ville d'Arras (Pas-de-Calais) par la suite.",
+            "source": "https://fr.wikipedia.org/wiki/Nemetacum",
             "position": 10
         }
     ],
