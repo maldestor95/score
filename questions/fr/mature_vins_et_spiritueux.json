@@ -1,0 +1,128 @@
+{
+    "theme": "Vins et spiritueux",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Quel cépage blanc est traditionnellement utilisé pour élaborer la quasi-totalité des grands vins de Bourgogne blancs, comme le Chablis ?",
+            "R": "Le Chardonnay.",
+            "source": "https://www.vins-bourgogne.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Dans quelle région de France produit-on le cognac ?",
+            "R": "En Charente (et Charente-Maritime).",
+            "source": "https://www.cognac.fr/",
+            "position": 2
+        },
+        {
+            "Q": "De quelle plante distille-t-on la tequila ?",
+            "R": "L'agave bleu.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quelle est la température idéale de dégustation d'un vin rouge puissant et tannique ?",
+            "R": "Entre 16 et 18 °C.",
+            "source": "https://www.hachette-vins.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quel alcool entre dans la composition du cocktail classique « Mojito » ?",
+            "R": "Le rhum blanc.",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Comment appelle-t-on une bouteille de champagne contenant l'équivalent de deux bouteilles classiques (1,5 litre) ?",
+            "R": "Un magnum.",
+            "source": "https://www.champagne.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel est le nom du procédé qui consiste à faire tourner le vin dans son verre avant de le sentir pour libérer ses arômes ?",
+            "R": "L'aération (ou l'oxygénation).",
+            "source": "https://www.hachette-vins.com/",
+            "position": 7
+        },
+        {
+            "Q": "Quel spiritueux est historiquement aromatisé aux baies de genièvre ?",
+            "R": "Le gin.",
+            "source": "https://www.larousse.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Que signifie la mention « Blanc de Blancs » sur une bouteille de champagne ?",
+            "R": "Qu'il est élaboré exclusivement à partir de raisins blancs (généralement du Chardonnay).",
+            "source": "https://www.champagne.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Dans le classement des vins de Bordeaux de 1855, quels sont les cinq domaines classés Premiers Grands Crus ?",
+            "R": "Château Lafite Rothschild, Château Latour, Château Margaux, Château Haut-Brion et Château Mouton Rothschild.",
+            "source": "https://www.bordeaux.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite un sommelier un peu prétentieux qui décrit un verre d'eau du robinet.",
+            "R": "Faire rire les autres joueurs avec un vocabulaire œnologique exagéré.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 appellations de vins français en moins de 15 secondes.",
+            "R": "Donner 5 appellations valides dans le temps imparti.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Fais deviner le bruit d'un bouchon de champagne qui saute uniquement avec ta bouche.",
+            "R": "Les autres joueurs doivent valider la crédibilité du bruit.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 4 cocktails classiques à base de vodka en moins de 20 secondes.",
+            "R": "Donner 4 recettes ou noms de cocktails valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Mime quelqu'un qui goûte un vin bouchonné sans rien dire.",
+            "R": "Faire deviner la situation aux autres joueurs.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Invente sur-le-champ un nom de cuvée ridicule pour une soirée entre amis et son slogan.",
+            "R": "Faire sourire ou rire la table.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 spiritueux différents (rhum, whisky, etc.) en moins de 15 secondes.",
+            "R": "Donner 5 types d'alcools différents.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Explique comment ouvrir une bouteille de vin quand on n'a pas de tire-bouchon, en 30 secondes.",
+            "R": "Donner au moins une méthode crédible (chaussure, vis, etc.).",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Fais une dégustation imaginaire d'un grand cru en utilisant obligatoirement les mots « boisé », « cuisse » et « finale longue ».",
+            "R": "Intégrer les 3 mots avec le plus grand sérieux.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 cépages différents (rouges ou blancs) en moins de 20 secondes.",
+            "R": "Donner 5 cépages valides.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

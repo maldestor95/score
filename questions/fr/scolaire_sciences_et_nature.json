@@ -1,0 +1,128 @@
+{
+    "theme": "Sciences et nature",
+    "categorie": "scolaire",
+    "questions": [
+        {
+            "Q": "Quelle est la formule chimique de l'eau ?",
+            "R": "H2O.",
+            "source": "https://www.larousse.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quelle planète de notre système solaire est surnommée la « planète rouge » ?",
+            "R": "Mars.",
+            "source": "https://www.nasa.gov/",
+            "position": 2
+        },
+        {
+            "Q": "Quel gaz les plantes absorbent-elles principalement pour réaliser la photosynthèse ?",
+            "R": "Le dioxyde de carbone (CO2).",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Combien de planètes composent notre système solaire depuis que Pluton a été reclassée en planète naine ?",
+            "R": "8 planètes.",
+            "source": "https://www.nasa.gov/",
+            "position": 4
+        },
+        {
+            "Q": "Quel est le nom du processus par lequel l'eau passe de l'état liquide à l'état gazeux ?",
+            "R": "L'évaporation (ou la vaporisation).",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quel célèbre physicien a formulé la théorie de la relativité ?",
+            "R": "Albert Einstein.",
+            "source": "https://www.britannica.com/",
+            "position": 6
+        },
+        {
+            "Q": "Quel est le métal liquide à température ambiante ?",
+            "R": "Le mercure.",
+            "source": "https://www.larousse.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quelle est la planète la plus proche du Soleil ?",
+            "R": "Mercure.",
+            "source": "https://www.nasa.gov/",
+            "position": 8
+        },
+        {
+            "Q": "Quel élément chimique a pour symbole « Fe » dans le tableau périodique ?",
+            "R": "Le fer.",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le nom de la couche de l'atmosphère qui protège la Terre d'une grande partie des rayons ultraviolets ?",
+            "R": "La couche d'ozone.",
+            "source": "https://www.meteofrance.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite le bruit d'un volcan qui entre en éruption.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite les 8 planètes du système solaire en moins de 20 secondes (dans n'importe quel ordre).",
+            "R": "Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Explique le cycle de l'eau en 15 secondes comme si tu parlais à un enfant de 5 ans.",
+            "R": "Être clair et amusant.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 5 éléments du tableau périodique (or, fer, oxygène...) en moins de 15 secondes.",
+            "R": "Donner 5 éléments valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais deviner un phénomène météorologique (tornade, arc-en-ciel, orage...) uniquement en mimant.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 5 animaux mammifères marins en moins de 20 secondes.",
+            "R": "Donner 5 espèces valides (baleine, dauphin, orque, phoque, morse...).",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Mime un scientifique fou qui vient de réussir une expérience chimique explosive.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 4 énergies renouvelables en moins de 15 secondes.",
+            "R": "Solaire, éolienne, hydraulique, géothermique, biomasse.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Récite dans l'ordre les 3 états physiques les plus courants de la matière.",
+            "R": "Solide, liquide, gazeux.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Donne la différence entre une étoile et une planète en une seule phrase simple.",
+            "R": "Une étoile produit sa propre lumière, une planète réfléchit celle de son étoile.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

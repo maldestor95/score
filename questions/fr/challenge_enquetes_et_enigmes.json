@@ -1,0 +1,128 @@
+{
+    "theme": "Enquêtes et énigmes rapides",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Quel objet t'appartient, mais est beaucoup plus souvent utilisé par les autres que par toi-même ?",
+            "R": "Ton prénom.",
+            "source": "https://www.larousse.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Qu'est-ce qui a des dents mais ne peut jamais mordre ?",
+            "R": "Un peigne.",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Qu'est-ce qui devient plus humide au fur et à mesure qu'elle sèche ?",
+            "R": "Une serviette de bain.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Si tu me doubles au cours d'une course et que tu étais juste derrière le deuxième, à quelle place te trouves-tu ?",
+            "R": "À la deuxième place.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Combien de mois dans l'année ont au moins 28 jours ?",
+            "R": "Tous les 12 mois.",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Qu'est-ce qui monte et qui descend mais ne bouge jamais de place ?",
+            "R": "Un escalier (ou la température).",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "J'ai des villes mais pas de maisons, des montagnes mais pas d'arbres, et de l'eau mais pas de poissons. Qui suis-je ?",
+            "R": "Une carte géographique.",
+            "source": "https://www.larousse.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Un coq pond un œuf exactement sur la pointe d'un toit en pente. De quel côté va-t-il rouler ?",
+            "R": "Nulle part, les coqs ne pondent pas d'œufs.",
+            "source": "https://www.larousse.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Qu'est-ce qui est plus lourd : un kilo de plomb ou un kilo de plumes ?",
+            "R": "Ils ont le même poids (1 kilo).",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Plus on m'en enlève, plus je deviens grand. Qui suis-je ?",
+            "R": "Un trou.",
+            "source": "https://www.larousse.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Raconte une charade très courte et fais-la deviner à la table en moins de 30 secondes.",
+            "R": "Au moins un joueur trouve la réponse.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Fais deviner le mot « énigme » sans dire « devinette », « question » ou « réponse ».",
+            "R": "Faire trouver le mot.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Trouve 3 mots qui contiennent la suite de lettres « OU » en moins de 10 secondes.",
+            "R": "Donner 3 mots valides.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Pose une question piège évidente à ton voisin de droite.",
+            "R": "S'il tombe dans le panneau, tu marques le point.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 4 célèbres détectives de romans, films ou dessins animés en moins de 15 secondes.",
+            "R": "Ex : Sherlock Holmes, Hercule Poirot, Inspecteur Gadget, Columbo...",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Mime un détective qui cherche un indice à la loupe autour de la table pendant 10 secondes.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Trouve le mot caché : « On le casse pour le manger » (en 5 secondes).",
+            "R": "Un œuf (ou une noix).",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Dis 3 phrases qui sont fausses sur toi et 1 qui est vraie : les autres doivent deviner la vraie.",
+            "R": "Piéger au moins un joueur.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 5 objets qu'on peut « casser » sans les abîmer (ex : une croûte, un œuf, la routine...) en moins de 15 secondes.",
+            "R": "Donner 5 expressions ou objets valides.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Invente sur-le-champ une petite devinette sur un objet présent sur la table.",
+            "R": "La table doit trouver de quel objet il s'agit.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

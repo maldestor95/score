@@ -1,0 +1,128 @@
+{
+    "theme": "Gastronomie et spécialités françaises",
+    "categorie": "plaisir",
+    "questions": [
+        {
+            "Q": "De quelle ville française la bouillabaisse est-elle la spécialité emblématique ?",
+            "R": "Marseille.",
+            "source": "https://www.france.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quel ingrédient principal remplace les pommes de terre dans la tartiflette ? (Ou plutôt, quel fromage utilise-t-on ?)",
+            "R": "Le reblochon.",
+            "source": "https://www.france.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quelle région est célèbre pour ses galettes de sarrasin et son cidre ?",
+            "R": "La Bretagne.",
+            "source": "https://www.france.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel dessert français traditionnel se compose d'une crème vanille recouverte d'une fine couche de sucre caramélisé ?",
+            "R": "La crème brûlée.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quel fromage à pâte persillée, fabriqué à partir de lait de brebis, est affiné dans des caves de l'Aveyron ?",
+            "R": "Le roquefort.",
+            "source": "https://www.roquefort.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quelle sauce émulsionnée chaude à base de beurre clarifié et de jaunes d'œufs accompagne souvent les asperges ou le poisson ?",
+            "R": "La sauce hollandaise (ou béarnaise avec de l'estragon).",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel plat traditionnel du Sud-Ouest est composé de haricots blancs, de confit de canard et de saucisses de Toulouse ?",
+            "R": "Le cassoulet.",
+            "source": "https://www.france.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Dans quelle ville peut-on déguster les célèbres quenelles de brochet sauce Nantua ?",
+            "R": "Lyon.",
+            "source": "https://www.france.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quelle petite pâtisserie bordelaise, parfumée au rhum et à la vanille, a une croûte caramélisée et un cœur moelleux ?",
+            "R": "Le cannelé.",
+            "source": "https://www.bordeaux-tourisme.com/",
+            "position": 9
+        },
+        {
+            "Q": "Comment appelle-t-on la méthode de cuisson qui consiste à faire dorer un aliment à la poêle puis à le cuire longuement à couvert avec un liquide ?",
+            "R": "Braiser (une cuisson braisée).",
+            "source": "https://www.larousse.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite un chef cuisinier étoilé qui goûte un plat et qui est ému aux larmes.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 fromages français différents en moins de 10 secondes.",
+            "R": "Donner 5 fromages valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Fais deviner un plat typique français uniquement en mimant sa préparation.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 4 desserts français classiques en moins de 15 secondes.",
+            "R": "Donner 4 desserts valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Décris ton plat préféré comme si tu étais un présentateur de Top Chef ultra dramatique.",
+            "R": "Tenir 15 secondes sans rire.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 5 herbes aromatiques ou épices utilisées en cuisine en moins de 15 secondes.",
+            "R": "Donner 5 ingrédients valides.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Imite quelqu'un qui mange un aliment beaucoup trop épicé sans prononcer un mot.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 4 spécialités culinaires de régions françaises différentes (avec la région) en moins de 20 secondes.",
+            "R": "Donner 4 paires correctes.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Explique comment faire une vraie vinaigrette parfaite en 15 secondes.",
+            "R": "La table valide ta recette.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Invente le nom d'un plat gastronomique totalement absurde mais qui sonne très chic (ex : « Émulsion de jambon-coquillettes »).",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

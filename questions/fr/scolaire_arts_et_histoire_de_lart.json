@@ -1,0 +1,128 @@
+{
+    "theme": "Arts et histoire de l'art",
+    "categorie": "scolaire",
+    "questions": [
+        {
+            "Q": "Qui a peint le célèbre tableau « La Joconde » ?",
+            "R": "Léonard de Vinci.",
+            "source": "https://www.louvre.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quel peintre néerlandais s'est coupé une partie de l'oreille et a peint « La Nuit étoilée » ?",
+            "R": "Vincent van Gogh.",
+            "source": "https://www.vangoghmuseum.nl/",
+            "position": 2
+        },
+        {
+            "Q": "Quel artiste espagnol a peint « Guernica » et est l'un des fondateurs du cubisme ?",
+            "R": "Pablo Picasso.",
+            "source": "https://www.museepicassoparis.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel sculpteur français est célèbre pour « Le Penseur » ?",
+            "R": "Auguste Rodin.",
+            "source": "https://www.musee-rodin.fr/",
+            "position": 4
+        },
+        {
+            "Q": "De quel mouvement artistique Claude Monet est-il l'un des principaux fondateurs ?",
+            "R": "L'impressionnisme.",
+            "source": "https://www.musee-orsay.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quelle célèbre chapelle du Vatican a eu son plafond peint par Michel-Ange ?",
+            "R": "La chapelle Sixtine.",
+            "source": "https://www.museivaticani.va/",
+            "position": 6
+        },
+        {
+            "Q": "Quel compositeur allemand est célèbre pour sa 9e symphonie alors qu'il était devenu presque sourd ?",
+            "R": "Ludwig van Beethoven.",
+            "source": "https://www.philharmoniedeparis.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quel peintre surréaliste espagnol était célèbre pour ses montres molles et sa longue moustache ?",
+            "R": "Salvador Dalí.",
+            "source": "https://www.salvador-dali.org/",
+            "position": 8
+        },
+        {
+            "Q": "Quel monument parisien a été conçu par l'architecte Ieoh Ming Pei dans la cour Napoléon du Louvre ?",
+            "R": "La pyramide du Louvre.",
+            "source": "https://www.louvre.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel tableau d'Eugène Delacroix représente une allégorie de la France brandissant le drapeau tricolore sur les barricades de 1830 ?",
+            "R": "La Liberté guidant le peuple.",
+            "source": "https://www.louvre.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Prends la pose de « Le Penseur » de Rodin et garde-la sans bouger pendant 15 secondes.",
+            "R": "Ne pas rire ni bouger.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 peintres célèbres en moins de 15 secondes.",
+            "R": "Donner 5 noms valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Imite un guide de musée qui commente un tableau imaginaire très étrange.",
+            "R": "Tenir 15 secondes avec sérieux.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Chantonne le début d'une musique classique très connue (Mozart, Beethoven...) pour la faire deviner.",
+            "R": "Au moins un joueur doit reconnaître l'air.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 4 musées célèbres dans le monde (et la ville où ils se trouvent) en moins de 20 secondes.",
+            "R": "Donner 4 paires correctes.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Fais deviner un instrument de musique uniquement en mimant la façon d'en jouer.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 instruments d'un orchestre symphonique en moins de 15 secondes.",
+            "R": "Donner 5 instruments valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Dessine dans l'air un tableau très célèbre (ex : La Joconde, Le Cri) pour le faire deviner.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 3 mouvements artistiques (impressionnisme, cubisme, surréalisme...) en moins de 10 secondes.",
+            "R": "Donner 3 mouvements valides.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Imite un chef d'orchestre passionné qui dirige un final explosif pendant 10 secondes.",
+            "R": "Mettre de l'énergie et amuser la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

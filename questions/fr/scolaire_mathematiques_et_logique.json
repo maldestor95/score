@@ -1,0 +1,128 @@
+{
+    "theme": "Mathématiques et logique",
+    "categorie": "scolaire",
+    "questions": [
+        {
+            "Q": "Combien font 7 multiplié par 8 ?",
+            "R": "56.",
+            "source": "https://www.larousse.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Combien y a-t-il de degrés dans un angle droit ?",
+            "R": "90 degrés.",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quelle est la somme des trois angles d'un triangle ?",
+            "R": "180 degrés.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Comment appelle-t-on un polygone qui possède 6 côtés ?",
+            "R": "Un hexagone.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quelle est la valeur approximative du nombre Pi (π) arrondie au centième ?",
+            "R": "3,14.",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Combien font 12 au carré (12 × 12) ?",
+            "R": "144.",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel est le nom du théorème célèbre qui s'applique uniquement aux triangles rectangles (a² + b² = c²) ?",
+            "R": "Le théorème de Pythagore.",
+            "source": "https://www.larousse.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Combien de minutes y a-t-il dans une journée complète de 24 heures ?",
+            "R": "1 440 minutes.",
+            "source": "https://www.larousse.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Comment appelle-t-on un nombre entier supérieur à 1 qui n'est divisible que par 1 et par lui-même ?",
+            "R": "Un nombre premier.",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le résultat de la racine carrée de 81 ?",
+            "R": "9.",
+            "source": "https://www.larousse.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Récite la table de multiplication de 7 jusqu'à 7×10 sans faire d'erreur.",
+            "R": "Donner la suite complète : 7, 14, 21, 28, 35, 42, 49, 56, 63, 70.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Compte à rebours de 30 à 0 de 3 en 3 le plus vite possible.",
+            "R": "Arriver à 0 sans se tromper.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Forme un angle droit, puis un angle aigu, puis un angle obtus uniquement avec tes deux bras.",
+            "R": "La table valide les 3 angles.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 5 formes géométriques planes (carré, rond...) en moins de 10 secondes.",
+            "R": "Donner 5 formes valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Calcule de tête en moins de 10 secondes : combien font (15 + 25) × 3 ?",
+            "R": "120.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite les 5 premiers nombres premiers dans l'ordre croissant.",
+            "R": "2, 3, 5, 7, 11.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Fais deviner la forme d'un losange et d'un trapèze uniquement avec tes doigts.",
+            "R": "Au moins un joueur doit reconnaître les deux.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Résous cette énigme : un père et son fils ont 36 ans à eux deux. Le père a 30 ans de plus que son fils. Quel âge a le fils ?",
+            "R": "3 ans.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Écris en chiffres romains le nombre 2026 (à l'oral ou sur papier).",
+            "R": "MMXXVI.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Explique avec le plus grand sérieux comment couper un gâteau rond en 8 parts égales en seulement 3 coups de couteau.",
+            "R": "Couper en croix (4 parts) puis couper le gâteau horizontalement dans l'épaisseur.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

@@ -1,0 +1,128 @@
+{
+    "theme": "Survie et débrouille",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Selon la règle de survie dite « règle des 3 », combien de jours environ un être humain peut-il survivre sans boire d'eau ?",
+            "R": "Environ 3 jours.",
+            "source": "https://www.croix-rouge.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Dans l'hémisphère Nord, vers quel point cardinal la mousse pousse-t-elle généralement le plus sur le tronc des arbres ?",
+            "R": "Le nord.",
+            "source": "https://www.onf.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel est le numéro d'appel d'urgence unique valable partout dans l'Union européenne ?",
+            "R": "Le 112.",
+            "source": "https://www.service-public.fr/",
+            "position": 3
+        },
+        {
+            "Q": "En mer, quel code en morse de trois points, trois traits, trois points signifie un appel de détresse ?",
+            "R": "SOS.",
+            "source": "https://www.britannica.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quelle étoile, située à l'extrémité du manche de la Petite Ourse, permet de trouver le nord la nuit ?",
+            "R": "L'étoile Polaire.",
+            "source": "https://www.nasa.gov/",
+            "position": 5
+        },
+        {
+            "Q": "Quelle est la température corporelle normale d'un être humain adulte en bonne santé ?",
+            "R": "Environ 37 °C.",
+            "source": "https://www.ameli.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel nœud marin très simple et indispensable permet d'attacher un objet sans qu'il ne se resserre ni ne glisse ?",
+            "R": "Le nœud de chaise.",
+            "source": "https://www.ffvoile.fr/",
+            "position": 7
+        },
+        {
+            "Q": "En cas de piqûre d'ortie, quelle plante courante poussant souvent à proximité peut-on frotter sur la zone pour apaiser la brûlure ?",
+            "R": "Le plantain (ou l'oseille sauvage).",
+            "source": "https://www.onf.fr/",
+            "position": 8
+        },
+        {
+            "Q": "En secourisme, que signifie l'acronyme « PLS » ?",
+            "R": "Position latérale de sécurité.",
+            "source": "https://www.croix-rouge.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quelle est la durée recommandée pour faire bouillir de l'eau suspecte afin d'éliminer la majorité des bactéries et virus ?",
+            "R": "Au moins 1 minute à gros bouillons (jusqu'à 3-5 minutes en altitude).",
+            "source": "https://www.who.int/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Cite 5 objets indispensables que tu emporterais sur une île déserte en moins de 15 secondes.",
+            "R": "Donner 5 objets valides.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Explique comment tu allumerais un feu sans briquet ni allumettes en 20 secondes.",
+            "R": "Donner au moins une technique crédible (friction, loupe, pierre à feu...).",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Mime quelqu'un qui essaie de monter une tente par grand vent sans prononcer un mot.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 4 numéros d'urgence français (15, 17, 18, 112...) et à quoi ils correspondent.",
+            "R": "Donner 4 paires correctes.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais un nœud avec tes lacets (ou une serviette) les yeux fermés le plus vite possible.",
+            "R": "Réussir un vrai nœud.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Explique en 15 secondes comment réagir si on tombe nez à nez avec un ours (ou un sanglier).",
+            "R": "La table juge la crédibilité et l'humour.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 aliments non périssables à avoir dans un sac d'urgence en moins de 15 secondes.",
+            "R": "Donner 5 aliments valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Imite un aventurier type Koh-Lanta qui réussit enfin à faire du feu après 4 jours.",
+            "R": "Mettre beaucoup d'émotion.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Choisis 2 personnes autour de la table pour survivre avec toi en forêt et explique pourquoi en une phrase.",
+            "R": "Justifier avec humour.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Dessine dans l'air un abri de fortune et explique sa construction en 15 secondes.",
+            "R": "Convaincre la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

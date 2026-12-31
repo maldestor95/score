@@ -1,0 +1,128 @@
+{
+    "theme": "Le cinéma français culte",
+    "categorie": "plaisir",
+    "questions": [
+        {
+            "Q": "Quel acteur incarne le personnage de François Pignon dans « Le Dîner de cons » (1998) ?",
+            "R": "Jacques Villeret.",
+            "source": "https://www.allocine.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Dans quel film de Jean-Marie Poiré (1993) Jean Reno et Christian Clavier voyagent-ils dans le temps ?",
+            "R": "Les Visiteurs.",
+            "source": "https://www.allocine.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » (2001) ?",
+            "R": "Jean-Pierre Jeunet.",
+            "source": "https://www.allocine.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Dans quel film Louis de Funès joue-t-il un chef d'orchestre poursuivi par Bourvil à travers la France ?",
+            "R": "La Grande Vadrouille (1966).",
+            "source": "https://www.allocine.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quel film de 2011 avec Omar Sy et François Cluzet est l'un des plus grands succès du cinéma français ?",
+            "R": "Intouchables.",
+            "source": "https://www.allocine.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quel humoriste français a réalisé et joué dans « Astérix et Obélix : Mission Cléopâtre » (2002) ?",
+            "R": "Alain Chabat.",
+            "source": "https://www.allocine.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Comment s'appelle la bande d'amis skieurs dans la saga culte « Les Bronzés » ?",
+            "R": "La troupe du Splendid.",
+            "source": "https://www.ina.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Dans « La Cité de la peur » (1994), quel est le métier d'Odile Deray ?",
+            "R": "Attachée de presse.",
+            "source": "https://www.allocine.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quel réalisateur a signé « Bienvenue chez les Ch'tis » (2008) ?",
+            "R": "Dany Boon.",
+            "source": "https://www.allocine.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Dans « Les Tontons flingueurs » (1963), quel est le prénom du personnage principal joué par Lino Ventura ?",
+            "R": "Fernand (Fernand Naudin).",
+            "source": "https://www.allocine.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite Louis de Funès qui s'énerve pendant 5 secondes.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Récite une réplique culte du cinéma français (ex : « C'est pas faux », « Okay ! ») et fais deviner le film.",
+            "R": "Au moins un joueur trouve le film.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite 4 films avec Christian Clavier en moins de 15 secondes.",
+            "R": "Donner 4 titres valides.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Imite Jacquouille la Fripouille qui découvre un interrupteur électrique (« Jour ! Nuit ! »).",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 5 acteurs ou actrices français qui ont remporté un César en moins de 20 secondes.",
+            "R": "Donner 5 noms valides.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Fais deviner un film de la troupe du Splendid sans dire aucun mot du titre.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 4 comédies françaises sorties après l'an 2000 en moins de 15 secondes.",
+            "R": "Donner 4 titres corrects.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Imite un critique de cinéma très snob qui explique pourquoi « Les Visiteurs » est un chef-d'œuvre philosophique.",
+            "R": "Tenir 15 secondes sans rire.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 5 films réalisés par Luc Besson en moins de 20 secondes.",
+            "R": "Donner 5 titres valides.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Mime la scène du ski ou du planté de bâton dans « Les Bronzés font du ski ».",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

@@ -1,0 +1,128 @@
+{
+    "theme": "Culture générale et rapidité",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Combien y a-t-il de jours dans une année bissextile ?",
+            "R": "366 jours.",
+            "source": "https://www.larousse.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quelle est la couleur obtenue en mélangeant du bleu et du jaune ?",
+            "R": "Le vert.",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Combien de côtés possède un octogone ?",
+            "R": "8 côtés.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel est le symbole chimique de l'or ?",
+            "R": "Au.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Combien de cordes possède une guitare classique standard ?",
+            "R": "6 cordes.",
+            "source": "https://www.philharmoniedeparis.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quelle est la monnaie officielle du Japon ?",
+            "R": "Le yen.",
+            "source": "https://www.britannica.com/",
+            "position": 6
+        },
+        {
+            "Q": "Quel est le nom du continent le plus peuplé de la planète ?",
+            "R": "L'Asie.",
+            "source": "https://www.britannica.com/",
+            "position": 7
+        },
+        {
+            "Q": "Combien de secondes y a-t-il dans une heure ?",
+            "R": "3 600 secondes.",
+            "source": "https://www.larousse.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quel est le nom du détective belge créé par Agatha Christie ?",
+            "R": "Hercule Poirot.",
+            "source": "https://www.britannica.com/",
+            "position": 9
+        },
+        {
+            "Q": "Quelle est la vitesse approximative de la lumière dans le vide ?",
+            "R": "Environ 300 000 km par seconde.",
+            "source": "https://www.nasa.gov/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Cite 5 objets présents dans la pièce qui commencent par la lettre « C » en moins de 10 secondes.",
+            "R": "Donner 5 objets valides.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 6 animaux de la ferme en moins de 10 secondes.",
+            "R": "Donner 6 animaux valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Récite l'alphabet à l'envers en partant de Z jusqu'à P sans te tromper.",
+            "R": "Z, Y, X, W, V, U, T, S, R, Q, P.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 5 prénoms féminins et 5 prénoms masculins en moins de 15 secondes.",
+            "R": "Donner les 10 prénoms.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Trouve un mot pour chaque lettre du mot « JEU » qui soit un aliment.",
+            "R": "Ex : Jambon, Endive, (U... pas facile : Ume/prunier, ou changez de lettre avec accord de la table).",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 5 pays qui se terminent par la lettre « E » en moins de 15 secondes.",
+            "R": "Ex : France, Espagne, Italie, Allemagne, Suisse...",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 7 marques de voitures en moins de 10 secondes.",
+            "R": "Donner 7 marques valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 5 fruits ou légumes de couleur verte en moins de 10 secondes.",
+            "R": "Donner 5 exemples valides.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Nomme les 7 jours de la semaine à l'envers (en commençant par dimanche) le plus vite possible.",
+            "R": "Dimanche, samedi, vendredi, jeudi, mercredi, mardi, lundi.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 8 mots qui riment avec « pain » en moins de 15 secondes.",
+            "R": "Donner 8 rimes valides.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

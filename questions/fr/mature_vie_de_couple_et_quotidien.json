@@ -1,0 +1,128 @@
+{
+    "theme": "La vie de couple et le quotidien à deux",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Comment appelle-t-on les noces que l'on célèbre au bout de 10 ans de mariage ?",
+            "R": "Les noces d'étain.",
+            "source": "https://www.service-public.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Et celles que l'on célèbre au bout de 25 ans de mariage ?",
+            "R": "Les noces d'argent.",
+            "source": "https://www.service-public.fr/",
+            "position": 2
+        },
+        {
+            "Q": "En France, quelle cérémonie officielle ou quel contrat civil créé en 1999 permet à deux personnes de s'unir sans se marier ?",
+            "R": "Le PACS (Pacte civil de solidarité).",
+            "source": "https://www.service-public.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Comment appelle-t-on l'âge d'or des couples qui fêtent 50 ans de mariage ?",
+            "R": "Les noces d'or.",
+            "source": "https://www.service-public.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Dans le langage courant, quel mot désigne la répartition inégale des tâches organisationnelles invisibles dans un foyer ?",
+            "R": "La charge mentale.",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quel est le nom du voyage traditionnel effectué par les jeunes mariés juste après la cérémonie ?",
+            "R": "La lune de miel.",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quelle est la matière associée aux noces de 20 ans de mariage ?",
+            "R": "La porcelaine.",
+            "source": "https://www.service-public.fr/",
+            "position": 7
+        },
+        {
+            "Q": "En France, quel est le régime matrimonial qui s'applique par défaut si un couple se marie sans signer de contrat de mariage ?",
+            "R": "La communauté réduite aux acquêts.",
+            "source": "https://www.service-public.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quel est le nom de la fête du 14 février traditionnellement dédiée aux amoureux ?",
+            "R": "La Saint-Valentin.",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Combien d'années de mariage représentent les noces de diamant ?",
+            "R": "60 ans.",
+            "source": "https://www.service-public.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite le célèbre « On mange quoi ce soir ? » après 15 ans de vie commune.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 sujets classiques de petites disputes de couple (le dentifrice, la température...) en moins de 15 secondes.",
+            "R": "Donner 5 exemples validés par la table.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Mime quelqu'un qui essaie de ne pas réveiller l'autre en se levant à 6h du matin.",
+            "R": "Faire deviner la scène sans bruit.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 4 tâches ménagères que presque personne n'aime faire en moins de 15 secondes.",
+            "R": "Donner 4 exemples.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais une déclaration d'amour réaliste d'adulte de 45 ans (ex : « Je t'aime tellement que je vais vider le lave-vaisselle »).",
+            "R": "Faire sourire ou rire la table.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Imite un couple qui essaie de monter un meuble en kit un dimanche après-midi.",
+            "R": "Jouer les deux rôles pendant 15 secondes.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 cadeaux de Saint-Valentin jugés « trop clichés » en moins de 15 secondes.",
+            "R": "Donner 5 idées valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Explique en 20 secondes le secret d'une soirée réussie sans enfants (ou sans écrans).",
+            "R": "Convaincre les autres joueurs.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Imite quelqu'un qui prétend écouter attentivement son partenaire alors qu'il regarde la télé.",
+            "R": "Faire deviner la scène.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 3 matières associées aux anniversaires de mariage (étain, argent, or, etc.) en moins de 10 secondes.",
+            "R": "Donner 3 matières correctes.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

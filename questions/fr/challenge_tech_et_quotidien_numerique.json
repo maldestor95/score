@@ -1,0 +1,128 @@
+{
+    "theme": "Technologie et numérique du quotidien",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Que signifie l'acronyme « SMS » que l'on envoie sur nos téléphones ?",
+            "R": "Short Message Service.",
+            "source": "https://www.larousse.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quelle célèbre entreprise à la pomme a lancé le tout premier iPhone en 2007 ?",
+            "R": "Apple.",
+            "source": "https://www.apple.com/",
+            "position": 2
+        },
+        {
+            "Q": "Combien de bits y a-t-il dans un octet ?",
+            "R": "8 bits.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel raccourci clavier sur Windows permet de « copier » un texte sélectionné ?",
+            "R": "Ctrl + C.",
+            "source": "https://support.microsoft.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quel raccourci clavier sur Windows permet de « coller » un texte copié ?",
+            "R": "Ctrl + V.",
+            "source": "https://support.microsoft.com/",
+            "position": 5
+        },
+        {
+            "Q": "Que signifie le sigle « PDF » pour un format de fichier ?",
+            "R": "Portable Document Format.",
+            "source": "https://www.adobe.com/",
+            "position": 6
+        },
+        {
+            "Q": "Quelle technologie sans fil à courte portée permet de connecter des écouteurs à un smartphone ?",
+            "R": "Le Bluetooth.",
+            "source": "https://www.bluetooth.com/",
+            "position": 7
+        },
+        {
+            "Q": "Quel est le nom du moteur de recherche mondialement dominant créé par Larry Page et Sergey Brin ?",
+            "R": "Google.",
+            "source": "https://about.google/",
+            "position": 8
+        },
+        {
+            "Q": "Que signifie l'acronyme « Wi-Fi » (ou à quoi sert-il principalement) ?",
+            "R": "À connecter des appareils à Internet sans fil (Wireless Fidelity).",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le raccourci clavier universel sur PC pour annuler la dernière action effectuée ?",
+            "R": "Ctrl + Z.",
+            "source": "https://support.microsoft.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Cite 5 réseaux sociaux ou applications de messagerie en moins de 10 secondes.",
+            "R": "Donner 5 noms valides.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Écris dans l'air un hashtag et fais semblant de poster une photo très sérieuse.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Mime un robot qui bugge ou qui manque de batterie pendant 10 secondes.",
+            "R": "Convaincre les autres joueurs.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 5 marques de smartphones ou d'ordinateurs en moins de 10 secondes.",
+            "R": "Donner 5 marques valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Explique à ta grand-mère imaginaire ce qu'est « le Cloud » en une seule phrase simple.",
+            "R": "Donner une explication claire et drôle.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 4 formats de fichiers informatiques (PDF, JPG...) en moins de 15 secondes.",
+            "R": "Donner 4 extensions valides.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Imite le bruit d'une notification de téléphone ou d'un appel entrant.",
+            "R": "La table valide le bruitage.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Mime un émoji très connu (pleurer de rire, clin d'œil, caca...) pour le faire deviner.",
+            "R": "Au moins un joueur trouve l'émoji.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 5 mots de passe à ne surtout jamais utiliser en moins de 10 secondes.",
+            "R": "Ex : 123456, azerty, motdepasse, date de naissance...",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Donne la pire excuse technique possible pour ne pas avoir répondu à un message pendant 3 jours.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

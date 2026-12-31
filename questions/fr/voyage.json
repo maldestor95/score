@@ -114,8 +114,8 @@
       "position": 8
     },
     {
-      "Q": "En moins de 45 secondes, organise un voyage de rêve pour deux personnes avec un budget fictif de 5 000 euros. Tu dois choisir un pays, un moyen de transport, un hébergement et trois activités.",
-      "R": "Présenter un séjour cohérent en respectant le budget annoncé.",
+      "Q": " Demandez l'addition au restaurant en baragouinant un mélange incompréhensible d'au moins trois langues étrangères différentes.",
+      "R": "on doit au moins avoir entendu 3 mots dans une langue étrangère",
       "source": "",
       "position": 9
     },

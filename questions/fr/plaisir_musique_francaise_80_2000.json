@@ -1,0 +1,128 @@
+{
+    "theme": "Chanson française (années 80 à 2000)",
+    "categorie": "plaisir",
+    "questions": [
+        {
+            "Q": "Quel chanteur français a interprété « L'Aziza », « Le Chanteur » et « Sauver l'amour » ?",
+            "R": "Daniel Balavoine.",
+            "source": "https://www.ina.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quel artiste est le compositeur et interprète du tube « Je te donne » en duo avec Michael Jones ?",
+            "R": "Jean-Jacques Goldman.",
+            "source": "https://www.ina.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quelle chanteuse française a marqué les années 80 avec « Désenchantée » et « Libertine » ?",
+            "R": "Mylène Farmer.",
+            "source": "https://www.ina.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel groupe de rock français a chanté « L'Aventurier » en 1982 ?",
+            "R": "Indochine.",
+            "source": "https://www.ina.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quel groupe marseillais a marqué les années 90 avec « Je danse le Mia » ?",
+            "R": "IAM.",
+            "source": "https://www.ina.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quel chanteur français est célèbre pour ses titres engagés comme « Mistral gagnant » et « Morgane de toi » ?",
+            "R": "Renaud.",
+            "source": "https://www.ina.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quelle chanson de Patrick Bruel sortie en 1989 évoque un rendez-vous dans dix ans ?",
+            "R": "Place des grands hommes.",
+            "source": "https://www.ina.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quel groupe de rock français était mené par le chanteur Jean-Louis Aubert ?",
+            "R": "Téléphone.",
+            "source": "https://www.ina.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quelle chanteuse a remporté un immense succès en 2001 avec « J'en ai marre » et « Moi... Lolita » ?",
+            "R": "Alizée.",
+            "source": "https://www.ina.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel artiste français a sorti l'album culte « Je dis aime » en 1999 sous un pseudonyme d'une seule lettre ?",
+            "R": "M (Matthieu Chedid).",
+            "source": "https://www.ina.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Chante 3 vers d'une chanson de Jean-Jacques Goldman sans regarder les paroles.",
+            "R": "La table valide que les paroles sont justes.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 tubes français des années 80 parfaits pour une fin de mariage en moins de 15 secondes.",
+            "R": "Donner 5 titres valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Fais un air-guitar endiablé sur un solo imaginaire de Téléphone ou Indochine pendant 10 secondes.",
+            "R": "Mettre de l'énergie et faire rire la table.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Chantonne « la la la » sur l'air d'un tube des années 90 pour le faire deviner.",
+            "R": "Au moins un joueur doit trouver.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 4 chanteuses françaises emblématiques des années 80 ou 90 en moins de 15 secondes.",
+            "R": "Donner 4 noms valides.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Imite le timbre de voix rocailleux de Renaud ou de Johnny Hallyday le temps d'une phrase.",
+            "R": "Faire sourire ou rire la table.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 groupes de musique français (rock, rap ou pop) en moins de 15 secondes.",
+            "R": "Donner 5 noms valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Fais un playback exagéré et passionné d'un chanteur français de ton choix pendant 10 secondes.",
+            "R": "Convaincre le groupe.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Donne la suite des paroles de « Elle a les yeux revolver... ».",
+            "R": "Dire la phrase exacte suivante.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 4 chansons françaises contenant un prénom dans le titre en moins de 15 secondes.",
+            "R": "Donner 4 titres corrects.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

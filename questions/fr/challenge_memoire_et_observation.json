@@ -1,0 +1,128 @@
+{
+    "theme": "Mémoire et observation",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Combien de cases blanches et noires y a-t-il au total sur un jeu de dames classique (10x10) ?",
+            "R": "100 cases.",
+            "source": "https://www.ffjd.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Sur un feu tricolore standard en France, quelle couleur est située tout en haut ?",
+            "R": "Le rouge.",
+            "source": "https://www.securite-routiere.gouv.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Sur un clavier d'ordinateur français (AZERTY), quelle lettre se trouve immédiatement à droite du « A » ?",
+            "R": "Le « Z ».",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Sur une montre analogique classique, quel chiffre est diamétralement opposé au chiffre 9 ?",
+            "R": "Le chiffre 3.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quel est le nombre de points sur la face opposée au « 6 » sur un dé à jouer classique ?",
+            "R": "Le 1 (la somme des faces opposées vaut toujours 7).",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Dans le logo de Google, de quelle couleur est la première lettre « G » ?",
+            "R": "Bleue.",
+            "source": "https://www.google.com/",
+            "position": 6
+        },
+        {
+            "Q": "Sur un drapeau français, quelle couleur est placée du côté de la hampe (le mât) ?",
+            "R": "Le bleu.",
+            "source": "https://www.elysee.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Combien de dents possède normalement un être humain adulte (dents de sagesse incluses) ?",
+            "R": "32 dents.",
+            "source": "https://www.ameli.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Combien de joueurs d'une même équipe sont présents sur un terrain de football au coup d'envoi ?",
+            "R": "11 joueurs.",
+            "source": "https://www.fff.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Sur un clavier AZERTY, quelle lettre est située exactement entre le « D » et le « G » ?",
+            "R": "Le « F ».",
+            "source": "https://www.larousse.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Ferme les yeux et décris la couleur du haut (pull/t-shirt) de la personne assise en face de toi.",
+            "R": "La réponse est exacte.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Regarde 5 objets sur la table pendant 5 secondes, ferme les yeux et cite-les dans l'ordre.",
+            "R": "Citer les 5 objets.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Ferme les yeux et dis combien de personnes dans la pièce portent des lunettes.",
+            "R": "Donner le bon nombre.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Retiens une suite de 6 chiffres dictée par ton voisin et répète-la à l'envers.",
+            "R": "Réussir sans erreur.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Ferme les yeux et pointe du doigt la porte de sortie de la pièce.",
+            "R": "Pointer dans la bonne direction.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite le prénom de tous les joueurs autour de la table en commençant par ta gauche et en tapant dans tes mains entre chacun.",
+            "R": "Ne faire aucune erreur.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Regarde le joueur à ta droite pendant 5 secondes, détourne le regard et décris un détail précis de sa tenue ou de son visage.",
+            "R": "Le détail est validé par la table.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Trouve et montre 3 objets exactement de la même couleur dans la pièce en moins de 10 secondes.",
+            "R": "Montrer les 3 objets.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Les yeux fermés, touche successivement ton nez, ton oreille gauche et ton genou droit le plus vite possible.",
+            "R": "Enchaîner correctement.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Répète exactement la phrase « Je vais au marché et j'achète... » avec 5 éléments ajoutés par les autres joueurs.",
+            "R": "Restituer les 5 éléments dans l'ordre.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

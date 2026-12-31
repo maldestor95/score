@@ -1,0 +1,128 @@
+{
+    "theme": "Voyages et merveilles du monde",
+    "categorie": "plaisir",
+    "questions": [
+        {
+            "Q": "Dans quel pays se trouve le célèbre monument du Taj Mahal ?",
+            "R": "En Inde.",
+            "source": "https://whc.unesco.org/",
+            "position": 1
+        },
+        {
+            "Q": "Quelle ville italienne est célèbre pour ses canaux, ses gondoles et la place Saint-Marc ?",
+            "R": "Venise.",
+            "source": "https://www.italia.it/",
+            "position": 2
+        },
+        {
+            "Q": "Sur quel continent se situe le désert du Sahara ?",
+            "R": "En Afrique.",
+            "source": "https://www.britannica.com/",
+            "position": 3
+        },
+        {
+            "Q": "Quel monument antique de Rome était utilisé pour les combats de gladiateurs ?",
+            "R": "Le Colisée.",
+            "source": "https://www.italia.it/",
+            "position": 4
+        },
+        {
+            "Q": "Dans quel pays peut-on visiter la cité inca du Machu Picchu ?",
+            "R": "Au Pérou.",
+            "source": "https://whc.unesco.org/",
+            "position": 5
+        },
+        {
+            "Q": "Quelle est la capitale du Japon ?",
+            "R": "Tokyo.",
+            "source": "https://www.britannica.com/",
+            "position": 6
+        },
+        {
+            "Q": "Quel célèbre parc national américain abrite des geysers comme Old Faithful ?",
+            "R": "Yellowstone.",
+            "source": "https://www.nps.gov/yell/",
+            "position": 7
+        },
+        {
+            "Q": "Quelle cité antique taillée dans la roche rose se trouve en Jordanie ?",
+            "R": "Pétra.",
+            "source": "https://whc.unesco.org/",
+            "position": 8
+        },
+        {
+            "Q": "Quelle île grecque des Cyclades est célèbre pour ses maisons blanches aux dômes bleus et ses couchers de soleil à Oia ?",
+            "R": "Santorin.",
+            "source": "https://www.visitgreece.gr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le nom du détroit qui sépare l'Europe (Espagne) de l'Afrique (Maroc) ?",
+            "R": "Le détroit de Gibraltar.",
+            "source": "https://www.britannica.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite un touriste perdu avec une énorme carte routière en papier.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 capitales européennes en moins de 10 secondes.",
+            "R": "Donner 5 capitales valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Dis « bonjour » ou « merci » dans 4 langues étrangères différentes.",
+            "R": "La table valide les 4 mots.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 5 objets indispensables à mettre dans une valise pour la plage en moins de 15 secondes.",
+            "R": "Donner 5 objets valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Imite l'accent ou l'attitude typique d'un steward ou d'une hôtesse de l'air qui présente les consignes de sécurité.",
+            "R": "Tenir 15 secondes sans rire.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 4 pays d'Amérique du Sud en moins de 15 secondes.",
+            "R": "Donner 4 pays valides.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Fais deviner un pays célèbre uniquement en mimant une de ses traditions ou un monument.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 5 grandes villes américaines en moins de 15 secondes.",
+            "R": "Donner 5 villes valides.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Raconte en 20 secondes la pire ou la plus drôle anecdote de vacances qui te soit arrivée.",
+            "R": "Amuser la table.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 pays qui commencent par la lettre « A » ou « B » en moins de 20 secondes.",
+            "R": "Donner 5 pays corrects.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}
