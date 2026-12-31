@@ -1,0 +1,128 @@
+{
+    "theme": "Grandes affaires et faits divers",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Quel célèbre navire a fait naufrage en avril 1912 lors de son voyage inaugural vers New York ?",
+            "R": "Le Titanic.",
+            "source": "https://www.britannica.com/",
+            "position": 1
+        },
+        {
+            "Q": "Quel braqueur français, surnommé « l'homme aux mille visages », est resté célèbre pour ses évasions spectaculaires ?",
+            "R": "Jacques Mesrine.",
+            "source": "https://www.ina.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel célèbre tableau de Léonard de Vinci a été volé au musée du Louvre en 1911 avant d'être retrouvé deux ans plus tard ?",
+            "R": "La Joconde.",
+            "source": "https://www.louvre.fr/",
+            "position": 3
+        },
+        {
+            "Q": "En quelle année s'est déroulé le célèbre casse de la Société Générale à Nice organisé par Albert Spaggiari ?",
+            "R": "En 1976.",
+            "source": "https://www.ina.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quelle célèbre phrase Albert Spaggiari a-t-il écrite sur le mur de la chambre forte après son casse ?",
+            "R": "« Sans armes, ni haine, ni violence ».",
+            "source": "https://www.ina.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Dans quel célèbre quartier de Londres le tueur en série surnommé Jack l'Éventreur a-t-il sévi en 1888 ?",
+            "R": "Whitechapel.",
+            "source": "https://www.britannica.com/",
+            "position": 6
+        },
+        {
+            "Q": "Comment s'appelle le célèbre braqueur de banques américain des années 1930 tué à sa sortie de cinéma ?",
+            "R": "John Dillinger.",
+            "source": "https://www.fbi.gov/",
+            "position": 7
+        },
+        {
+            "Q": "Quel escroc américain a été condamné en 2009 pour la plus grande fraude financière (système de Ponzi) de l'histoire ?",
+            "R": "Bernard Madoff.",
+            "source": "https://www.fbi.gov/",
+            "position": 8
+        },
+        {
+            "Q": "Quelle prison insulaire célèbre de la baie de San Francisco a accueilli des criminels comme Al Capone ?",
+            "R": "Alcatraz.",
+            "source": "https://www.nps.gov/alca/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le nom de la célèbre prison parisienne historique démolie en 1900, remplacée par la prison de Fresnes et de la Santé ?",
+            "R": "La prison de la Roquette (ou Mazas).",
+            "source": "https://www.paris.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite un inspecteur de police de vieux film noir qui mène un interrogatoire tendu.",
+            "R": "Poser deux questions avec une voix très grave.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 3 célèbres duos de criminels ou de policiers de fiction en moins de 15 secondes.",
+            "R": "Donner 3 duos valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Invente un alibi totalement bidon mais détaillé pour justifier où tu étais hier soir à minuit.",
+            "R": "Raconter en 20 secondes sans hésiter.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Mime un cambrioleur qui marche sur la pointe des pieds et fait tomber un vase par mégarde.",
+            "R": "Faire rire les autres joueurs sans parler.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 5 objets qu'un détective privé a toujours dans son bureau, en moins de 15 secondes.",
+            "R": "Donner 5 objets plausibles.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Joue un journaliste TV qui annonce un fait divers totalement absurde en gardant son sérieux.",
+            "R": "Tenir 15 secondes sans sourire.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 4 séries policières cultes des années 80, 90 ou 2000 en moins de 15 secondes.",
+            "R": "Donner 4 titres corrects.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Fais deviner un crime de Cluedo (arme, lieu ou personnage) en 3 indices très vagues.",
+            "R": "Les autres joueurs doivent deviner.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Imagine en 20 secondes le plan du casse le plus ridicule de l'histoire (ex : voler la réserve de papier toilette).",
+            "R": "Convaincre la table de l'absurdité du plan.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 façons classiques de se faire prendre par la police dans un film policier, en moins de 20 secondes.",
+            "R": "Donner 5 clichés valides.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

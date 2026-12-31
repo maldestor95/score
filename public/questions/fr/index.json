@@ -5,29 +5,54 @@
         "categorie":"plaisir"
     },
     {
-        "theme": "Le vocabulaire anglais",
-        "file": "le-vocabulaire-anglais.json",
-        "categorie":"scolaire"
-    },
-    {
         "theme": "Le sport français",
         "file": "le-sport-francais.json",
         "categorie":"plaisir"
     },
     {
-        "theme": "L'histoire de France",
-        "file": "l-histoire-de-france.json",
-        "categorie":"scolaire"
-    },
-    {
-        "theme": "Les animaux d'Afrique",
-        "file": "les-animaux-d-afrique.json",
-        "categorie":"scolaire"
-    },
-    {
         "theme": "Voiture",
         "file": "voiture.json",
         "categorie":"plaisir"
+    },
+    {
+        "theme": "Pâtisserie",
+        "file": "patisserie-plaisir.json",
+        "categorie":"plaisir"
+    },
+    {
+        "theme": "Le cinéma français culte",
+        "file": "plaisir_cinema_francais_culte.json",
+        "categorie":"plaisir"
+    },
+    {
+        "theme": "Gastronomie et spécialités françaises",
+        "file": "plaisir_gastronomie_francaise.json",
+        "categorie":"plaisir"
+    },
+    {
+        "theme": "Jeux de société et loisirs",
+        "file": "plaisir_jeux_de_societe_et_loisirs.json",
+        "categorie":"plaisir"
+    },
+    {
+        "theme": "Les années 90",
+        "file": "plaisir_les_annees_90.json",
+        "categorie":"plaisir"
+    },
+    {
+        "theme": "Chanson française (années 80 à 2000)",
+        "file": "plaisir_musique_francaise_80_2000.json",
+        "categorie":"plaisir"
+    },
+    {
+        "theme": "Voyages et merveilles du monde",
+        "file": "plaisir_voyages_et_merveilles.json",
+        "categorie":"plaisir"
+    },
+    {
+        "theme": "Le vocabulaire anglais",
+        "file": "le-vocabulaire-anglais.json",
+        "categorie":"mature"
     },
     {
         "theme": "Voyage",
@@ -40,9 +65,94 @@
         "categorie":"mature"
     },
     {
-        "theme": "Pâtisserie",
-        "file": "patisserie-plaisir.json",
-        "categorie":"plaisir"
+        "theme": "Séduction et relations amoureuses",
+        "file": "seduction-mature.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "Cinéma culte et thrillers",
+        "file": "mature_cinema_culte_thrillers.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "Le corps humain et la santé",
+        "file": "mature_corps_humain_et_sante.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "Grandes affaires et faits divers",
+        "file": "mature_faits_divers_et_affaires.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "Psychologie et relations humaines",
+        "file": "mature_psychologie_et_comportements.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "Scandales et secrets de l'Histoire",
+        "file": "mature_scandales_et_secrets_histoire.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "Séries cultes et culture pop adulte",
+        "file": "mature_series_et_culture_pop.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "La vie de couple et le quotidien à deux",
+        "file": "mature_vie_de_couple_et_quotidien.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "Vins et spiritueux",
+        "file": "mature_vins_et_spiritueux.json",
+        "categorie":"mature"
+    },
+    {
+        "theme": "L'histoire de France",
+        "file": "l-histoire-de-france.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Les animaux d'Afrique",
+        "file": "les-animaux-d-afrique.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Anglais et langues étrangères",
+        "file": "scolaire_anglais_et_langues.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Arts et histoire de l'art",
+        "file": "scolaire_arts_et_histoire_de_lart.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Français et littérature",
+        "file": "scolaire_francais_et_litterature.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Géographie française et mondiale",
+        "file": "scolaire_geographie_francaise_et_mondiale.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Histoire de France",
+        "file": "scolaire_histoire_de_france.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Mathématiques et logique",
+        "file": "scolaire_mathematiques_et_logique.json",
+        "categorie":"scolaire"
+    },
+    {
+        "theme": "Sciences et nature",
+        "file": "scolaire_sciences_et_nature.json",
+        "categorie":"scolaire"
     },
     {
         "theme": "L'amour complètement improbable",
@@ -95,28 +205,83 @@
         "categorie":"improbable"
     },
     {
-        "theme": "nouvel an",
+        "theme": "Soirée du Nouvel An",
         "file": "newyear-challenge.json",
         "categorie":"challenge"
     },
     {
-        "theme": "gastronomie",
+        "theme": "Bricolage et vie pratique",
+        "file": "challenge_bricolage_et_maison.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Duels et esprit d'équipe",
+        "file": "challenge_cohesion_et_duels.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Culture générale et rapidité",
+        "file": "challenge_culture_generale_vitesse.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Enquêtes et énigmes rapides",
+        "file": "challenge_enquetes_et_enigmes.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Expression orale et improvisation",
+        "file": "challenge_expression_et_impro.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Mémoire et observation",
+        "file": "challenge_memoire_et_observation.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Records du monde et exploits humains",
+        "file": "challenge_records_et_exploits.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Sports et Jeux olympiques",
+        "file": "challenge_sports_et_olympisme.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Survie et débrouille",
+        "file": "challenge_survie_et_debrouille.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Technologie et numérique du quotidien",
+        "file": "challenge_tech_et_quotidien_numerique.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Gastronomie",
         "file": "gastronomie.json",
         "categorie":"challenge"
     },
     {
-        "theme": "Histoire du Nord Pas-de-Calais",
+        "theme": "Histoire du Nord-Pas-de-Calais",
         "file": "histoire_nord_pas_de_calais.json",
         "categorie":"challenge"
     },
     {
-        "theme": "Musique Française",
+        "theme": "Musique française",
         "file": "musique_francaise.json",
         "categorie":"challenge"
     },
     {
-        "theme": "Sports de raquettes ",
+        "theme": "Sports de raquette",
         "file": "sports_de_raquette.json",
         "categorie":"challenge"
+    },
+    {
+        "theme": "Toutes les questions",
+        "file": "questions.json",
+        "categorie":"mixte"
     }
 ]

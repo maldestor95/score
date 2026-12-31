@@ -1,0 +1,128 @@
+{
+    "theme": "Psychologie et relations humaines",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Quel célèbre médecin autrichien est considéré comme le père fondateur de la psychanalyse ?",
+            "R": "Sigmund Freud.",
+            "source": "https://www.britannica.com/",
+            "position": 1
+        },
+        {
+            "Q": "Comment appelle-t-on la peur irrationnelle des espaces clos ?",
+            "R": "La claustrophobie.",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel nom donne-t-on au fait d'avoir tendance à remettre systématiquement au lendemain ce que l'on doit faire ?",
+            "R": "La procrastination.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Comment appelle-t-on la capacité à comprendre et à partager les émotions d'une autre personne ?",
+            "R": "L'empathie.",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quel syndrome porte le nom de la capitale suédoise et décrit des otages qui développent de la sympathie pour leurs ravisseurs ?",
+            "R": "Le syndrome de Stockholm.",
+            "source": "https://www.britannica.com/",
+            "position": 5
+        },
+        {
+            "Q": "Selon le psychanalyste Freud, quels sont les trois instances qui composent la personnalité ?",
+            "R": "Le Ça, le Moi et le Surmoi.",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Comment appelle-t-on la sensation d'avoir déjà vécu une situation alors que c'est la première fois ?",
+            "R": "Le déjà-vu.",
+            "source": "https://www.inserm.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quel syndrome psychologique pousse une personne à douter de ses propres accomplissements et à craindre d'être démasquée comme une fraude ?",
+            "R": "Le syndrome de l'imposteur.",
+            "source": "https://www.psychologies.com/",
+            "position": 8
+        },
+        {
+            "Q": "Quel psychologue russe est célèbre pour son expérience de conditionnement avec un chien et une cloche ?",
+            "R": "Ivan Pavlov.",
+            "source": "https://www.britannica.com/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le nom de la pyramide hiérarchisant les besoins humains (physiologiques, sécurité, appartenance, estime, accomplissement) ?",
+            "R": "La pyramide de Maslow.",
+            "source": "https://www.britannica.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite un psychanalyste qui hoche la tête en disant « Hmm, et qu'est-ce que cela vous fait ressentir ? » à n'importe quelle phrase.",
+            "R": "Faire rire la personne en face de toi.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 émotions de base (joie, colère...) en moins de 10 secondes.",
+            "R": "Donner 5 émotions différentes.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Fais un compliment sur la personnalité de chaque personne assise directement à ta gauche et à ta droite.",
+            "R": "Les compliments doivent être sincères.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 3 phobies originales ou connues (et explique ce que c'est) en moins de 20 secondes.",
+            "R": "Donner 3 phobies correctes.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Essaie de rester 20 secondes sans sourire ni cligner des yeux en fixant ton voisin.",
+            "R": "Tenir sans craquer.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Imite quelqu'un qui essaie de cacher qu'il a oublié le prénom de son interlocuteur.",
+            "R": "Faire deviner la situation aux autres.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Donne en 15 secondes la pire excuse possible pour annuler une soirée à la dernière minute.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Analyse la personnalité imaginaire du joueur en face de toi en regardant simplement sa tasse ou son verre.",
+            "R": "Improviser une analyse amusante de 15 secondes.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 5 petits défauts totalement assumés chez les adultes en moins de 20 secondes.",
+            "R": "Donner 5 exemples validés par le groupe.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Raconte une fausse anecdote de ton enfance et une vraie : les autres doivent deviner laquelle est la vraie.",
+            "R": "Tromper au moins une personne.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

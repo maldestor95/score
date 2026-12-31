@@ -1,0 +1,128 @@
+{
+    "theme": "Histoire de France",
+    "categorie": "scolaire",
+    "questions": [
+        {
+            "Q": "En quelle année a eu lieu la prise de la Bastille, marquant le début de la Révolution française ?",
+            "R": "En 1789.",
+            "source": "https://www.chateauversailles.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quel roi de France était surnommé le « Roi-Soleil » ?",
+            "R": "Louis XIV.",
+            "source": "https://www.chateauversailles.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quelle jeune fille a libéré Orléans en 1429 pendant la guerre de Cent Ans ?",
+            "R": "Jeanne d'Arc.",
+            "source": "https://www.larousse.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel général français s'est couronné empereur en 1804 ?",
+            "R": "Napoléon Bonaparte (Napoléon Ier).",
+            "source": "https://www.napoleon.org/",
+            "position": 4
+        },
+        {
+            "Q": "Quel traité signé en 1919 a officiellement mis fin à la Première Guerre mondiale ?",
+            "R": "Le traité de Versailles.",
+            "source": "https://www.chateauversailles.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Quel édit signé par Henri IV en 1598 a accordé la liberté de culte aux protestants en France ?",
+            "R": "L'édit de Nantes.",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel président français a lancé l'appel du 18 juin 1940 depuis Londres ?",
+            "R": "Le général Charles de Gaulle.",
+            "source": "https://www.charles-de-gaulle.org/",
+            "position": 7
+        },
+        {
+            "Q": "Quelle bataille remportée par Charles Martel en 732 a arrêté l'avancée des troupes arabo-musulmanes en France ?",
+            "R": "La bataille de Poitiers.",
+            "source": "https://www.larousse.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quelle reine de France d'origine italienne a été régente pendant les guerres de Religion ?",
+            "R": "Catherine de Médicis.",
+            "source": "https://www.chateauversailles.fr/",
+            "position": 9
+        },
+        {
+            "Q": "En quelle année a été abolie la peine de mort en France ?",
+            "R": "En 1981 (sous la présidence de François Mitterrand, portée par Robert Badinter).",
+            "source": "https://www.vie-publique.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite Napoléon Bonaparte qui réfléchit à une bataille avec la main dans son gilet.",
+            "R": "Faire sourire ou rire la table.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 4 rois de France portant le prénom « Louis » en moins de 10 secondes.",
+            "R": "Donner 4 rois valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Donne la date exacte (jour, mois, année) d'au moins 3 grands événements de l'Histoire de France.",
+            "R": "La table valide les 3 dates.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 5 présidents de la Ve République française en moins de 15 secondes.",
+            "R": "Donner 5 noms corrects.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais deviner un personnage historique français célèbre en mimant sans parler.",
+            "R": "Au moins un joueur doit trouver.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Explique la Révolution française en 20 secondes comme si tu racontais une dispute de voisins.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 4 batailles célèbres de l'Histoire de France en moins de 20 secondes.",
+            "R": "Donner 4 batailles valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Prononce une phrase célèbre (ex : « L'État, c'est moi ») avec une voix très solennelle.",
+            "R": "La table valide ton interprétation.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Cite 3 dynasties de rois de France dans l'ordre chronologique.",
+            "R": "Mérovingiens, Carolingiens, Capétiens.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Raconte en 30 secondes ce que tu aurais emporté avec toi si tu avais dû vivre au château de Versailles.",
+            "R": "Justifier tes choix avec humour.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

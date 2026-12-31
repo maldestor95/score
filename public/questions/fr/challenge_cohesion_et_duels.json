@@ -1,0 +1,128 @@
+{
+    "theme": "Duels et esprit d'équipe",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Combien de joueurs composent une équipe complète sur un terrain de volley-ball ?",
+            "R": "6 joueurs.",
+            "source": "https://www.ffvb.org/",
+            "position": 1
+        },
+        {
+            "Q": "Dans quel jeu de cartes joue-t-on traditionnellement par équipes de 2 contre 2 (en France) ?",
+            "R": "La belote (ou la coinche).",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel est le nom du célèbre jeu télévisé où des équipes s'affrontent sur des épreuves physiques dans un fort en Charente-Maritime ?",
+            "R": "Fort Boyard.",
+            "source": "https://www.france.tv/",
+            "position": 3
+        },
+        {
+            "Q": "Dans la devise des Trois Mousquetaires, quelle phrase symbolise l'esprit d'équipe ?",
+            "R": "« Un pour tous, tous pour un ! »",
+            "source": "https://gallica.bnf.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Au relais 4 × 100 m en athlétisme, comment appelle-t-on l'objet que les coureurs se passent de main en main ?",
+            "R": "Le témoin.",
+            "source": "https://worldathletics.org/",
+            "position": 5
+        },
+        {
+            "Q": "Quel sport collectif sur glace se joue avec des pierres de granit et des balais ?",
+            "R": "Le curling.",
+            "source": "https://olympics.com/",
+            "position": 6
+        },
+        {
+            "Q": "Combien de joueurs d'une même équipe sont sur un terrain de handball au coup d'envoi ?",
+            "R": "7 joueurs (6 joueurs de champ + 1 gardien).",
+            "source": "https://www.ffhandball.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Dans un célèbre jeu d'aventure à la télé présenté par Denis Brogniart, comment s'appelle l'objet qui protège un candidat de l'élimination au conseil ?",
+            "R": "Le totem (d'immunité) ou le collier d'immunité.",
+            "source": "https://www.tf1.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Au rugby à XV, combien de points vaut un essai transformé ?",
+            "R": "7 points (5 pour l'essai + 2 pour la transformation).",
+            "source": "https://www.ffr.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Dans quel sport d'équipe olympique n'a-t-on pas le droit de toucher le ballon avec les mains (ni les pieds pour les joueurs de champ) ? — ou quel sport d'équipe se joue dans une piscine ?",
+            "R": "Le water-polo.",
+            "source": "https://olympics.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Fais un check/poing-check synchronisé et stylé avec la personne à ta droite.",
+            "R": "Réussir du premier coup.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Mets-toi d'accord avec ton voisin pour crier un mot identique en même temps sur le thème « Fruit ».",
+            "R": "Dire exactement le même mot.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Fais un duel de « Pierre-Feuille-Ciseaux » contre le joueur en face de toi en 2 manches gagnantes.",
+            "R": "Remporter le duel.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Mime une équipe qui tire à la corde avec toute ton énergie pendant 10 secondes.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 5 jeux de société coopératifs ou en équipe en moins de 15 secondes (ou 5 sports collectifs).",
+            "R": "Donner 5 exemples valides.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Trouve en moins de 10 secondes un point commun totalement improbable avec la personne à ta gauche.",
+            "R": "Le point commun est validé.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Lance un « Ola » (vague) qui doit faire le tour de toute la table.",
+            "R": "Tous les joueurs participent.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Chante « We Are the Champions » (ou « Allez les Bleus ») en chœur avec la table pendant 5 secondes.",
+            "R": "Mettre de l'ambiance.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Mets-toi d'accord par gestes avec ton voisin pour pointer la même personne sur la table à « 1, 2, 3 ».",
+            "R": "Pointer la même personne.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Prononce une courte devise de motivation d'équipe digne d'un entraîneur avant la finale.",
+            "R": "Convaincre et amuser la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

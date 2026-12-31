@@ -57,9 +57,9 @@
             "position": 9
         },
         {
-            "Q": "Organise un quiz automobile improvisé : pose 5 questions difficiles aux autres joueurs, sans consulter Internet.",
-            "R": "Obtenir au moins 4 bonnes réponses sur les 5 questions posées.",
-            "source": "",
+            "Q": "cite moi les champions du monde de f1 qui ont gagné 7 fois",
+            "R": "16 pilotes ont remporté plusieurs titres de champion du monde de Formule 1 (de 1950 à 2026), emmenés par Michael Schumacher et Lewis Hamilton à égalité avec 7 sacres chacun.",
+            "source": "https://fr.wikipedia.org/wiki/Palmar%C3%A8s_du_championnat_du_monde_de_Formule_1",
             "position": 10
         }
     ]

@@ -1,6 +1,6 @@
 <template>
-  <div>
-    <section v-if="!['reponse', 'resultat'].includes(ttmStore.step)" >
+  <div class="text-xs">
+    <section v-if="!['reponse', 'resultat'].includes(ttmStore.step)">
       <div
         class="flex justify-evenly gap-2"
         :class="{
@@ -77,7 +77,7 @@
           "
           class="choice"
           :class="{
-            SelectedTopic: ttmStore.selectedQuestion.DefiOrQuestion == 'question',
+            SelectedTopic: ttmStore.selectedQuestion.DefiOrQuestion == 'question' && ttmStore.step=='question',
           }"
         >
           question
@@ -118,7 +118,7 @@
         <div>Combien</div>
         <div>{{ ttmStore.selectedQuestion.position }}</div>
       </div>
-      <div class="mt-4 text-2xl bg-yellow-200 rounded-lg p-4">
+      <div class="mt-4 md:text-2xl bg-yellow-200 rounded-lg p-4">
         {{ ttmStore.getQuestion().Q }}
       </div>
       <div class="choice" @click="ttmStore.nextStep">Résultat ?</div>
@@ -127,7 +127,7 @@
         :class="{
           hidden: ttmStore.avancement('resultat'),
         }"
-        class="mt-4 text-2xl bg-green-200 rounded-lg p-4"
+        class="mt-4 md:text-2xl bg-green-200 rounded-lg p-4"
       >
         <div>{{ ttmStore.getQuestion().R }}</div>
 
@@ -189,10 +189,10 @@ const setQuestion = (n: number) => {
   @apply border-2 border-dashed border-blue-500;
 }
 .choice {
-  @apply bg-blue-300 rounded-md m-2 h-8 cursor-pointer text-xl;
+  @apply bg-blue-300 rounded-md m-2 h-8 cursor-pointer md:text-lg;
 }
 
 .SelectedTopic {
-  @apply text-red-700 font-bold text-3xl;
+  @apply text-red-700 font-bold text-xl;
 }
 </style>

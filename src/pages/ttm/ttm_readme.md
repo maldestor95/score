@@ -102,66 +102,6 @@ tu dois creer une structure json sur ce format
             "R": "L'ordonnance de Villers-Cotterêts.",
             "source": "https://www.cite-langue-francaise.fr/",
             "position": 10
-        },
-        {
-            "Q": "Quelle est la capitale régionale des Hauts-de-France ?",
-            "R": "Lille",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region",
-            "position": 1
-        },
-        {
-            "Q": "Combien de départements composent la région des Hauts-de-France ?",
-            "R": "5 départements : le Nord, le Pas-de-Calais, la Somme, l'Oise et l'Aisne.",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/chiffres-cles/chiffres-cles-de-la-region-hauts-de-france",
-            "position": 2
-        },
-        {
-            "Q": "Quelle spécialité fromagère célèbre est fabriquée dans l'Avesnois ?",
-            "R": "Le Maroilles",
-            "source": "https://www.fromages-aop.com/",
-            "position": 3
-        },
-        {
-            "Q": "Dans quelle ville se déroule la célèbre Braderie qui attire des visiteurs venus de toute la France et de l'étranger ?",
-            "R": "À Lille",
-            "source": "https://www.lilletourism.com/",
-            "position": 4
-        },
-        {
-            "Q": "Comment s'appelle la célèbre cathédrale gothique qui possède l'une des plus grandes superficies de cathédrales de France ?",
-            "R": "La cathédrale Notre-Dame d'Amiens",
-            "source": "https://whc.unesco.org/en/list/162/",
-            "position": 5
-        },
-        {
-            "Q": "Quelle ville du Pas-de-Calais accueille le musée du Louvre installé dans une ancienne région minière ?",
-            "R": "Lens",
-            "source": "https://www.louvrelens.fr/",
-            "position": 6
-        },
-        {
-            "Q": "Quel événement festif célèbre la tradition carnavalesque et les marins à Dunkerque ?",
-            "R": "Le carnaval de Dunkerque",
-            "source": "https://www.dunkerque-tourisme.fr/",
-            "position": 7
-        },
-        {
-            "Q": "Dans quelle commune de l'Oise a été signé l'armistice du 11 novembre 1918 ?",
-            "R": "À Rethondes, dans la forêt de Compiègne",
-            "source": "https://www.musee-armistice-14-18.fr/",
-            "position": 8
-        },
-        {
-            "Q": "Quel site industriel et historique des Hauts-de-France est inscrit au patrimoine mondial de l'UNESCO depuis 2012 ?",
-            "R": "Le bassin minier du Nord-Pas-de-Calais",
-            "source": "https://whc.unesco.org/en/list/1360/",
-            "position": 9
-        },
-        {
-            "Q": "Quelle ville des Hauts-de-France est associée à l'ordonnance de 1539 de François Ier qui a imposé l'usage du français dans les actes officiels de justice et d'administration ?",
-            "R": "Villers-Cotterêts, dans l'Aisne",
-            "source": "https://www.cite-langue-francaise.fr/",
-            "position": 10
         }
     ],
     "defis": [
@@ -229,7 +169,8 @@ tu dois creer une structure json sur ce format
 }
 
 Q est la question à poser,  R la réponse, S la source où l'on peut vérifier R que tu proposes,  la position est la difficulté en 1 et 10.
+il y a 10 questions et 10 défis
 
 je te donnerai le thème et tu me proposeras les questions/reponses.
-
 les questions/réponses doivent être abordable pour un public d'adulte de 40-50 ans, de formation et d'origine diverses.
+

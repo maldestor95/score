@@ -1,0 +1,128 @@
+{
+    "theme": "Bricolage et vie pratique",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Quel outil utilise-t-on pour vérifier qu'une étagère est parfaitement horizontale ?",
+            "R": "Un niveau à bulle.",
+            "source": "https://www.leroymerlin.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Quelle couleur de fil électrique correspond généralement à la « terre » dans une installation aux normes ?",
+            "R": "Vert et jaune.",
+            "source": "https://www.promotelec.com/",
+            "position": 2
+        },
+        {
+            "Q": "Quel produit naturel très courant dans la cuisine permet de détartrer efficacement une bouilloire ou une robinetterie ?",
+            "R": "Le vinaigre blanc.",
+            "source": "https://www.ademe.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Comment appelle-t-on la pièce en plastique ou en métal que l'on insère dans un trou de mur avant de visser une vis ?",
+            "R": "Une cheville.",
+            "source": "https://www.leroymerlin.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quelle couleur de fil électrique représente habituellement le « neutre » en France ?",
+            "R": "Le bleu.",
+            "source": "https://www.promotelec.com/",
+            "position": 5
+        },
+        {
+            "Q": "Quel est le nom de la petite pièce en forme de U située sous un lavabo qui empêche les mauvaises odeurs de remonter ?",
+            "R": "Le siphon.",
+            "source": "https://www.leroymerlin.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quelle unité mesure la puissance électrique d'un appareil (ex : un radiateur de 2 000...) ?",
+            "R": "Le watt (W).",
+            "source": "https://www.larousse.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quel est le nom de la clé plate et coudée à section hexagonale souvent fournie avec les meubles en kit ?",
+            "R": "La clé Allen (ou clé BTR / six pans).",
+            "source": "https://www.leroymerlin.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quel ruban blanc très fin enroule-t-on sur le filetage d'un raccord de plomberie pour assurer son étanchéité ?",
+            "R": "Le ruban PTFE (souvent appelé Téflon).",
+            "source": "https://www.leroymerlin.fr/",
+            "position": 9
+        },
+        {
+            "Q": "En France, quelle norme électrique régit la sécurité des installations électriques résidentielles ?",
+            "R": "La norme NF C 15-100.",
+            "source": "https://www.promotelec.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite le bruit d'une perceuse à percussion qui perce un mur en béton.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 outils que l'on trouve dans une boîte à outils de base en moins de 10 secondes.",
+            "R": "Donner 5 outils valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Mime quelqu'un qui se tape sur le pouce avec un marteau et qui essaie de ne pas dire de gros mots.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 4 types de vis ou d'embouts de tournevis (plat, cruciforme...) en moins de 15 secondes.",
+            "R": "Donner 4 réponses valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Explique comment déboucher un évier sans produits chimiques en 15 secondes.",
+            "R": "Donner une méthode (ventouse, eau bouillante + bicarbonate/vinaigre, démonter le siphon).",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 5 pièces d'une maison en moins de 10 secondes.",
+            "R": "Donner 5 pièces valides.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Fais deviner un outil de jardinage uniquement en mimant son utilisation.",
+            "R": "Au moins un joueur doit trouver.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Estime à l'œil nu la largeur de la table (en cm) : on vérifie si tu es proche.",
+            "R": "La table valide l'estimation.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Imite un bricoleur du dimanche qui assure à sa femme que « ça va tenir largement » après avoir mis un bout de scotch.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 enseignes de bricolage ou de jardinage en moins de 15 secondes.",
+            "R": "Donner 5 enseignes valides.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

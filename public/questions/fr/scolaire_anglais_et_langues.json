@@ -1,0 +1,128 @@
+{
+    "theme": "Anglais et langues étrangères",
+    "categorie": "scolaire",
+    "questions": [
+        {
+            "Q": "Comment traduit-on le mot anglais « library » en français (attention au faux ami) ?",
+            "R": "Une bibliothèque.",
+            "source": "https://www.larousse.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Que signifie l'expression anglaise « Once upon a time » ?",
+            "R": "Il était une fois.",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel est le prétérit (passé simple) du verbe irrégulier anglais « to go » ?",
+            "R": "Went.",
+            "source": "https://dictionary.cambridge.org/",
+            "position": 3
+        },
+        {
+            "Q": "En espagnol, que signifie l'expression « ¿Dónde está la playa? » ?",
+            "R": "Où est la plage ?",
+            "source": "https://www.larousse.fr/",
+            "position": 4
+        },
+        {
+            "Q": "En anglais, comment dit-on « parapluie » ?",
+            "R": "Umbrella.",
+            "source": "https://dictionary.cambridge.org/",
+            "position": 5
+        },
+        {
+            "Q": "En allemand, que signifie le mot « Kindergarten » ?",
+            "R": "Jardin d'enfants (école maternelle).",
+            "source": "https://www.larousse.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel est le sens de la locution latine « Carpe diem » ?",
+            "R": "Cueille le jour (profite de l'instant présent).",
+            "source": "https://www.larousse.fr/",
+            "position": 7
+        },
+        {
+            "Q": "En anglais, quelle est la différence entre « actually » et « actuellement » ?",
+            "R": "« Actually » signifie « en fait / en réalité » (c'est un faux ami).",
+            "source": "https://dictionary.cambridge.org/",
+            "position": 8
+        },
+        {
+            "Q": "En italien, comment dit-on « s'il vous plaît » ?",
+            "R": "Per favore.",
+            "source": "https://www.larousse.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel est le sens de la phrase latine « Alea jacta est » attribuée à Jules César ?",
+            "R": "Le sort en est jeté (les dés sont jetés).",
+            "source": "https://www.larousse.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Imite un Français qui parle anglais avec un énorme accent français le temps de deux phrases.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Compte de 1 à 10 en anglais, puis en espagnol (ou dans une autre langue étrangère).",
+            "R": "Réussir sans hésitation.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite 5 mots anglais couramment utilisés en français (ex : week-end, parking...) en moins de 10 secondes.",
+            "R": "Donner 5 anglicismes.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Présente-toi en 15 secondes en anglais avec le plus grand sérieux.",
+            "R": "Dire au moins ton prénom, ton âge et une passion.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 5 couleurs en anglais ou en espagnol en moins de 10 secondes.",
+            "R": "Donner 5 couleurs valides.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Épelle ton prénom avec l'alphabet anglais.",
+            "R": "Réussir sans te tromper.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Imite un accent étranger de ton choix (italien, québécois, belge, allemand...) le temps d'une phrase.",
+            "R": "La table valide l'imitation.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 3 verbes irréguliers anglais avec leurs 3 formes (infinitif, prétérit, participe passé).",
+            "R": "Ex : go/went/gone, do/did/done, eat/ate/eaten.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Traduis en français la phrase : « Where is Brian? Brian is in the kitchen. »",
+            "R": "Où est Brian ? Brian est dans la cuisine.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Invente un mot totalement bidon qui sonne très allemand ou très espagnol et donne sa fausse définition.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

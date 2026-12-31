@@ -1,0 +1,128 @@
+{
+    "theme": "Le corps humain et la santé",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Quel est le plus grand organe du corps humain ?",
+            "R": "La peau.",
+            "source": "https://www.inserm.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Combien d'os compte approximativement un squelette humain adulte ?",
+            "R": "206 os.",
+            "source": "https://www.larousse.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel organe est responsable de la production de l'insuline dans le corps humain ?",
+            "R": "Le pancréas.",
+            "source": "https://www.ameli.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel groupe sanguin est considéré comme « donneur universel » pour les globules rouges ?",
+            "R": "Le groupe O négatif (O-).",
+            "source": "https://dondesang.efs.sante.fr/",
+            "position": 4
+        },
+        {
+            "Q": "Quelle partie du corps humain abrite le plus petit os de notre organisme, appelé l'étrier ?",
+            "R": "L'oreille (l'oreille moyenne).",
+            "source": "https://www.larousse.fr/",
+            "position": 5
+        },
+        {
+            "Q": "Comment appelle-t-on le rythme biologique interne qui régule l'alternance veille-sommeil sur environ 24 heures ?",
+            "R": "Le rythme circadien.",
+            "source": "https://www.inserm.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel neurotransmetteur est souvent associé au circuit de la récompense et à la sensation de plaisir ou de motivation ?",
+            "R": "La dopamine.",
+            "source": "https://www.inserm.fr/",
+            "position": 7
+        },
+        {
+            "Q": "Quelle est la durée moyenne d'un cycle de sommeil complet chez un adulte ?",
+            "R": "Environ 90 minutes.",
+            "source": "https://www.ameli.fr/",
+            "position": 8
+        },
+        {
+            "Q": "Quel est le nom scientifique de la baisse de la vision de près qui apparaît naturellement vers 40-45 ans ?",
+            "R": "La presbytie.",
+            "source": "https://www.ameli.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quelle glande en forme de papillon située à la base du cou régule le métabolisme du corps ?",
+            "R": "La thyroïde.",
+            "source": "https://www.ameli.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Essaie de toucher ton nez avec le bout de ta langue.",
+            "R": "Réussir ou faire rire la table en essayant.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 organes vitaux du corps humain en moins de 15 secondes.",
+            "R": "Donner 5 organes valides.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Tiens en équilibre sur une jambe les yeux fermés pendant 15 secondes.",
+            "R": "Ne pas poser le pied au sol avant la fin.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Imite le réveil difficile d'un adulte de 45 ans qui s'est couché trop tard.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite 4 vitamines différentes et un aliment dans lequel on les trouve, en moins de 20 secondes.",
+            "R": "Donner 4 paires correctes.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Fais deviner un symptôme de maladie courante (mal de dos, migraine...) uniquement en mimant.",
+            "R": "Les autres joueurs doivent trouver.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite 5 muscles du corps humain par leur nom scientifique ou courant en moins de 15 secondes.",
+            "R": "Donner 5 muscles valides.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Explique avec le plus grand sérieux un « remède de grand-mère » absurde pour soigner le hoquet.",
+            "R": "Convaincre ou faire rire la table.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Frotte-toi le ventre en cercle tout en te tapotant le sommet de la tête pendant 10 secondes.",
+            "R": "Réussir à synchroniser les deux gestes.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 os du corps humain (fémur, humérus...) en moins de 15 secondes.",
+            "R": "Donner 5 os corrects.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

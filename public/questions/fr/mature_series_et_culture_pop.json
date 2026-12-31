@@ -1,0 +1,128 @@
+{
+    "theme": "Séries cultes et culture pop adulte",
+    "categorie": "mature",
+    "questions": [
+        {
+            "Q": "Quel est le nom du professeur de chimie qui se met à fabriquer de la drogue dans la série « Breaking Bad » ?",
+            "R": "Walter White (alias Heisenberg).",
+            "source": "https://www.imdb.com/",
+            "position": 1
+        },
+        {
+            "Q": "Dans la série « Game of Thrones », comment s'appelle le trône convoité par toutes les grandes maisons ?",
+            "R": "Le Trône de fer.",
+            "source": "https://www.imdb.com/",
+            "position": 2
+        },
+        {
+            "Q": "Quel est le nom du bar où se retrouvent souvent les personnages de « Friends »... pardon, du café ?",
+            "R": "Le Central Perk.",
+            "source": "https://www.imdb.com/",
+            "position": 3
+        },
+        {
+            "Q": "Dans la série « Sex and the City », quel est le prénom du personnage principal interprété par Sarah Jessica Parker ?",
+            "R": "Carrie Bradshaw.",
+            "source": "https://www.imdb.com/",
+            "position": 4
+        },
+        {
+            "Q": "Quel tueur en série travaillant pour la police de Miami donne son nom à une série culte diffusée entre 2006 et 2013 ?",
+            "R": "Dexter Morgan (Dexter).",
+            "source": "https://www.imdb.com/",
+            "position": 5
+        },
+        {
+            "Q": "Dans la série « Les Soprano », dans quel État américain vit le chef mafieux Tony Soprano ?",
+            "R": "Le New Jersey.",
+            "source": "https://www.imdb.com/",
+            "position": 6
+        },
+        {
+            "Q": "Quel est le nom du célèbre avocat véreux de « Breaking Bad » qui a eu droit à sa propre série spin-off ?",
+            "R": "Saul Goodman.",
+            "source": "https://www.imdb.com/",
+            "position": 7
+        },
+        {
+            "Q": "Dans quelle ville se déroule l'action de la série « Desperate Housewives » ?",
+            "R": "Dans la ville fictive de Fairview (dans la rue de Wisteria Lane).",
+            "source": "https://www.imdb.com/",
+            "position": 8
+        },
+        {
+            "Q": "Quel groupe de rock britannique a sorti l'album culte « The Dark Side of the Moon » en 1973 ?",
+            "R": "Pink Floyd.",
+            "source": "https://www.britannica.com/",
+            "position": 9
+        },
+        {
+            "Q": "Dans la série « Mad Men », quel métier exerce le personnage principal Don Draper ?",
+            "R": "Directeur de création dans une agence de publicité.",
+            "source": "https://www.imdb.com/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Chantonne le générique d'une série culte des années 90 ou 2000 pour la faire deviner.",
+            "R": "Au moins un joueur doit reconnaître la série.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Cite 5 séries américaines cultes que tu as adorées en moins de 15 secondes.",
+            "R": "Donner 5 titres différents.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Imite un personnage célèbre de série télé (une phrase culte ou une attitude).",
+            "R": "Faire deviner ou faire rire la table.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Cite 4 séries françaises ou européennes à succès en moins de 20 secondes.",
+            "R": "Donner 4 titres valides.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Fais le résumé le plus catastrophique possible de « Game of Thrones » en 20 secondes.",
+            "R": "Faire rire les autres joueurs.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Cite 5 objets cultes tirés de séries ou de films célèbres (un sabre laser, un chapeau...) en moins de 15 secondes.",
+            "R": "Donner 5 objets valides.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Imite quelqu'un qui se promet de « regarder juste un épisode » à 23h et qui finit par se coucher à 2h du matin.",
+            "R": "Faire rire la table.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite 4 acteurs ou actrices célèbres de séries des années 90 en moins de 20 secondes.",
+            "R": "Donner 4 noms valides.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Imagine en 15 secondes le concept d'une nouvelle série télé complètement improbable.",
+            "R": "Présenter le titre et l'intrigue.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Cite 5 chansons rock cultes des années 80 ou 90 en moins de 20 secondes.",
+            "R": "Donner 5 titres valides.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}
