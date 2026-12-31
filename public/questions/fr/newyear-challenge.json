@@ -1,0 +1,182 @@
+{
+    "theme": "Soirée du Nouvel An",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "À quelle date célèbre-t-on le réveillon du Nouvel An ?",
+            "R": "Le 31 décembre.",
+            "source": "https://www.service-public.fr/",
+            "position": 1
+        },
+        {
+            "Q": "Comment appelle-t-on également la soirée du 31 décembre ?",
+            "R": "La Saint-Sylvestre.",
+            "source": "https://www.france.fr/fr/",
+            "position": 1
+        },
+        {
+            "Q": "Combien de coups sonnent traditionnellement les cloches à minuit pour annoncer la nouvelle année ?",
+            "R": "12 coups.",
+            "source": "https://www.europe1.fr/societe/assiettes-cassees-valises-vides-et-raisin-a-minuit-ces-traditions-du-nouvel-an-insolites-a-travers-le-monde-1264099",
+            "position": 2
+        },
+        {
+            "Q": "Quel fruit les Espagnols mangent-ils traditionnellement à chaque coup de minuit pour attirer la chance ?",
+            "R": "Un grain de raisin, soit 12 raisins au total.",
+            "source": "https://nos-langues.canada.ca/fr/cles-de-la-redaction/nouvel-an-vocabulaire-lie-aux-traditions",
+            "position": 2
+        },
+        {
+            "Q": "Quel prénom porte le saint célébré le 31 décembre ?",
+            "R": "Sylvestre.",
+            "source": "https://www.service-public.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quelle boisson pétillante est particulièrement associée aux festivités du Nouvel An en France ?",
+            "R": "Le champagne.",
+            "source": "https://www.france.fr/fr/",
+            "position": 3
+        },
+        {
+            "Q": "Comment appelle-t-on les petites sommes d'argent traditionnellement offertes au début de l'année ?",
+            "R": "Les étrennes.",
+            "source": "https://www.maisondesprovinces.fr/spip.php?article450=&lang=fr",
+            "position": 4
+        },
+        {
+            "Q": "Quel dieu romain, représenté avec deux visages regardant dans des directions opposées, est associé au passage d'une année à l'autre ?",
+            "R": "Janus, dieu des commencements et des transitions.",
+            "source": "https://www.maisondesprovinces.fr/spip.php?article450=&lang=fr",
+            "position": 5
+        },
+        {
+            "Q": "Dans quel pays la tradition veut-elle que l'on mange 12 grains de raisin aux 12 coups de minuit ?",
+            "R": "En Espagne.",
+            "source": "https://nos-langues.canada.ca/fr/cles-de-la-redaction/nouvel-an-vocabulaire-lie-aux-traditions",
+            "position": 5
+        },
+        {
+            "Q": "Combien de coups de cloche sont frappés dans les temples bouddhistes japonais lors de la cérémonie traditionnelle du Nouvel An ?",
+            "R": "108 coups.",
+            "source": "https://www.europe1.fr/societe/assiettes-cassees-valises-vides-et-raisin-a-minuit-ces-traditions-du-nouvel-an-insolites-a-travers-le-monde-1264099",
+            "position": 6
+        },
+        {
+            "Q": "Comment s'appelle la grande fête du Nouvel An célébrée en Écosse ?",
+            "R": "Hogmanay.",
+            "source": "https://www.europe1.fr/societe/assiettes-cassees-valises-vides-et-raisin-a-minuit-ces-traditions-du-nouvel-an-insolites-a-travers-le-monde-1264099",
+            "position": 6
+        },
+        {
+            "Q": "Quel roi de France a rendu obligatoire le 1er janvier comme début de l'année civile par l'édit de Roussillon de 1564 ?",
+            "R": "Charles IX.",
+            "source": "https://lettre-info-lte.obspm.fr/medias/2025/01/docs/Notre_calendrier.pdf",
+            "position": 7
+        },
+        {
+            "Q": "Dans quel pays a-t-on traditionnellement pour coutume de casser de vieilles assiettes devant la porte de ses proches pour leur porter bonheur ?",
+            "R": "Au Danemark.",
+            "source": "https://www.europe1.fr/societe/assiettes-cassees-valises-vides-et-raisin-a-minuit-ces-traditions-du-nouvel-an-insolites-a-travers-le-monde-1264099",
+            "position": 7
+        },
+        {
+            "Q": "Dans quelle ville espagnole des milliers de personnes se réunissent-elles sur la place Puerta del Sol pour célébrer les douze coups de minuit ?",
+            "R": "À Madrid.",
+            "source": "https://www.tf1info.fr/societe/reseaux-sociaux-d-ou-vient-cette-tendance-qui-consiste-a-manger-douze-raisins-a-minuit-pour-le-nouvel-an-2415477.html",
+            "position": 8
+        },
+        {
+            "Q": "Comment appelle-t-on la tradition écossaise selon laquelle la première personne à franchir le seuil d'une maison après minuit est censée apporter la chance ?",
+            "R": "Le First-Footing.",
+            "source": "https://www.europe1.fr/societe/assiettes-cassees-valises-vides-et-raisin-a-minuit-ces-traditions-du-nouvel-an-insolites-a-travers-le-monde-1264099",
+            "position": 8
+        },
+        {
+            "Q": "Dans la tradition japonaise, que symbolisent les 108 coups de cloche frappés dans les temples au passage de la nouvelle année ?",
+            "R": "Les 108 désirs, attachements et faiblesses humaines dont on cherche à se libérer.",
+            "source": "https://www.europe1.fr/societe/assiettes-cassees-valises-vides-et-raisin-a-minuit-ces-traditions-du-nouvel-an-insolites-a-travers-le-monde-1264099",
+            "position": 9
+        },
+        {
+            "Q": "Dans la Rome antique, quel mois marquait traditionnellement le début de l'année avant que le 1er janvier ne s'impose ?",
+            "R": "Le mois de mars.",
+            "source": "https://lettre-info-lte.obspm.fr/medias/2025/01/docs/Notre_calendrier.pdf",
+            "position": 9
+        },
+        {
+            "Q": "Quel calendrier, introduit par le pape Grégoire XIII en 1582, est aujourd'hui utilisé comme référence civile dans la majorité des pays du monde ?",
+            "R": "Le calendrier grégorien.",
+            "source": "https://lettre-info-lte.obspm.fr/archives/208",
+            "position": 10
+        },
+        {
+            "Q": "Quel est le nom de la tradition espagnole des douze raisins porte-bonheur consommés au rythme des douze coups de minuit ?",
+            "R": "Las doce uvas de la suerte, les douze raisins de la chance.",
+            "source": "https://www.tf1info.fr/societe/reseaux-sociaux-d-ou-vient-cette-tendance-qui-consiste-a-manger-douze-raisins-a-minuit-pour-le-nouvel-an-2415477.html",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "En moins de 15 secondes, cite 5 bonnes résolutions que les gens prennent souvent au Nouvel An.",
+            "R": "Citer 5 résolutions différentes.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Imite une personne qui réalise qu'il est minuit et qui embrasse tout le monde dans la pièce.",
+            "R": "Faire rire ou convaincre les autres joueurs avec son interprétation.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite 5 chansons incontournables pour faire danser les invités le soir du réveillon.",
+            "R": "Trouver 5 chansons différentes adaptées à une soirée festive.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais deviner le passage à la nouvelle année uniquement avec des gestes, sans prononcer un mot.",
+            "R": "Les autres joueurs doivent deviner la scène du compte à rebours et de minuit.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "En 20 secondes, cite 5 pays et une tradition du Nouvel An associée à chacun.",
+            "R": "Donner 5 pays avec une tradition correcte pour chacun.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Fais un discours de vœux de nouvelle année de 30 secondes comme si tu étais le président de la République.",
+            "R": "Réaliser un discours convaincant, drôle ou solennel sans dépasser 30 secondes.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Chante le refrain d'une chanson qui a marqué une soirée du Nouvel An, en faisant participer les autres joueurs.",
+            "R": "Faire reconnaître la chanson aux autres participants.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Raconte en 45 secondes ton pire scénario de réveillon, en intégrant obligatoirement un sapin, une bouteille et un voisin.",
+            "R": "Inventer une histoire cohérente et amusante intégrant les trois éléments.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Sans réfléchir, cite dans l'ordre les 12 mois de l'année en commençant par décembre et en terminant par janvier.",
+            "R": "Décembre, janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre n'est pas nécessaire : il faut commencer par décembre et terminer par novembre.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Tu as 60 secondes pour inventer une nouvelle tradition du Nouvel An, lui donner un nom, expliquer ses règles et convaincre les autres joueurs de l'adopter.",
+            "R": "Présenter une tradition originale, avec un nom, des règles claires et un argument convaincant.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

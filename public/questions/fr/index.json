@@ -93,5 +93,30 @@
         "theme": "Le travail dans tous ses états",
         "file": "travail-improbable.json",
         "categorie":"improbable"
+    },
+    {
+        "theme": "nouvel an",
+        "file": "newyear-challenge.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "gastronomie",
+        "file": "gastronomie.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Histoire du Nord Pas-de-Calais",
+        "file": "histoire_nord_pas_de_calais.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Musique Française",
+        "file": "musique_francaise.json",
+        "categorie":"challenge"
+    },
+    {
+        "theme": "Sports de raquettes ",
+        "file": "sports_de_raquette.json",
+        "categorie":"challenge"
     }
 ]

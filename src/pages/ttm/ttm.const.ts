@@ -1,5 +1,18 @@
+export const CATEGORIES = [
+    'plaisir',
+    'mature',
+    'improbable',
+    'scolaire',
+    'challenge',
+    '---',
+] as const;
+
+// 2. Générer automatiquement le type à partir du tableau
+export type categorie = (typeof CATEGORIES)[number];
+
+// export type categorie = 'plaisir' | 'mature' | 'improbable' | 'scolaire' | 'plaisir' | 'challenge' | '---';
 export type trackPositionsType = 
-    { categorie: string, left: number, top: number }
+    { categorie: categorie, left: number, top: number }
         
 const trackPositions: trackPositionsType[] = [
     { categorie: "plaisir", left: 22.1, top: 88.9 },
@@ -47,4 +60,4 @@ const startPositions: trackPositionsType[] = [
     { categorie: "plaisir", left: 12.0, top: 87 },
 ] as const;
 
-export default { trackPositions,startPositions };
+export default { trackPositions,startPositions, CATEGORIES };
