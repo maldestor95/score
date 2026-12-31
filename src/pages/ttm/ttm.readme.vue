@@ -30,7 +30,6 @@
         Il suffira juste de se mettre d'accord si on considère la réponse bonne ou si l'on
         prend une nouvelle question.
       </p>
-    <div>{{ ttmStore.getQuestionsStats }}</div>
     </div>
   </div>
 </template>
@@ -39,8 +38,6 @@
 import { ref } from "vue";
 import CloseIcon from "../../components/icons/closeIcon.vue";
 import QuestionIcon from "../../components/icons/questionIcon.vue";
-import { useTtmStore } from "./ttm.store";
-const ttmStore=useTtmStore()
 const showReadme = ref(false);
 </script>
 
