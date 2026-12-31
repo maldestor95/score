@@ -12,114 +12,54 @@
             "Q": "Qui chante la chanson « La Vie en rose » ?",
             "R": "Édith Piaf.",
             "source": "https://www.ina.fr/",
-            "position": 1
+            "position": 2
         },
         {
             "Q": "Quel instrument Georges Brassens accompagnait-il souvent ses chansons ?",
             "R": "La guitare.",
             "source": "https://vox.radiofrance.fr/sites/default/files/media/media/documents/2680/LeVent-Paroles%20.pdf",
-            "position": 2
+            "position": 3
         },
         {
             "Q": "Quel chanteur a interprété « Les Lacs du Connemara » ?",
             "R": "Michel Sardou.",
             "source": "https://catalogue.ina.fr/doc/TV-RADIO/DA_CPA88000154/les-uns-et-les-autres-emission-du-22-janvier-1988",
-            "position": 2
+            "position": 4
         },
         {
             "Q": "Quel duo a popularisé la chanson « Je t'aime… moi non plus » ?",
             "R": "Serge Gainsbourg et Jane Birkin.",
             "source": "https://presse.ina.fr/serge-gainsbourg-a-la-maison-de-la-radio/",
-            "position": 3
+            "position": 5
         },
         {
             "Q": "Quel chanteur est l'interprète de « Tombe la neige » ?",
             "R": "Salvatore Adamo.",
             "source": "https://www.academie-francaise.fr/discours-sur-les-prix-litteraires-2024",
-            "position": 3
+            "position": 6
         },
         {
             "Q": "Quel groupe français a connu un succès mondial avec « Get Lucky » ?",
             "R": "Daft Punk.",
             "source": "https://www.grammy.com/artists/daft-punk/",
-            "position": 4
+            "position": 7
         },
         {
             "Q": "Quel chanteur a écrit et interprété « Quand la musique est bonne » ?",
             "R": "Jean-Jacques Goldman.",
             "source": "https://www.restosducoeur.org/",
-            "position": 4
+            "position": 8
         },
         {
             "Q": "Quelle chanteuse française est connue pour « Joe le taxi » ?",
             "R": "Vanessa Paradis.",
             "source": "https://www.ina.fr/",
-            "position": 5
+            "position": 9
         },
         {
             "Q": "Quel chanteur a interprété « Le Sud » en 1975 ?",
             "R": "Nino Ferrer.",
             "source": "https://www.ina.fr/",
-            "position": 5
-        },
-        {
-            "Q": "Quel chanteur belge francophone est l'auteur de « Ne me quitte pas » ?",
-            "R": "Jacques Brel.",
-            "source": "https://www.ina.fr/",
-            "position": 6
-        },
-        {
-            "Q": "Quel groupe français a sorti l'album « Paradize » en 2002 ?",
-            "R": "Indochine.",
-            "source": "https://www.ina.fr/",
-            "position": 6
-        },
-        {
-            "Q": "Quel artiste a sorti l'album « La Superbe » en 2009 ?",
-            "R": "Benjamin Biolay.",
-            "source": "https://www.franceinter.fr/",
-            "position": 7
-        },
-        {
-            "Q": "Quel chanteur a popularisé « Mistral gagnant » ?",
-            "R": "Renaud.",
-            "source": "https://www.ina.fr/",
-            "position": 7
-        },
-        {
-            "Q": "Quel artiste français a remporté trois récompenses aux Victoires de la musique en 2014, notamment pour le clip de « Formidable » ?",
-            "R": "Stromae.",
-            "source": "https://catalogue.ina.fr/doc/TV-RADIO/RD_5863519.001.007/29emes-victoires-de-la-musique-le-chanteur-belge-stromae-remporte-3-prix-artiste-masculin-de",
-            "position": 8
-        },
-        {
-            "Q": "Quel duo électro français est composé de Thomas Bangalter et Guy-Manuel de Homem-Christo ?",
-            "R": "Daft Punk.",
-            "source": "https://www.grammy.com/artists/daft-punk/",
-            "position": 8
-        },
-        {
-            "Q": "Quel chanteur français a reçu la Grande Médaille de la chanson française de l'Académie française en 2024 ?",
-            "R": "Salvatore Adamo.",
-            "source": "https://www.academie-francaise.fr/discours-sur-les-prix-litteraires-2024",
-            "position": 9
-        },
-        {
-            "Q": "Quel artiste français, figure de la scène musicale rennaise des années 1970, a reçu la Grande Médaille de la chanson française en 2021 ?",
-            "R": "Étienne Daho.",
-            "source": "https://www.academie-francaise.fr/discours-sur-les-prix-litteraires-2021",
-            "position": 9
-        },
-        {
-            "Q": "Quel auteur-compositeur-interprète a écrit « Comme ils disent » et « La Bohème » ?",
-            "R": "Charles Aznavour.",
-            "source": "https://www.ina.fr/",
-            "position": 10
-        },
-        {
-            "Q": "Quel chanteur a composé et interprété « La Javanaise », enregistrée notamment lors de séances à la Maison de la Radio en 1964 et 1966 ?",
-            "R": "Serge Gainsbourg.",
-            "source": "https://presse.ina.fr/serge-gainsbourg-a-la-maison-de-la-radio/",
             "position": 10
         }
     ],

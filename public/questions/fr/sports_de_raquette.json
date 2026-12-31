@@ -3,18 +3,6 @@
     "categorie": "challenge",
     "questions": [
         {
-            "Q": "Quel objet frappe-t-on au badminton : une balle ou un volant ?",
-            "R": "Un volant.",
-            "source": "https://www.ffbad.org/pratiquer-decouvrir-le-badminton",
-            "position": 1
-        },
-        {
-            "Q": "Combien de joueurs se trouvent sur le terrain lors d'un match de tennis en simple ?",
-            "R": "Deux joueurs.",
-            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
-            "position": 1
-        },
-        {
             "Q": "Comment appelle-t-on le sport de raquette pratiqué sur une table avec un petit filet ?",
             "R": "Le tennis de table, ou ping-pong dans le langage courant.",
             "source": "https://www.fftt.com/presentation-de-la-fftt/",
@@ -30,98 +18,51 @@
             "Q": "Quel sport de raquette se joue généralement contre un mur dans une salle fermée ?",
             "R": "Le squash.",
             "source": "https://ffsquash.com/fr/jouer-au-squash/le-squash/historique-federation-francaise-squash.html",
-            "position": 2
+            "position": 3
         },
         {
             "Q": "Au badminton, combien de points faut-il généralement marquer pour gagner un set ?",
             "R": "21 points, avec deux points d'écart si nécessaire.",
             "source": "https://www.olympics.com/cio/federation-mondiale-de-badminton",
-            "position": 3
-        },
-        {
-            "Q": "Quel tournoi de tennis sur terre battue se déroule chaque année à Paris ?",
-            "R": "Roland-Garros.",
-            "source": "https://www.rolandgarros.com/fr-fr/",
-            "position": 3
+            "position": 4
         },
         {
             "Q": "Quel pays est associé à la naissance du badminton moderne au XIXe siècle ?",
             "R": "L'Angleterre, notamment au château de Badminton House.",
             "source": "https://www.ffbad.org/pratiquer-decouvrir-le-badminton",
-            "position": 4
-        },
-        {
-            "Q": "Comment appelle-t-on une rencontre de tennis disputée par deux équipes de deux joueurs ?",
-            "R": "Un double.",
-            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
-            "position": 4
-        },
-        {
-            "Q": "Quel matériau a largement remplacé le bois dans les raquettes de tennis modernes ?",
-            "R": "Le graphite et les matériaux composites.",
-            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
             "position": 5
-        },
-        {
-            "Q": "Quel est le nom du système de départage d'un set de tennis à 6 jeux partout ?",
-            "R": "Le tie-break.",
-            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
-            "position": 5
-        },
-        {
-            "Q": "En quelle année le tennis de table a-t-il vu sa fédération française être créée ?",
-            "R": "En 1927.",
-            "source": "https://www.fftt.com/presentation-de-la-fftt/",
-            "position": 6
-        },
-        {
-            "Q": "En quelle année le badminton est-il devenu un sport olympique officiel ?",
-            "R": "En 1992, aux Jeux de Barcelone.",
-            "source": "https://www.olympics.com/cio/federation-mondiale-de-badminton",
-            "position": 6
-        },
-        {
-            "Q": "Quel sport de raquette est né du jeu de paume, pratiqué en France au Moyen Âge ?",
-            "R": "Le tennis, parmi les disciplines qui en sont issues.",
-            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
-            "position": 7
         },
         {
             "Q": "Quels sont les quatre tournois du Grand Chelem en tennis ?",
             "R": "Open d'Australie, Roland-Garros, Wimbledon et US Open.",
             "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
+            "position": 6
+        },
+        {
+            "Q": "En quelle année le tennis de table a-t-il vu sa fédération française être créée ?",
+            "R": "En 1927.",
+            "source": "https://www.fftt.com/presentation-de-la-fftt/",
             "position": 7
         },
         {
-            "Q": "Quelle est la particularité du volant de badminton par rapport à une balle de tennis ?",
-            "R": "Sa forme conique et sa jupe, traditionnellement composée de plumes, lui donnent une trajectoire et un freinage spécifiques.",
-            "source": "https://www.ffbad.org/pratiquer-decouvrir-le-badminton",
+            "Q": "En quelle année le badminton est-il devenu un sport olympique officiel ?",
+            "R": "En 1992, aux Jeux de Barcelone.",
+            "source": "https://www.olympics.com/cio/federation-mondiale-de-badminton",
             "position": 8
         },
         {
             "Q": "Quel sport combine successivement tennis de table, badminton, squash et tennis ?",
             "R": "Le racketlon.",
             "source": "https://www.racketlon.fr/histoire/",
-            "position": 8
+            "position": 9
         },
         {
             "Q": "En quelle année le tennis est-il revenu officiellement au programme olympique après une longue absence ?",
             "R": "En 1988, aux Jeux de Séoul.",
             "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
-            "position": 9
-        },
-        {
-            "Q": "Quel score faut-il atteindre pour gagner un match de badminton disputé au meilleur des trois manches ?",
-            "R": "Il faut remporter deux manches de 21 points, avec deux points d'écart si nécessaire.",
-            "source": "https://www.olympics.com/cio/federation-mondiale-de-badminton",
-            "position": 9
-        },
-        {
-            "Q": "Quel ancêtre commun est souvent cité dans l'histoire du tennis, du badminton et du squash ?",
-            "R": "Le jeu de paume.",
-            "source": "https://ffsquash.com/fr/jouer-au-squash/le-squash/historique-federation-francaise-squash.html",
             "position": 10
         }
+        
     ],
     "defis": [
         {

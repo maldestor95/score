@@ -12,114 +12,54 @@
             "Q": "De quelle région française le cassoulet est-il une spécialité emblématique ?",
             "R": "Du Sud-Ouest, notamment autour de Castelnaudary, Carcassonne et Toulouse.",
             "source": "https://www.academiedugout.fr/articles/les-4-verites-du-cassoulet_3009",
-            "position": 1
+            "position": 2
         },
         {
             "Q": "Quel dessert français se compose généralement de pâte à choux garnie de crème et recouverte de glaçage ?",
             "R": "L'éclair.",
             "source": "https://www.academiedugout.fr/",
-            "position": 2
+            "position": 3
         },
         {
             "Q": "Quel ingrédient donne sa couleur jaune caractéristique à la moutarde de Dijon ?",
             "R": "Les graines de moutarde, notamment les graines de moutarde brune, mélangées aux autres ingrédients.",
             "source": "https://www.moutarde-de-dijon.com/",
-            "position": 2
+            "position": 4
         },
         {
             "Q": "De quelle ville la bouillabaisse est-elle le plat emblématique ?",
             "R": "Marseille.",
             "source": "https://www.academiedugout.fr/recettes/bouillabaisse_903_2",
-            "position": 3
+            "position": 5
         },
         {
             "Q": "Quel fromage à pâte persillée est fabriqué avec du lait cru de brebis et affiné dans les caves de Roquefort-sur-Soulzon ?",
             "R": "Le roquefort.",
             "source": "https://www.inao.gouv.fr/",
-            "position": 3
+            "position": 6
         },
         {
             "Q": "Quel plat lyonnais traditionnel est préparé avec des abats de bœuf, souvent accompagnés d'oignons ?",
             "R": "Les tripes à la lyonnaise (ou une spécialité de triperie lyonnaise).",
             "source": "https://www.visiterlyon.com/",
-            "position": 4
+            "position": 7
         },
         {
             "Q": "Quel gâteau breton est riche en beurre et en sucre, avec une pâte feuilletée caramélisée ?",
             "R": "Le kouign-amann.",
             "source": "https://www.tourismebretagne.com/",
-            "position": 4
+            "position": 8
         },
         {
             "Q": "Quel est l'ingrédient principal du guacamole, souvent servi à l'apéritif ?",
             "R": "L'avocat.",
             "source": "https://www.mangerbouger.fr/",
-            "position": 5
+            "position": 9
         },
         {
             "Q": "Quel plat provençal est un ragoût de légumes comprenant généralement aubergines, courgettes, poivrons et tomates ?",
             "R": "La ratatouille.",
             "source": "https://www.academiedugout.fr/",
-            "position": 5
-        },
-        {
-            "Q": "Quel fromage savoyard est traditionnellement utilisé dans la fondue savoyarde avec du beaufort et de l'abondance ?",
-            "R": "Le comté peut être utilisé dans certaines variantes, mais la fondue savoyarde traditionnelle associe surtout beaufort, abondance et emmental de Savoie.",
-            "source": "https://www.fromages-aop.com/",
-            "position": 6
-        },
-        {
-            "Q": "Quel dessert est préparé avec des blancs d'œufs montés en neige, du sucre et une cuisson douce ?",
-            "R": "La meringue.",
-            "source": "https://www.academiedugout.fr/",
-            "position": 6
-        },
-        {
-            "Q": "Quel produit de la mer est traditionnellement utilisé dans la recette des huîtres Rockefeller ?",
-            "R": "Des huîtres, garnies d'une préparation aux herbes et autres ingrédients ; la recette est américaine et non une spécialité française.",
-            "source": "https://www.britannica.com/topic/Oysters-Rockefeller",
-            "position": 7
-        },
-        {
-            "Q": "Quel fromage AOP de Normandie est reconnaissable à sa forme ronde et à sa boîte en bois ?",
-            "R": "Le camembert de Normandie.",
-            "source": "https://www.inao.gouv.fr/",
-            "position": 7
-        },
-        {
-            "Q": "Quelle préparation française à base de jaunes d'œufs, de sucre et de crème est souvent caramélisée en surface ?",
-            "R": "La crème brûlée.",
-            "source": "https://www.academiedugout.fr/",
-            "position": 8
-        },
-        {
-            "Q": "Quel est le nom du repas français inscrit au patrimoine culturel immatériel de l'UNESCO en 2010 ?",
-            "R": "Le repas gastronomique des Français.",
-            "source": "https://ich.unesco.org/fr/listes?RL=00437",
-            "position": 8
-        },
-        {
-            "Q": "Quelle pâtisserie du Nord est une brioche garnie de sucre et souvent de vergeoise ?",
-            "R": "La tarte au sucre du Nord.",
-            "source": "https://www.academiedugout.fr/articles/les-patisseries-regionales-en-5-recettes_3416",
-            "position": 9
-        },
-        {
-            "Q": "Quel fromage AOP d'Auvergne est reconnaissable à sa pâte persillée et à son goût puissant, et partage son nom avec un village ?",
-            "R": "Le bleu d'Auvergne.",
-            "source": "https://www.inao.gouv.fr/",
-            "position": 9
-        },
-        {
-            "Q": "Dans le repas gastronomique des Français décrit par l'UNESCO, quels sont les grands moments qui encadrent le repas ?",
-            "R": "Il commence par un apéritif et se termine par un digestif.",
-            "source": "https://ich.unesco.org/fr/listes?RL=00437",
-            "position": 10
-        },
-        {
-            "Q": "Quelle différence distingue principalement une AOP d'une simple indication géographique non protégée ?",
-            "R": "L'AOP garantit un lien reconnu entre le produit et son origine géographique, avec toutes les étapes de production réalisées dans l'aire définie selon un cahier des charges.",
-            "source": "https://www.inao.gouv.fr/Les-signes-officiels-de-la-qualite-et-de-l-origine-SIQO/Appellation-d-origine-protegee-AOP",
             "position": 10
         }
     ],

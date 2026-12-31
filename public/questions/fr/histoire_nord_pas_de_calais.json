@@ -12,114 +12,54 @@
             "Q": "Quel fleuve traverse Lille ?",
             "R": "La Deûle.",
             "source": "https://www.lille.fr/",
-            "position": 1
+            "position": 2
         },
         {
             "Q": "Quel était le principal combustible extrait dans le bassin minier du Nord-Pas-de-Calais ?",
             "R": "La houille, c'est-à-dire le charbon.",
             "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
-            "position": 1
+            "position": 3
         },
         {
             "Q": "Quelle ville portuaire du Pas-de-Calais est connue pour son histoire liée à la dentelle et aux traversées vers l'Angleterre ?",
             "R": "Calais.",
             "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 2
+            "position": 4
         },
         {
             "Q": "Quel roi de France a conquis Lille en 1667 ?",
             "R": "Louis XIV.",
             "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 2
+            "position": 5
         },
         {
             "Q": "Quel traité de 1713-1715 a contribué à fixer la frontière nord de la France ?",
             "R": "Les traités d'Utrecht.",
             "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 3
+            "position": 6
         },
         {
             "Q": "Quelle ville du Nord fut longtemps un grand centre textile, notamment pour le coton et la laine ?",
             "R": "Roubaix.",
             "source": "https://www.roubaix-lapiscine.com/",
-            "position": 3
+            "position": 7
         },
         {
             "Q": "Quel événement tragique a frappé les mines de Courrières en 1906 ?",
             "R": "Une catastrophe minière majeure, l'une des plus meurtrières de l'histoire minière européenne.",
             "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
-            "position": 4
+            "position": 8
         },
         {
             "Q": "En quelle année la dernière gaillette de charbon a-t-elle été remontée à Oignies ?",
             "R": "En 1990, le 21 décembre.",
             "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
-            "position": 5
+            "position": 9
         },
         {
             "Q": "Quel roi anglais remporta la bataille d'Azincourt en 1415, dans l'actuel Pas-de-Calais ?",
             "R": "Henri V d'Angleterre.",
             "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 5
-        },
-        {
-            "Q": "Quel traité de 1659 fit notamment passer l'Artois sous souveraineté française ?",
-            "R": "Le traité des Pyrénées.",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 6
-        },
-        {
-            "Q": "Quelle bataille de 1346, remportée par les Anglais, est associée à la Picardie et à la guerre de Cent Ans ?",
-            "R": "La bataille de Crécy.",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 6
-        },
-        {
-            "Q": "Quelle compagnie minière fondée en 1757 est devenue l'une des plus puissantes de France ?",
-            "R": "La Compagnie des mines d'Anzin.",
-            "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
-            "position": 7
-        },
-        {
-            "Q": "Quel événement de 1909 a rendu célèbre l'aviateur Louis Blériot dans la région ?",
-            "R": "La première traversée de la Manche en avion.",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 7
-        },
-        {
-            "Q": "Quel site du Nord et du Pas-de-Calais a été inscrit au patrimoine mondial de l'UNESCO en 2012 ?",
-            "R": "Le bassin minier du Nord-Pas-de-Calais.",
-            "source": "https://whc.unesco.org/en/list/1360/",
-            "position": 8
-        },
-        {
-            "Q": "Quel épisode de la Première Guerre mondiale est associé à la ville d'Arras en 1917 ?",
-            "R": "La bataille d'Arras, offensive alliée du printemps 1917.",
-            "source": "https://www.cheminsdememoire.gouv.fr/fr/bataille-darras-1917",
-            "position": 8
-        },
-        {
-            "Q": "Quel souverain fut capturé par les Bourguignons lors de l'entrevue de Péronne en 1468 ?",
-            "R": "Louis XI fut retenu par Charles le Téméraire, duc de Bourgogne.",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 9
-        },
-        {
-            "Q": "Quel roi d'Angleterre remporta la bataille de Crécy en 1346 ?",
-            "R": "Édouard III.",
-            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
-            "position": 9
-        },
-        {
-            "Q": "Quel rôle la découverte de charbon à Oignies en 1842 a-t-elle joué dans l'histoire industrielle régionale ?",
-            "R": "Elle a révélé l'extension du gisement houiller vers le Pas-de-Calais et accéléré l'exploitation minière du bassin.",
-            "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
-            "position": 10
-        },
-        {
-            "Q": "Pourquoi le bassin minier du Nord-Pas-de-Calais est-il inscrit à l'UNESCO ?",
-            "R": "Pour son paysage culturel évolutif vivant, témoin de trois siècles d'exploitation charbonnière et de ses transformations sociales et industrielles.",
-            "source": "https://whc.unesco.org/en/list/1360/",
             "position": 10
         }
     ],
