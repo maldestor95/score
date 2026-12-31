@@ -1,13 +1,11 @@
 <template>
-  <div class="">
+  <div class="relative">
     <ttmMap >
       <TtmQuestion ></TtmQuestion>
     </ttmMap>
+    <Countdown class="absolute top-0 right-0"      ></Countdown>
 
   </div>
-    <Countdown
-        class="border-2 border-dashed border-black rounded-lg p-2 "
-      ></Countdown>
       <!-- <div>{{ ttmStore.getActiveThemeQuestions }}</div> -->
 </template>
 
