@@ -1,0 +1,128 @@
+{
+    "theme": "Gastronomie",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Quel fromage est l'ingrédient principal d'une tartiflette traditionnelle ?",
+            "R": "Le reblochon.",
+            "source": "https://www.reblochon.fr/",
+            "position": 1
+        },
+        {
+            "Q": "De quelle région française le cassoulet est-il une spécialité emblématique ?",
+            "R": "Du Sud-Ouest, notamment autour de Castelnaudary, Carcassonne et Toulouse.",
+            "source": "https://www.academiedugout.fr/articles/les-4-verites-du-cassoulet_3009",
+            "position": 2
+        },
+        {
+            "Q": "Quel dessert français se compose généralement de pâte à choux garnie de crème et recouverte de glaçage ?",
+            "R": "L'éclair.",
+            "source": "https://www.academiedugout.fr/",
+            "position": 3
+        },
+        {
+            "Q": "Quel ingrédient donne sa couleur jaune caractéristique à la moutarde de Dijon ?",
+            "R": "Les graines de moutarde, notamment les graines de moutarde brune, mélangées aux autres ingrédients.",
+            "source": "https://www.moutarde-de-dijon.com/",
+            "position": 4
+        },
+        {
+            "Q": "De quelle ville la bouillabaisse est-elle le plat emblématique ?",
+            "R": "Marseille.",
+            "source": "https://www.academiedugout.fr/recettes/bouillabaisse_903_2",
+            "position": 5
+        },
+        {
+            "Q": "Quel fromage à pâte persillée est fabriqué avec du lait cru de brebis et affiné dans les caves de Roquefort-sur-Soulzon ?",
+            "R": "Le roquefort.",
+            "source": "https://www.inao.gouv.fr/",
+            "position": 6
+        },
+        {
+            "Q": "Quel plat lyonnais traditionnel est préparé avec des abats de bœuf, souvent accompagnés d'oignons ?",
+            "R": "Les tripes à la lyonnaise (ou une spécialité de triperie lyonnaise).",
+            "source": "https://www.visiterlyon.com/",
+            "position": 7
+        },
+        {
+            "Q": "Quel gâteau breton est riche en beurre et en sucre, avec une pâte feuilletée caramélisée ?",
+            "R": "Le kouign-amann.",
+            "source": "https://www.tourismebretagne.com/",
+            "position": 8
+        },
+        {
+            "Q": "Quel est l'ingrédient principal du guacamole, souvent servi à l'apéritif ?",
+            "R": "L'avocat.",
+            "source": "https://www.mangerbouger.fr/",
+            "position": 9
+        },
+        {
+            "Q": "Quel plat provençal est un ragoût de légumes comprenant généralement aubergines, courgettes, poivrons et tomates ?",
+            "R": "La ratatouille.",
+            "source": "https://www.academiedugout.fr/",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Cite cinq fromages français en moins de 15 secondes.",
+            "R": "Donner cinq fromages différents.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Mime quelqu'un qui goûte un plat beaucoup trop épicé.",
+            "R": "Faire deviner la situation aux autres joueurs sans parler.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite trois plats français à base de pommes de terre.",
+            "R": "Exemples : gratin dauphinois, tartiflette, pommes de terre sarladaises.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais deviner une spécialité culinaire française uniquement par des gestes.",
+            "R": "Les autres joueurs doivent trouver le plat ou le produit.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Associe cinq spécialités régionales à leur région d'origine en moins de 30 secondes.",
+            "R": "Exemples : bouillabaisse-Provence ; cassoulet-Sud-Ouest ; kouign-amann-Bretagne ; carbonade-Nord ; quiche lorraine-Lorraine.",
+            "source": "",
+            "position": 5
+        },
+        {
+            "Q": "Décris un plat sans citer ses trois ingrédients principaux et fais-le deviner.",
+            "R": "Faire trouver le plat par les autres joueurs.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Cite quatre sauces françaises ou classiques de la cuisine française et donne un plat avec lequel les servir.",
+            "R": "Donner quatre associations cohérentes.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Invente un menu complet entrée-plat-fromage-dessert avec un budget imaginaire de 25 euros par personne.",
+            "R": "Présenter quatre propositions cohérentes sans dépasser le budget annoncé.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Fais deviner un métier de bouche (boulanger, boucher, fromager, pâtissier ou autre) uniquement en mimant ses gestes.",
+            "R": "Les autres joueurs doivent trouver le métier.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Tu as 60 secondes pour inventer une spécialité régionale : donne-lui un nom, trois ingrédients, une région d'origine et une histoire amusante.",
+            "R": "Présenter les quatre éléments de façon cohérente et originale.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

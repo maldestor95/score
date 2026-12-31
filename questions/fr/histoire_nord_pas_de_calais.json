@@ -1,0 +1,128 @@
+{
+    "theme": "Histoire du Nord-Pas-de-Calais",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Quelle bataille remportée par Philippe Auguste en 1214 s'est déroulée près de Lille ?",
+            "R": "La bataille de Bouvines.",
+            "source": "https://www.bouvines.fr/tourisme/bataille-de-bouvines",
+            "position": 1
+        },
+        {
+            "Q": "Quel fleuve traverse Lille ?",
+            "R": "La Deûle.",
+            "source": "https://www.lille.fr/",
+            "position": 2
+        },
+        {
+            "Q": "Quel était le principal combustible extrait dans le bassin minier du Nord-Pas-de-Calais ?",
+            "R": "La houille, c'est-à-dire le charbon.",
+            "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
+            "position": 3
+        },
+        {
+            "Q": "Quelle ville portuaire du Pas-de-Calais est connue pour son histoire liée à la dentelle et aux traversées vers l'Angleterre ?",
+            "R": "Calais.",
+            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
+            "position": 4
+        },
+        {
+            "Q": "Quel roi de France a conquis Lille en 1667 ?",
+            "R": "Louis XIV.",
+            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
+            "position": 5
+        },
+        {
+            "Q": "Quel traité de 1713-1715 a contribué à fixer la frontière nord de la France ?",
+            "R": "Les traités d'Utrecht.",
+            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
+            "position": 6
+        },
+        {
+            "Q": "Quelle ville du Nord fut longtemps un grand centre textile, notamment pour le coton et la laine ?",
+            "R": "Roubaix.",
+            "source": "https://www.roubaix-lapiscine.com/",
+            "position": 7
+        },
+        {
+            "Q": "Quel événement tragique a frappé les mines de Courrières en 1906 ?",
+            "R": "Une catastrophe minière majeure, l'une des plus meurtrières de l'histoire minière européenne.",
+            "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
+            "position": 8
+        },
+        {
+            "Q": "En quelle année la dernière gaillette de charbon a-t-elle été remontée à Oignies ?",
+            "R": "En 1990, le 21 décembre.",
+            "source": "https://bassinminier-patrimoinemondial.org/connaitre/trois-siecles-dhistoire/",
+            "position": 9
+        },
+        {
+            "Q": "Quel roi anglais remporta la bataille d'Azincourt en 1415, dans l'actuel Pas-de-Calais ?",
+            "R": "Henri V d'Angleterre.",
+            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/histoire/lhistoire-de-la-region-hauts-de-france",
+            "position": 10
+        }
+    ],
+    "defis": [
+        {
+            "Q": "Cite cinq villes du Nord-Pas-de-Calais en moins de 15 secondes.",
+            "R": "Exemples : Lille, Lens, Arras, Dunkerque, Calais, Douai, Valenciennes, Boulogne-sur-Mer.",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Mime un mineur qui descend dans la fosse pour commencer sa journée.",
+            "R": "Faire reconnaître la scène aux autres joueurs sans parler.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Cite trois spécialités culinaires du Nord-Pas-de-Calais en 20 secondes.",
+            "R": "Exemples : welsh, carbonade flamande, potjevleesch, tarte au maroilles, gaufre fourrée.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais deviner Lille uniquement par des gestes, sans dire son nom.",
+            "R": "Les autres joueurs doivent trouver la ville.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "En 30 secondes, cite les cinq départements actuels des Hauts-de-France et leurs préfectures.",
+            "R": "Nord-Lille ; Pas-de-Calais-Arras ; Somme-Amiens ; Oise-Beauvais ; Aisne-Laon.",
+            "source": "https://www.hauts-de-france.gouv.fr/region-et-institutions/portrait-de-la-region/chiffres-cles/chiffres-cles-de-la-region-hauts-de-france",
+            "position": 5
+        },
+        {
+            "Q": "Raconte en 30 secondes une journée imaginaire dans une cité minière des années 1930.",
+            "R": "Faire apparaître au moins le coron, la mine et la vie de quartier.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "Fais deviner la bataille de Bouvines en mimant un chevalier médiéval.",
+            "R": "Les autres joueurs doivent identifier la bataille ou l'époque.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite dans l'ordre cinq grandes dates de l'histoire régionale parmi 1214, 1415, 1659, 1713, 1757, 1906 et 1990.",
+            "R": "Donner cinq dates avec l'événement correspondant.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Tu as 45 secondes pour expliquer à un visiteur pourquoi le bassin minier mérite une visite.",
+            "R": "Mentionner au moins deux éléments du patrimoine minier et leur histoire.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Invente un slogan touristique de 20 secondes pour donner envie de découvrir le Nord-Pas-de-Calais, avec les mots « histoire », « convivialité » et « patrimoine ».",
+            "R": "Produire un slogan cohérent contenant les trois mots imposés.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}

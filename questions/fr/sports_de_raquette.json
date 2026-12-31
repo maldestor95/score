@@ -1,0 +1,129 @@
+{
+    "theme": "Sports de raquette",
+    "categorie": "challenge",
+    "questions": [
+        {
+            "Q": "Comment appelle-t-on le sport de raquette pratiqué sur une table avec un petit filet ?",
+            "R": "Le tennis de table, ou ping-pong dans le langage courant.",
+            "source": "https://www.fftt.com/presentation-de-la-fftt/",
+            "position": 1
+        },
+        {
+            "Q": "Au tennis, comment appelle-t-on le coup qui engage l'échange ?",
+            "R": "Le service.",
+            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
+            "position": 2
+        },
+        {
+            "Q": "Quel sport de raquette se joue généralement contre un mur dans une salle fermée ?",
+            "R": "Le squash.",
+            "source": "https://ffsquash.com/fr/jouer-au-squash/le-squash/historique-federation-francaise-squash.html",
+            "position": 3
+        },
+        {
+            "Q": "Au badminton, combien de points faut-il généralement marquer pour gagner un set ?",
+            "R": "21 points, avec deux points d'écart si nécessaire.",
+            "source": "https://www.olympics.com/cio/federation-mondiale-de-badminton",
+            "position": 4
+        },
+        {
+            "Q": "Quel pays est associé à la naissance du badminton moderne au XIXe siècle ?",
+            "R": "L'Angleterre, notamment au château de Badminton House.",
+            "source": "https://www.ffbad.org/pratiquer-decouvrir-le-badminton",
+            "position": 5
+        },
+        {
+            "Q": "Quels sont les quatre tournois du Grand Chelem en tennis ?",
+            "R": "Open d'Australie, Roland-Garros, Wimbledon et US Open.",
+            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
+            "position": 6
+        },
+        {
+            "Q": "En quelle année le tennis de table a-t-il vu sa fédération française être créée ?",
+            "R": "En 1927.",
+            "source": "https://www.fftt.com/presentation-de-la-fftt/",
+            "position": 7
+        },
+        {
+            "Q": "En quelle année le badminton est-il devenu un sport olympique officiel ?",
+            "R": "En 1992, aux Jeux de Barcelone.",
+            "source": "https://www.olympics.com/cio/federation-mondiale-de-badminton",
+            "position": 8
+        },
+        {
+            "Q": "Quel sport combine successivement tennis de table, badminton, squash et tennis ?",
+            "R": "Le racketlon.",
+            "source": "https://www.racketlon.fr/histoire/",
+            "position": 9
+        },
+        {
+            "Q": "En quelle année le tennis est-il revenu officiellement au programme olympique après une longue absence ?",
+            "R": "En 1988, aux Jeux de Séoul.",
+            "source": "https://www.olympics.com/cio/news/un-bref-historique-du-tennis",
+            "position": 10
+        }
+        
+    ],
+    "defis": [
+        {
+            "Q": "Cite cinq sports de raquette en moins de 15 secondes.",
+            "R": "Tennis, badminton, tennis de table, squash, padel, pelote basque, racketlon…",
+            "source": "",
+            "position": 1
+        },
+        {
+            "Q": "Mime un joueur qui rate complètement son service au tennis.",
+            "R": "Faire comprendre la scène sans parler.",
+            "source": "",
+            "position": 2
+        },
+        {
+            "Q": "Explique la différence entre une balle et un volant en 20 secondes.",
+            "R": "Le volant est l'objet utilisé au badminton ; la balle est utilisée notamment au tennis et au tennis de table.",
+            "source": "",
+            "position": 3
+        },
+        {
+            "Q": "Fais deviner le badminton uniquement avec des gestes.",
+            "R": "Les autres joueurs doivent identifier le sport.",
+            "source": "",
+            "position": 4
+        },
+        {
+            "Q": "Cite les quatre tournois du Grand Chelem dans l'ordre du calendrier.",
+            "R": "Open d'Australie, Roland-Garros, Wimbledon, US Open.",
+            "source": "https://www.rolandgarros.com/fr-fr/",
+            "position": 5
+        },
+        {
+            "Q": "Mime trois coups de tennis différents : service, coup droit et revers.",
+            "R": "Les autres joueurs doivent reconnaître les trois gestes.",
+            "source": "",
+            "position": 6
+        },
+        {
+            "Q": "En 30 secondes, explique les règles essentielles d'un tie-break au tennis.",
+            "R": "Expliquer le départ à 0-0, le premier à 7 points et l'écart de deux points.",
+            "source": "",
+            "position": 7
+        },
+        {
+            "Q": "Cite cinq champions ou championnes de tennis de nationalités différentes.",
+            "R": "Donner cinq noms et leur nationalité, sans répétition de pays.",
+            "source": "",
+            "position": 8
+        },
+        {
+            "Q": "Fais deviner le squash en mimant un échange intense dans une salle fermée.",
+            "R": "Les autres joueurs doivent identifier le squash.",
+            "source": "",
+            "position": 9
+        },
+        {
+            "Q": "Tu as 60 secondes pour inventer un sport mélangeant deux sports de raquette : donne son nom, ses règles et comment on gagne.",
+            "R": "Présenter un jeu cohérent avec au moins deux règles et une condition de victoire.",
+            "source": "",
+            "position": 10
+        }
+    ]
+}
